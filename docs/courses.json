@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-08T05:42:03.984Z",
+ "generated": "2026-12-08T05:44:01.989Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -1495,6 +1495,33 @@
    ],
    "university": "stanford",
    "url": "https://askraja.github.io/askraja-aicourses/#stanford-ai-in-healthcare"
+  },
+  {
+   "id": "stanford-ai-in-life-sciences-symposium",
+   "aliases": [
+    "Where AI Is Delivering Value In Biomedicine",
+    "James Zou",
+    "Stanford Medicine"
+   ],
+   "title": "Stanford Medicine's AI in Life Sciences Symposium",
+   "description": "Lightning talks and AI demos from Stanford Medicine and industry on where AI already delivers value in biomedicine and drug development.",
+   "topics": [
+    "healthcare",
+    "biology"
+   ],
+   "level": "intro",
+   "added": "2026-12-08",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/watch?v=1XXJS-z88sY",
+     "video": true,
+     "added": "2026-12-08"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://askraja.github.io/askraja-aicourses/#stanford-ai-in-life-sciences-symposium"
   },
   {
    "id": "berkeley-cs-194-080",

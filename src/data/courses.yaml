@@ -491,6 +491,17 @@
   editions:
     - { year: 2025, url: "https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf", video: true, added: "2026-12-08" }
 
+- id: stanford-ai-in-life-sciences-symposium
+  university: stanford
+  title: Stanford Medicine's AI in Life Sciences Symposium
+  aliases: ["Where AI Is Delivering Value In Biomedicine", "James Zou", "Stanford Medicine"]
+  description: "Lightning talks and AI demos from Stanford Medicine and industry on where AI already delivers value in biomedicine and drug development."
+  topics: [healthcare, biology]
+  level: intro
+  added: "2026-12-08"
+  editions:
+    - { year: 2026, term: S, url: "https://www.youtube.com/watch?v=1XXJS-z88sY", video: true, added: "2026-12-08" }
+
 - id: berkeley-cs-194-080
   university: berkeley
   code: CS 194-080
