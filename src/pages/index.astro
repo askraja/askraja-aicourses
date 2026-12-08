@@ -39,7 +39,7 @@ const editions = all.flatMap((c) => c.editions);
 const years = editions.map((e) => e.year);
 const stats = [
   { value: all.length, label: 'Courses' },
-  { value: sections.length, label: 'Universities' },
+  { value: sections.length, label: 'Universities & institutes' },
   { value: editions.filter((e) => e.video).length, label: 'Lecture video sets' },
   { value: `${Math.min(...years)}–${Math.max(...years)}`, label: 'Editions' },
 ];

@@ -36,6 +36,13 @@
     <summary>Stanford Online's catalogue of free health and medicine courses, filtered to free offerings across its health-related topics.</summary>
   </entry>
   <entry>
+    <title>NIH AI Data Hub</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub"/>
+    <id>https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>NCATS' free training hub for health AI, machine learning and real-world data, for clinicians, researchers and data scientists at every level.</summary>
+  </entry>
+  <entry>
     <title>UC Berkeley CS 61A: Structure &amp; Interpretation of Computer Programs: lecture videos, Fall 2021</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#berkeley-cs-61a"/>
     <id>https://askraja.github.io/askraja-aicourses/#berkeley-cs-61a-videos-2021F</id>

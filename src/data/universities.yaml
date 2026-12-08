@@ -42,3 +42,9 @@
   short: Caltech
   logo: caltech.svg
   website: https://www.caltech.edu
+
+- id: nih
+  name: National Institutes of Health
+  short: NIH
+  logo: nih.png
+  website: https://www.nih.gov

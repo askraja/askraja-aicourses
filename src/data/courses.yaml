@@ -979,3 +979,15 @@
   added: "2026-10-19"
   editions:
     - { year: 2026, term: F, url: "https://ctme.caltech.edu/artificial-intelligence-tools-for-everyone-online.html" }
+
+- id: nih-ai-data-hub
+  university: nih
+  title: AI Data Hub
+  icon: nih-ncats.png
+  aliases: ["NCATS Health AI & Real-World Data Training Hub", "NCATS", "real-world data", "N3C"]
+  description: "NCATS' free training hub for health AI, machine learning and real-world data, for clinicians, researchers and data scientists at every level."
+  topics: [healthcare, data-science, machine-learning]
+  level: intro
+  added: "2026-12-08"
+  editions:
+    - { year: 2026, url: "https://opendata.ncats.nih.gov/rwd", added: "2026-12-08" }

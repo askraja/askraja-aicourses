@@ -54,6 +54,7 @@ export const courseFields = {
   topics: z.array(z.enum(TOPICS)).min(1).max(3).refine((t) => new Set(t).size === t.length, 'topics must not repeat'),
   level: z.enum(LEVELS),
   added: date.optional(),              // when the course was added; shows a New badge for 60 days
+  icon: z.string().regex(/^[\w.-]+\.(svg|png|jpg|webp)$/, 'a file name in public/images/logos/').optional(), // shown beside the title
   editions: z.array(editionSchema).min(1),
 };
 

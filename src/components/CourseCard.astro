@@ -60,7 +60,12 @@ const searchText = [
     <span class="course-level">{LEVEL_LABELS[course.level]}</span>
     {course.topics.map((t) => <span class="course-topic">{TOPIC_LABELS[t]}</span>)}
   </p>
-  <h3 class="course-title">{heading}</h3>
+  {course.icon ? (
+    <div class="course-heading">
+      <img class="course-icon" src={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}images/logos/${course.icon}`} alt="" width="137" height="36" loading="lazy" />
+      <h3 class="course-title">{heading}</h3>
+    </div>
+  ) : <h3 class="course-title">{heading}</h3>}
   <p class="course-description">{course.description}</p>
   <div class="course-links">
     {videos.map((e, i) => (

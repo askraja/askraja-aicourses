@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-08T05:55:23.308Z",
+ "generated": "2026-12-08T06:10:19.950Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -51,6 +51,13 @@
    "short": "Caltech",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/caltech.svg",
    "website": "https://www.caltech.edu"
+  },
+  {
+   "id": "nih",
+   "name": "National Institutes of Health",
+   "short": "NIH",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/nih.png",
+   "website": "https://www.nih.gov"
   }
  ],
  "courses": [
@@ -3007,6 +3014,34 @@
    ],
    "university": "caltech",
    "url": "https://askraja.github.io/askraja-aicourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"
+  },
+  {
+   "id": "nih-ai-data-hub",
+   "aliases": [
+    "NCATS Health AI & Real-World Data Training Hub",
+    "NCATS",
+    "real-world data",
+    "N3C"
+   ],
+   "title": "AI Data Hub",
+   "description": "NCATS' free training hub for health AI, machine learning and real-world data, for clinicians, researchers and data scientists at every level.",
+   "topics": [
+    "healthcare",
+    "data-science",
+    "machine-learning"
+   ],
+   "level": "intro",
+   "added": "2026-12-08",
+   "icon": "nih-ncats.png",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://opendata.ncats.nih.gov/rwd",
+     "added": "2026-12-08"
+    }
+   ],
+   "university": "nih",
+   "url": "https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub"
   }
  ],
  "paths": [

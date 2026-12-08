@@ -860,3 +860,7 @@ a { color: inherit; }
 .subject-grid { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
 .subject { padding: 14px; gap: 10px; font-size: 0.93rem; overflow-wrap: anywhere; }
 @media (max-width: 600px) { .subject-grid { grid-template-columns: 1fr 1fr; } }
+.course-icon { display: block; height: 36px; width: auto; max-width: 100%; margin-bottom: 10px; }
+.course-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 10px; }
+.course-heading .course-title { margin-bottom: 0; }
+.course-card .course-icon { display: block; width: 137px; height: 36px; max-width: none; margin: 0; object-fit: contain; }
