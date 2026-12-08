@@ -114,3 +114,10 @@
   author: Magsther
   license: CC0 1.0
   copy: false
+- title: OpenTelemetry for Observability
+  subject: observability
+  description: All the code for LM Academy's OpenTelemetry course, for instrumenting applications with traces, metrics and logs.
+  original: lm-academy/opentelemetry-course
+  author: LM Academy
+  license: No license stated
+  copy: false
