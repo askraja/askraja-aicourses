@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Free ML Courses: recently added</title>
+  <title>Open Lecture Hall: recently added</title>
   <subtitle>New free machine-learning courses and new editions of listed ones.</subtitle>
   <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/"/>
   <link rel="self" href="https://askraja.github.io/askraja-aicourses/feed.xml"/>
   <id>https://askraja.github.io/askraja-aicourses/feed.xml</id>
   <updated>2026-10-19T00:00:00Z</updated>
-  <author><name>Free ML Courses</name></author>
+  <author><name>Open Lecture Hall</name></author>
   <entry>
     <title>UC Berkeley CS 61A: Structure &amp; Interpretation of Computer Programs: lecture videos, Fall 2021</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#berkeley-cs-61a"/>
