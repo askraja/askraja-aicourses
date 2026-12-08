@@ -480,6 +480,17 @@
     - { year: 2023, term: W, url: "https://ermongroup.github.io/cs228/" }
     - { year: 2017, term: W, url: "https://cs.stanford.edu/~ermon/cs228/index.html" }
 
+- id: stanford-ai-in-healthcare
+  university: stanford
+  title: AI in Healthcare
+  aliases: ["Matt Lungren", "Justin Norden", "Stanford Online"]
+  description: "Prof. Matt Lungren and Prof. Justin Norden talk with clinicians, industry leaders and researchers about AI's impact and uses in medicine."
+  topics: [healthcare, ai-foundations]
+  level: intro
+  added: "2026-12-08"
+  editions:
+    - { year: 2025, url: "https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf", video: true, added: "2026-12-08" }
+
 - id: berkeley-cs-194-080
   university: berkeley
   code: CS 194-080

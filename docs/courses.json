@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-08T04:37:43.666Z",
+ "generated": "2026-12-08T05:42:03.984Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -1469,6 +1469,32 @@
    ],
    "university": "stanford",
    "url": "https://askraja.github.io/askraja-aicourses/#stanford-cs228"
+  },
+  {
+   "id": "stanford-ai-in-healthcare",
+   "aliases": [
+    "Matt Lungren",
+    "Justin Norden",
+    "Stanford Online"
+   ],
+   "title": "AI in Healthcare",
+   "description": "Prof. Matt Lungren and Prof. Justin Norden talk with clinicians, industry leaders and researchers about AI's impact and uses in medicine.",
+   "topics": [
+    "healthcare",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-08",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf",
+     "video": true,
+     "added": "2026-12-08"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://askraja.github.io/askraja-aicourses/#stanford-ai-in-healthcare"
   },
   {
    "id": "berkeley-cs-194-080",
