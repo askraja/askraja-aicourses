@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-08T05:50:31.485Z",
+ "generated": "2026-12-08T05:55:50.714Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -530,6 +530,32 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-7930"
+  },
+  {
+   "id": "mit-hst-947",
+   "code": "HST.947",
+   "aliases": [
+    "Medical Artificial Intelligence",
+    "MIT OpenCourseWare"
+   ],
+   "title": "AI in Healthcare",
+   "description": "MIT's Medical Artificial Intelligence course on OpenCourseWare: how AI methods are applied to clinical reasoning and medical decision-making.",
+   "topics": [
+    "healthcare",
+    "ai-foundations"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-08",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/",
+     "added": "2026-12-08"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-hst-947"
   },
   {
    "id": "mit-6-7920",
