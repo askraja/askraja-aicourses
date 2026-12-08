@@ -502,6 +502,17 @@
   editions:
     - { year: 2026, term: S, url: "https://www.youtube.com/watch?v=1XXJS-z88sY", video: true, added: "2026-12-08" }
 
+- id: stanford-online-health-medicine
+  university: stanford
+  title: Health and Medicine Courses
+  aliases: ["Stanford Online", "free health courses", "medicine"]
+  description: "Stanford Online's catalogue of free health and medicine courses, filtered to free offerings across its health-related topics."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-08"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/explore?type=All&topics%5B1052%5D=1052&topics%5B1060%5D=1060&topics%5B1067%5D=1067&topics%5B1098%5D=1098&filter%5B0%5D=free_or_paid%3Afree&filter%5B1%5D=topic%3A1052&filter%5B2%5D=topic%3A1060&filter%5B3%5D=topic%3A1067&filter%5B4%5D=topic%3A1098&items_per_page=12&keywords=", added: "2026-12-08" }
+
 - id: berkeley-cs-194-080
   university: berkeley
   code: CS 194-080
