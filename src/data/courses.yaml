@@ -180,6 +180,18 @@
     - { year: 2020, term: S, url: "https://mlhcmit.github.io/2020/" }
     - { year: 2019, term: S, url: "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/" }
 
+- id: mit-hst-947
+  university: mit
+  code: HST.947
+  aliases: ["Medical Artificial Intelligence", "MIT OpenCourseWare"]
+  title: AI in Healthcare
+  description: "MIT's Medical Artificial Intelligence course on OpenCourseWare: how AI methods are applied to clinical reasoning and medical decision-making."
+  topics: [healthcare, ai-foundations]
+  level: intermediate
+  added: "2026-12-08"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/", added: "2026-12-08" }
+
 - id: mit-6-7920
   university: mit
   code: "6.7920"
