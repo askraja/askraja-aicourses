@@ -1,0 +1,83 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { TOPIC_LABELS, LEVEL_LABELS } from '../data/schema.mjs';
+
+interface Props {
+  course: CollectionEntry<'courses'>['data'];
+  universityName: string;
+}
+
+const { course, universityName } = Astro.props;
+const TERM: Record<string, string> = { S: 'Spring', F: 'Fall', W: 'Winter', U: 'Summer' };
+const TERM_ORDER: Record<string, number> = { F: 0, U: 1, S: 2, W: 3 }; // newest first within a year
+// Readable words and common abbreviations for each topic, so searches like "rl" or "nlp" match.
+const TOPIC_WORDS: Record<string, string> = {
+  'machine-learning': 'machine learning ml', 'deep-learning': 'deep learning dl neural networks',
+  nlp: 'nlp natural language processing', 'computer-vision': 'computer vision cv',
+  'reinforcement-learning': 'reinforcement learning rl', 'generative-models': 'generative models genai',
+  llms: 'llm llms large language models', 'learning-theory': 'learning theory',
+  'math-for-ml': 'mathematics math for ml', 'probabilistic-models': 'probabilistic models',
+  healthcare: 'healthcare medicine', biology: 'biology genomics', 'creative-ai': 'creative ai art',
+  'ai-foundations': 'ai artificial intelligence', 'data-science': 'data science',
+  programming: 'programming', multimodal: 'multimodal', mlops: 'mlops production',
+};
+
+// Buttons show the year ("2025", or "YT25" for lecture videos) and a season symbol for the term.
+// U+FE0E asks for the text form of ❄ and ☀, so CSS can colour them; 🍁 has only an emoji form.
+const SEASON: Record<string, string> = { W: '❄︎', S: '✿', U: '☀︎', F: '\u{1F341}' };
+const yearText = (year: number, video = false) => (video ? `YT${String(year).slice(-2)}` : `${year}`);
+const spoken = (year: number, term?: string) => (term ? `${TERM[term]} ${year}` : `${year}`);
+const heading = course.code ? `${course.code}: ${course.title}` : course.title;
+// Starts with the visible text ("YT25 Fall"), so speech commands that say what is on screen work.
+const aria = (e: (typeof course.editions)[number], kind: string) =>
+  `${[yearText(e.year, e.video), e.term && TERM[e.term]].filter(Boolean).join(' ')}, ${kind}, ${spoken(e.year, e.term)}, ${heading} (opens in a new tab)`;
+// Editions can be listed in any order in the YAML; show lecture videos first, then course pages,
+// each newest first.
+const ordered = (list: typeof course.editions) =>
+  [...list].sort((a, b) => b.year - a.year || (TERM_ORDER[a.term ?? ''] ?? 4) - (TERM_ORDER[b.term ?? ''] ?? 4));
+const sites = ordered(course.editions.filter((e) => !e.video));
+const videos = ordered(course.editions.filter((e) => e.video));
+
+// Long lists collapse to two rows: seven buttons and a "+N" toggle. Up to four of the seven are
+// videos, so the newest course pages stay in view. Without scripts every button shows.
+const LIMIT = 8;
+const all = course.editions.length;
+const keepVideos = all <= LIMIT ? videos.length : Math.min(videos.length, sites.length ? 4 : LIMIT - 1);
+const keepSites = all <= LIMIT ? sites.length : LIMIT - 1 - Math.min(videos.length, keepVideos);
+const hidden = all - Math.min(videos.length, keepVideos) - Math.min(sites.length, keepSites);
+
+const codes = [course.code, ...(course.aliases ?? [])].filter(Boolean) as string[];
+const searchText = [
+  heading, ...codes, ...codes.map((c) => c.replace(/[\s-]/g, '')), // "CS 285" also matches "cs285"
+  course.description, universityName, ...course.topics.map((t) => TOPIC_WORDS[t] ?? t),
+].join(' ').toLowerCase();
+---
+
+<article class="course-card" id={course.id} data-search={searchText} data-level={course.level}
+         data-topics={course.topics.join(' ')} data-video={videos.length ? '1' : '0'} data-added={course.added}>
+  <p class="course-meta">
+    <span class="course-new">New</span>
+    <span class="course-level">{LEVEL_LABELS[course.level]}</span>
+    {course.topics.map((t) => <span class="course-topic">{TOPIC_LABELS[t]}</span>)}
+  </p>
+  <h3 class="course-title">{heading}</h3>
+  <p class="course-description">{course.description}</p>
+  <div class="course-links">
+    {videos.map((e, i) => (
+      <a href={e.url} class:list={['course-link', 'video-link', { extra: i >= keepVideos }]} target="_blank" rel="noopener noreferrer"
+         aria-label={aria(e, 'lecture videos')}>
+        {yearText(e.year, true)}{e.term && <span class={`season season--${e.term.toLowerCase()}`} aria-hidden="true">{SEASON[e.term]}</span>}
+      </a>
+    ))}
+    {sites.map((e, i) => (
+      <a href={e.url} class:list={['course-link', { extra: i >= keepSites }]} target="_blank" rel="noopener noreferrer"
+         aria-label={aria(e, 'course page')}>
+        {yearText(e.year)}{e.term && <span class={`season season--${e.term.toLowerCase()}`} aria-hidden="true">{SEASON[e.term]}</span>}
+      </a>
+    ))}
+    {hidden > 0 && (
+      <button type="button" class="course-link more-toggle" aria-expanded="false"
+              data-count={hidden} aria-label={`Show ${hidden} more editions of ${heading}`}>+{hidden}</button>
+    )}
+  </div>
+</article>
