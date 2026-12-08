@@ -69,8 +69,12 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   <div class="container">
     <header class="header" id="top">
       <img class="site-logo" src={`${base}images/logo.svg`} alt="" width="72" height="72" />
+      <p class="eyebrow">Open courseware · Curated reading room</p>
       <h1>Free ML Courses</h1>
       <p>Machine-learning courses from leading universities, gathered in one searchable page. Every course is free to follow online.</p>
+      <p class="hero-unis" aria-label="Universities">{shorts.map((u) => <span class="hero-uni">{u}</span>)}</p>
+      <p class="hero-actions"><a class="hero-button hero-button--primary" href="#courses">Browse the courses</a>
+        <a class="hero-button" href="#start-here-title">Where to start</a></p>
       <ul class="stats" aria-label="Collection at a glance">
         {stats.map((s) => (
           <li class="stat"><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>

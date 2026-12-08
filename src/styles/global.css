@@ -534,3 +534,143 @@ a { color: inherit; }
     .paths { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 0 16px 4px; scrollbar-width: thin; }
     .path { flex: 0 0 82%; scroll-snap-align: start; }
 }
+
+/* ---------------------------------------------------------------------------------------------
+   Academia theme (default): a colorful scholarly look. Deep indigo hero with a warm accent,
+   serif headings, and each university section in its own color.
+   --------------------------------------------------------------------------------------------- */
+.swatch--academia { background: conic-gradient(#4338ca 0 25%, #0d9488 0 50%, #d97706 0 75%, #be185d 0); }
+.eyebrow, .hero-unis, .hero-actions { display: none; }
+
+:root[data-theme="academia"] {
+    --page: #fbf8f2;
+    --surface: #ffffff;
+    --card: #ffffff;
+    --border: #e7e1f3;
+    --input-border: #8b84a8;
+    --ink: #1c1838;
+    --muted: #4f4a66;
+    --accent: #4338ca;         /* white text 7.9:1 */
+    --accent-hover: #3730a3;
+    --video: #c2185b;          /* white text 5.9:1 */
+    --video-hover: #9d174d;
+    --legend-video: #c2185b;
+    --focus: #d97706;
+    --season-w: #bfe4ff; --season-s: #ffc2d6; --season-u: #ffd84d;
+    --legend-w: #1d6fb8; --legend-s: #b8326a; --legend-u: #8a6100;
+    --heading-font: "Fraunces", "Iowan Old Style", Charter, Georgia, serif;
+    --header-rule: 0;
+    --radius: 18px;
+    --card-radius: 14px;
+    --pill-radius: 999px;
+    --shadow: 0 10px 30px -12px rgba(67, 56, 202, 0.25);
+    color-scheme: light;
+}
+:root[data-theme="academia"] body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background:
+        radial-gradient(900px 500px at 0% 0%, rgba(99, 102, 241, 0.10), transparent 60%),
+        radial-gradient(800px 500px at 100% 20%, rgba(13, 148, 136, 0.10), transparent 60%),
+        radial-gradient(700px 500px at 50% 100%, rgba(217, 119, 6, 0.08), transparent 60%),
+        var(--page);
+    background-attachment: fixed;
+}
+
+/* Hero */
+:root[data-theme="academia"] .header {
+    position: relative;
+    overflow: hidden;
+    border: 0;
+    color: #fff;
+    padding: 56px 24px 36px;
+    background:
+        radial-gradient(600px 300px at 85% 10%, rgba(251, 191, 36, 0.35), transparent 60%),
+        radial-gradient(500px 300px at 10% 90%, rgba(45, 212, 191, 0.35), transparent 60%),
+        linear-gradient(135deg, #1e1b4b 0%, #3730a3 40%, #6d28d9 70%, #be185d 100%);
+    box-shadow: 0 24px 60px -24px rgba(55, 48, 163, 0.6);
+}
+:root[data-theme="academia"] .header::before {
+    /* faint graph-paper grid, a nod to the lecture notebook */
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(ellipse at center, #000 30%, transparent 80%);
+}
+:root[data-theme="academia"] .header > * { position: relative; }
+:root[data-theme="academia"] .site-logo { background: #fff; padding: 8px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+:root[data-theme="academia"] .eyebrow {
+    display: inline-block; margin-bottom: 14px; padding: 5px 14px;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    color: #fde68a; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 999px;
+}
+:root[data-theme="academia"] .header h1 {
+    color: #fff; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 800; letter-spacing: -0.02em;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.25);
+}
+:root[data-theme="academia"] .header p { color: rgba(255,255,255,0.9); }
+:root[data-theme="academia"] .hero-unis { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
+:root[data-theme="academia"] .hero-uni {
+    padding: 4px 12px; font-size: 0.85rem; font-weight: 600; color: #fff;
+    background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28); border-radius: 999px;
+}
+:root[data-theme="academia"] .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.hero-button {
+    display: inline-block; padding: 11px 22px; font-weight: 700; text-decoration: none;
+    color: #fff; border: 1px solid rgba(255,255,255,0.6); border-radius: 999px;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+.hero-button:hover { transform: translateY(-2px); background: rgba(255,255,255,0.12); }
+.hero-button--primary { color: #1e1b4b; background: #fbbf24; border-color: #fbbf24; }
+.hero-button--primary:hover { background: #fcd34d; }
+:root[data-theme="academia"] .stats { border-top: 1px solid rgba(255,255,255,0.25); margin-top: 28px; }
+:root[data-theme="academia"] .stat {
+    color: #fff; padding: 10px 18px; min-width: 130px;
+    background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.2); border-radius: 14px;
+}
+:root[data-theme="academia"] .stat-number { font-family: var(--heading-font); font-size: 2.1rem; }
+:root[data-theme="academia"] .stat-label { color: rgba(255,255,255,0.85); }
+:root[data-theme="academia"] .stat:nth-child(1) .stat-number { color: #fde68a; }
+:root[data-theme="academia"] .stat:nth-child(2) .stat-number { color: #99f6e4; }
+:root[data-theme="academia"] .stat:nth-child(3) .stat-number { color: #fbcfe8; }
+:root[data-theme="academia"] .stat:nth-child(4) .stat-number { color: #c7d2fe; }
+
+/* A color per university, cycling through an eight-color scholarly palette */
+:root[data-theme="academia"] .university-section { --uni: #4338ca; --uni-soft: #eef2ff; border: 0; border-top: 6px solid var(--uni); }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+2) { --uni: #0d9488; --uni-soft: #f0fdfa; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+3) { --uni: #c2410c; --uni-soft: #fff7ed; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+4) { --uni: #be185d; --uni-soft: #fdf2f8; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+5) { --uni: #15803d; --uni-soft: #f0fdf4; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+6) { --uni: #7e22ce; --uni-soft: #faf5ff; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+7) { --uni: #0369a1; --uni-soft: #f0f9ff; }
+:root[data-theme="academia"] .university-section:nth-of-type(8n+8) { --uni: #a16207; --uni-soft: #fefce8; }
+:root[data-theme="academia"] .university-header {
+    margin: -30px -30px 24px; padding: 22px 30px; border-bottom: 0;
+    background: linear-gradient(90deg, var(--uni-soft), transparent);
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+:root[data-theme="academia"] .university-name { color: var(--uni); }
+:root[data-theme="academia"] .university-count {
+    padding: 3px 12px; font-weight: 700; color: var(--uni);
+    background: #fff; border: 1px solid color-mix(in srgb, var(--uni) 35%, transparent); border-radius: 999px;
+}
+:root[data-theme="academia"] .course-card { border-color: var(--border); background: linear-gradient(180deg, #fff, #fdfcff); }
+:root[data-theme="academia"] .course-card:hover,
+:root[data-theme="academia"] .course-card:target {
+    box-shadow: inset 4px 0 0 var(--uni, var(--accent)), 0 14px 30px -14px color-mix(in srgb, var(--uni, var(--accent)) 55%, transparent);
+}
+:root[data-theme="academia"] .course-title { font-family: var(--heading-font); font-weight: 600; }
+
+/* Section headings, chips and the sticky search bar */
+:root[data-theme="academia"] h2 { font-family: var(--heading-font); }
+:root[data-theme="academia"] .chip[aria-pressed="true"] { background: linear-gradient(135deg, #4338ca, #7c3aed); border-color: transparent; }
+:root[data-theme="academia"] .theme-switch button[aria-pressed="true"] { background: linear-gradient(135deg, #4338ca, #be185d); }
+:root[data-theme="academia"] .search-bar input { border-width: 2px; border-color: #c7c2e0; }
+:root[data-theme="academia"] .search-bar input:focus { border-color: var(--accent); }
+:root[data-theme="academia"] .footer a { color: var(--accent); }
+
+@media (max-width: 480px) {
+    :root[data-theme="academia"] .university-header { margin: -12px -12px 20px; padding: 16px 14px; }
+    :root[data-theme="academia"] .stat { min-width: 0; padding: 8px 12px; }
+}

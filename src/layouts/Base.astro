@@ -10,6 +10,7 @@ interface Props {
 
 const { title, description, noindex = false } = Astro.props;
 const THEMES = [
+  { id: 'academia', label: 'Academia' },
   { id: 'paper', label: 'Paper' },
   { id: 'slate', label: 'Slate' },
   { id: 'dark', label: 'Dark' },
@@ -26,10 +27,13 @@ const ogImage = new URL('images/og-card.png', home);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600;700&display=swap" />
     <link rel="icon" type="image/svg+xml" href={`${base}images/logo.svg`} />
     <link rel="apple-touch-icon" href={`${base}images/logo.png`} />
     <link rel="alternate" type="application/atom+xml" title="Free ML Courses: recently added" href={new URL('feed.xml', home)} />
-    <meta name="theme-color" content="#f6f3ee" />
+    <meta name="theme-color" content="#1e1b4b" />
     <!-- Before first paint: mark that scripts run, and apply the saved theme (or Dark when the
          device prefers it), so the page never flashes the wrong colours. -->
     <script is:inline>
@@ -38,7 +42,7 @@ const ogImage = new URL('images/og-card.png', home);
         root.classList.add('js');
         let theme = null;
         try { theme = localStorage.getItem('theme'); } catch {}
-        if (!['paper', 'slate', 'dark'].includes(theme)) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'paper';
+        if (!['academia', 'paper', 'slate', 'dark'].includes(theme)) theme = 'academia';
         root.dataset.theme = theme;
       })();
     </script>
@@ -77,7 +81,7 @@ const ogImage = new URL('images/og-card.png', home);
     <slot />
     <script>
       // Theme switch: shown only when scripts run; the choice is kept in this browser only.
-      const COLORS: Record<string, string> = { paper: '#f6f3ee', slate: '#f5f6f8', dark: '#0e1116' };
+      const COLORS: Record<string, string> = { academia: '#1e1b4b', paper: '#f6f3ee', slate: '#f5f6f8', dark: '#0e1116' };
       const root = document.documentElement;
       const box = document.querySelector<HTMLElement>('.theme-switch')!;
       const meta = document.querySelector('meta[name="theme-color"]');
@@ -88,7 +92,7 @@ const ogImage = new URL('images/og-card.png', home);
       };
       let saved: string | null = null;
       try { saved = localStorage.getItem('theme'); } catch {}
-      show(root.dataset.theme ?? 'paper');
+      show(root.dataset.theme ?? 'academia');
       box.hidden = false;
       box.addEventListener('click', (event) => {
         const theme = (event.target as Element).closest<HTMLButtonElement>('button')?.dataset.themeOption;
@@ -97,8 +101,6 @@ const ogImage = new URL('images/og-card.png', home);
         show(theme);
         try { localStorage.setItem('theme', theme); } catch {}
       });
-      // Until a theme is picked, follow the device's light or dark setting as it changes.
-      matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => { if (!saved) show(e.matches ? 'dark' : 'paper'); });
     </script>
   </body>
 </html>
