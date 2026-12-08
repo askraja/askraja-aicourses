@@ -17,16 +17,24 @@ const shelves = [
   { id: 'cs', title: 'Computer science and algorithms', blurb: 'Study plans, video lectures and practice projects.' },
   { id: 'observability', title: 'Telemetry and observability', blurb: 'Courses, labs and workshops on OpenTelemetry, metrics, logs and tracing.' },
 ].map((sh) => ({ ...sh, items: archived.filter((a) => a.subject === sh.id) }));
-const subjects = [
-  { label: 'Machine learning', href: '?topic=machine-learning#courses', icon: '∑', tone: 'indigo' },
-  { label: 'Deep learning', href: '?topic=deep-learning#courses', icon: '⧉', tone: 'violet' },
-  { label: 'Language and LLMs', href: '?topic=nlp#courses', icon: '¶', tone: 'rose' },
-  { label: 'AI in Medicine / Healthcare', href: '?topic=healthcare#courses', icon: '✚', tone: 'red' },
-  { label: 'Python and Jupyter', href: '#shelf-python', icon: '❯_', tone: 'teal' },
-  { label: 'Computer science', href: '#shelf-cs', icon: '⌘', tone: 'amber' },
-  { label: 'Algorithms and interviews', href: '#shelf-cs', icon: '⟲', tone: 'green' },
-  { label: 'Telemetry and Observability', href: '#shelf-observability', icon: '◉', tone: 'sky' },
+const byTitle = (...titles: string[]) => archived.filter((a) => titles.includes(a.title));
+const bySubject = (id: string) => archived.filter((a) => a.subject === id);
+// Subject tabs: university courses with these topics, plus library collections on the subject.
+const subjectTabs = [
+  { id: 'ml', label: 'Machine learning', icon: '∑', tone: 'indigo', topics: ['machine-learning'], blurb: 'University machine-learning courses and full open curricula.',
+    lib: byTitle('ML for Beginners', 'AI for Beginners', 'Machine Learning Collection', 'Homemade Machine Learning') },
+  { id: 'dl', label: 'Deep learning', icon: '⧉', tone: 'violet', topics: ['deep-learning'], blurb: 'Neural networks, from first principles to modern architectures.',
+    lib: byTitle('AI for Beginners') },
+  { id: 'llm', label: 'Language and LLMs', icon: '¶', tone: 'rose', topics: ['nlp', 'llms'], blurb: 'Natural language processing and large language models.',
+    lib: byTitle('Python for GenAI') },
+  { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI and machine learning applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
+  { id: 'python', label: 'Python and Jupyter', icon: '❯_', tone: 'teal', topics: ['programming'], blurb: 'Programming courses and hands-on Python and Jupyter notebooks.', lib: bySubject('python') },
+  { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: [] as string[], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
+  { id: 'algo', label: 'Algorithms and interviews', icon: '⟲', tone: 'green', topics: [] as string[], blurb: 'Data structures, algorithms and interview preparation.',
+    lib: byTitle('Coding Interview University', 'Programming Projects') },
+  { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },
 ];
+const tabTopicsJson = JSON.stringify(Object.fromEntries(subjectTabs.map((t) => [t.id, t.topics])));
 
 const home = homeUrl(Astro.site);
 const { universities, courses: all, paths } = await loadData();
@@ -93,25 +101,20 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   <header class="topbar" id="top">
     <div class="topbar-inner">
       <a class="brand" href={base}><span class="brand-mark" aria-hidden="true">OLH</span><span class="brand-name">Open Lecture Hall</span></a>
-      <nav class="topnav" aria-label="Site">
-        <a href="#courses">University courses</a>
-        <a href="#start-here-title">Start here</a>
-        <a href="#archived">Library</a>
-        <a href="#about">About</a>
-      </nav>
+      <div class="top-search" role="search">
+        <label for="search" class="visually-hidden">Search all courses</label>
+        <input type="search" id="search" placeholder="Search all courses and topics" autocomplete="off" />
+      </div>
     </div>
   </header>
 
-  <section class="hero" aria-labelledby="hero-title">
+  <section class="hero hero--compact" aria-labelledby="hero-title">
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">Free · Open · University-grade</p>
         <h1 id="hero-title">Open Lecture Hall</h1>
         <p class="hero-lede">Free courses and open learning material in artificial intelligence, machine learning, Python, Jupyter,
           computer science and algorithms, from leading universities and well-loved open projects. All in one place.
           Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
-        <p class="hero-actions"><a class="hero-button hero-button--primary" href="#courses">Browse university courses</a>
-          <a class="hero-button" href="#archived">Open the library</a></p>
       </div>
       <ul class="hero-stats" aria-label="At a glance">
         {stats.map((s) => (
@@ -120,32 +123,45 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
       </ul>
     </div>
-    <div class="hero-unis" role="group" aria-label="Show courses from one university or institute">{sections.map(({ uni, courses }) => <a class="hero-uni" href={`?uni=${uni.id}#courses`} data-uni={uni.id} aria-pressed="false">{uni.short}<span class="hero-uni-count">{courses.length}</span></a>)}</div>
   </section>
 
-  <div class="container">
-    <section class="subjects" aria-labelledby="subjects-title">
-      <h2 id="subjects-title">Explore by subject</h2>
-      <ul class="subject-grid">
-        {subjects.map((sub) => (
-          <li><a class={`subject subject--${sub.tone}`} href={sub.href}><span class="subject-icon" aria-hidden="true">{sub.icon}</span>{sub.label}</a></li>
-        ))}
-      </ul>
-    </section>
+  <nav class="tabbar" aria-label="Sections">
+    <div class="tabbar-inner" role="tablist">
+      <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>Universities &amp; Institutes</button>
+      {subjectTabs.map((t) => (
+        <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
+      ))}
+      <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
+      <button type="button" role="tab" class="tab" data-tab="library" aria-selected="false"><span class="tab-icon" aria-hidden="true">📚</span>Archived content</button>
+    </div>
+  </nav>
 
-    <div class="layout">
-      <aside class="sidebar" aria-label="Search and filters">
-        <h2 class="sidebar-title">Find a course</h2>
-    <div class="toolbar" role="search">
-      <div class="search-bar">
-        <label for="search" class="visually-hidden">Search courses</label>
-        <input type="search" id="search" placeholder="Search courses or topics" autocomplete="off" />
-        <kbd class="search-hint" aria-hidden="true">/</kbd>
-      </div>
+  <div class="container page">
+    <div class="results-head" id="results-head" hidden>
+      <h2>Search results</h2>
       <p class="search-status"><span id="search-status" role="status" aria-live="polite">{all.length} courses</span>
         <button type="button" class="link-button" id="clear-all" hidden>Clear search and filters</button></p>
     </div>
 
+    <!-- Universities & Institutes: one subtab per institution -->
+    <div class="panel-head" data-panel="unis">
+      <div class="subtabs" role="tablist" aria-label="Universities and institutes">
+        {sections.map(({ uni, courses }, i) => (
+          <button type="button" role="tab" class="subtab" data-uni={uni.id} aria-selected={i === 0 ? 'true' : 'false'}>
+            <img src={`${base}images/logos/${uni.logo}`} alt="" width="22" height="22" loading="lazy" />{uni.short}<span class="chip-count">{courses.length}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    {subjectTabs.map((t) => (
+      <div class="panel-head" data-panel={t.id} hidden>
+        <h2 class={`panel-title panel-title--${t.tone}`}><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</h2>
+        <p class="panel-blurb">{t.blurb}</p>
+      </div>
+    ))}
+
+    <div class="filters-row" id="filters-row">
       <div class="filters" id="filters" hidden>
         <div class="filter-group" role="group" aria-labelledby="f-level">
           <span class="filter-label" id="f-level">Level</span>
@@ -155,68 +171,23 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           <span class="filter-label" id="f-video">Videos</span>
           <button type="button" class="chip" data-filter="video" data-value="1" aria-pressed="false" aria-describedby="f-video">Has lecture videos<span class="chip-count">{withVideos}</span></button>
         </div>
-        <div class="filter-group" role="group" aria-labelledby="f-topic">
-          <span class="filter-label" id="f-topic">Topic</span>
-          {mainTopics.map((t) => (
-            <button type="button" class="chip" data-filter="topic" data-value={t.id} aria-pressed="false">{t.label}<span class="chip-count">{t.n}</span></button>
+        <!-- Topics are chosen with the subject tabs; these stay for shared ?topic= links. -->
+        <div class="filter-group" hidden>
+          {topics.map((t) => (
+            <button type="button" class="chip" data-filter="topic" data-value={t.id} aria-pressed="false">{t.label}</button>
           ))}
-          <button type="button" class="chip chip--more" id="more-topics-toggle" aria-expanded="false" aria-controls="more-topics">More topics</button>
-          <span id="more-topics" class="more-topics" hidden>
-            {moreTopics.map((t) => (
-              <button type="button" class="chip" data-filter="topic" data-value={t.id} aria-pressed="false">{t.label}<span class="chip-count">{t.n}</span></button>
-            ))}
-          </span>
+          <button type="button" id="more-topics-toggle" hidden>More topics</button><span id="more-topics" hidden></span>
         </div>
       </div>
-        <h2 class="sidebar-title">Universities &amp; institutes</h2>
-      <nav class="uni-nav" aria-label="Universities">
-        <ul>
-          {sections.map(({ uni, courses }) => (
-            <li><a href={`#${uni.id}`}><img src={`${base}images/logos/${uni.logo}`} alt="" width="22" height="22" loading="lazy" />{uni.short}<span class="chip-count">{courses.length}</span></a></li>
-          ))}
-        </ul>
-      </nav>
-      </aside>
-
-      <main id="courses">
       <p class="legend">
         <span class="course-link video-link sample">YT25</span> lecture videos
-        <span class="course-link sample">2025</span> course page for that year. Symbols mark the term:
-        <span class="season season--w" aria-hidden="true">&#10052;&#xFE0E;</span>Winter, <span class="season season--s" aria-hidden="true">&#10047;</span>Spring,
-        <span class="season season--u" aria-hidden="true">&#9728;&#xFE0E;</span>Summer, <span class="season season--f" aria-hidden="true">&#127809;</span>Fall.
-        Links open in a new tab.
+        <span class="course-link sample">2025</span> course page.
+        <span class="season season--w" aria-hidden="true">&#10052;&#xFE0E;</span>Winter <span class="season season--s" aria-hidden="true">&#10047;</span>Spring
+        <span class="season season--u" aria-hidden="true">&#9728;&#xFE0E;</span>Summer <span class="season season--f" aria-hidden="true">&#127809;</span>Fall
       </p>
+    </div>
 
-      <div class="intro-blocks" id="intro-blocks">
-        <section class="start-here" aria-labelledby="start-here-title">
-          <h2 id="start-here-title">Start here</h2>
-          <p class="start-here-lede">Short paths through the list, for when you are not sure where to begin.</p>
-          <div class="paths">
-            {paths.map((p) => (
-              <article class="path">
-                <h3>{p.title}</h3>
-                <p class="path-description">{p.description}</p>
-                <ol>
-                  {p.steps.map((step) => {
-                    const c = byId.get(step.course.id)!;
-                    return <li><a href={`#${c.id}`}><span class="path-course">{uniShort.get(c.university.id)} {heading(c)}</span></a><span class="path-note">{step.note}</span></li>;
-                  })}
-                </ol>
-              </article>
-            ))}
-          </div>
-        </section>
-        {recent.length > 0 && (
-          <section class="recent" aria-labelledby="recent-title">
-            <h2 id="recent-title">Recently added</h2>
-            <ul>
-              {recent.map((a) => <li><time datetime={a.date}>{dateText(a.date, { month: 'short', day: 'numeric' })}</time> <a href={`#${a.course}`}>{a.title}</a></li>)}
-            </ul>
-            <p class="recent-more"><a href={`${base}feed.xml`}>Follow new additions (Atom feed)</a></p>
-          </section>
-        )}
-      </div>
-
+    <main id="courses">
       {sections.map(({ uni, courses }) => (
         <section class="university-section" id={uni.id} aria-labelledby={`${uni.id}-name`}>
           <div class="university-header">
@@ -225,19 +196,67 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
             <span class="university-count">{courses.length} {courses.length === 1 ? 'course' : 'courses'}</span>
           </div>
           <div class="courses-grid">
-            {courses.map((course) => <CourseCard course={course} universityName={`${uni.name} ${uni.short}`} />)}
+            {courses.map((course) => <CourseCard course={course} universityName={uni.name} />)}
           </div>
         </section>
       ))}
       <div class="no-results" id="no-results" hidden>
-        <p>No courses match your search.</p>
+        <p>No courses match.</p>
         <p><button type="button" class="link-button" id="clear-empty">Clear search and filters</button> or
-          <a href="https://github.com/askraja/askraja-aicourses/issues/new?template=suggest-a-course.yml">suggest a course</a>.</p>
+          <a href={`${REPO}/issues/new?template=suggest-a-course.yml`}>suggest a course</a>.</p>
       </div>
-      </main>
+    </main>
+
+    {subjectTabs.filter((t) => t.lib.length).map((t) => (
+      <section class="panel-lib" data-panel={t.id} hidden aria-label={`${t.label}: library`}>
+        <h3 class="shelf-title">From the library</h3>
+        <div class="archived-grid">
+          {t.lib.map((a) => (
+            <article class="archived-card">
+              <h4><a href={a.copy ? `${REPO}/tree/main/archive/${a.folder}` : originalUrl(a)} target="_blank" rel="noopener">{a.title}</a></h4>
+              <p class="archived-description">{a.description}</p>
+              <p class="archived-credit">By <a href={`https://github.com/${a.original.split('/')[0]}`} target="_blank" rel="noopener">{a.author}</a> · {a.license}</p>
+              <p class="archived-links">
+                {a.copy && <a class="course-link" href={`${REPO}/tree/main/archive/${a.folder}`} target="_blank" rel="noopener">Archived copy</a>}
+                <a class="course-link archived-original" href={originalUrl(a)} target="_blank" rel="noopener">{a.copy ? 'Original project' : 'Open resource'}</a>
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <div class="intro-blocks panel" id="intro-blocks" data-panel="start" hidden>
+      <section class="start-here" aria-labelledby="start-here-title">
+        <h2 id="start-here-title">Start here</h2>
+        <p class="start-here-lede">Short paths through the list, for when you are not sure where to begin.</p>
+        <div class="paths">
+          {paths.map((p) => (
+            <article class="path">
+              <h3>{p.title}</h3>
+              <p class="path-description">{p.description}</p>
+              <ol>
+                {p.steps.map((step) => {
+                  const c = byId.get(step.course.id)!;
+                  return <li><a href={`#${c.id}`} data-goto={c.id}><span class="path-course">{uniShort.get(c.university.id)} {heading(c)}</span></a><span class="path-note">{step.note}</span></li>;
+                })}
+              </ol>
+            </article>
+          ))}
+        </div>
+      </section>
+      {recent.length > 0 && (
+        <section class="recent" aria-labelledby="recent-title">
+          <h2 id="recent-title">Recently added</h2>
+          <ul>
+            {recent.map((a) => <li><time datetime={a.date}>{dateText(a.date, { month: 'short', day: 'numeric' })}</time> <a href={`#${a.course}`} data-goto={a.course}>{a.title}</a></li>)}
+          </ul>
+          <p class="recent-more"><a href={`${base}feed.xml`}>Follow new additions (Atom feed)</a></p>
+        </section>
+      )}
     </div>
 
-    <section class="archived" id="archived" aria-labelledby="archived-title">
+    <section class="archived panel" id="archived" data-panel="library" hidden aria-labelledby="archived-title">
       <p class="archived-eyebrow">Free content archived from the web</p>
       <h2 id="archived-title">Archived Content from the Web</h2>
       <p class="archived-lede">Free, openly published learning material, archived in this site's repository so it stays available.
@@ -272,12 +291,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <p>Free courses and open learning material, curated in one place. Updated {updated}; course links are checked weekly.</p>
       </div>
       <div>
-        <p class="footer-heading">Explore</p>
-        <ul><li><a href="#courses">University courses</a></li><li><a href="#archived">Library</a></li><li><a href={`${base}feed.xml`}>Atom feed</a></li><li><a href={`${base}courses.json`}>Data (JSON)</a></li></ul>
-      </div>
-      <div>
         <p class="footer-heading">Contribute</p>
-        <ul><li><a href={`${REPO}/issues/new?template=suggest-a-course.yml`}>Suggest a course</a></li><li><a href={`${REPO}/issues/new?template=broken-link.yml`}>Report a broken link</a></li><li><a href={REPO}>Source on GitHub</a></li></ul>
+        <ul><li><a href={`${REPO}/issues/new?template=suggest-a-course.yml`}>Suggest a course</a></li><li><a href={`${REPO}/issues/new?template=broken-link.yml`}>Report a broken link</a></li><li><a href={REPO}>Source on GitHub</a></li><li><a href={`${base}feed.xml`}>Atom feed</a> · <a href={`${base}courses.json`}>Data (JSON)</a></li></ul>
       </div>
       <div>
         <p class="footer-heading">Credits</p>
@@ -288,67 +303,85 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   </footer>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
-  <script>
-    // Search and filters: a card shows when it matches every search word and every chosen filter;
-    // a section with no matching card hides entirely. The state is kept in the address bar
-    // (?q=transformers&level=intro&topic=nlp&video=1), so it survives a reload and can be shared.
-    const input = document.getElementById('search') as HTMLInputElement;
-    const sections = [...document.querySelectorAll<HTMLElement>('.university-section')];
-    const cards = [...document.querySelectorAll<HTMLElement>('.course-card')];
-    const empty = document.getElementById('no-results') as HTMLElement;
-    const status = document.getElementById('search-status') as HTMLElement;
-    const clearAll = document.getElementById('clear-all') as HTMLButtonElement;
-    const filtersBox = document.getElementById('filters') as HTMLElement;
-    const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-filter]')];
-    const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const filters: Record<string, string> = {}; // level, topic, video, uni: one value each
-    const uniButtons = [...document.querySelectorAll<HTMLAnchorElement>('.hero-uni[data-uni]')];
-    const intro = document.getElementById('intro-blocks') as HTMLElement;
+  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson) }}>
+    // Tabs: "Universities & Institutes" shows one institution at a time (a subtab each); a subject tab
+    // shows the courses on that subject from every institution, plus library collections; "Start
+    // here" and "Archived content" are their own panels. Typing in the search box searches
+    // everything. State lives in the address bar (?tab=ml, ?tab=unis&uni=nih, ?q=...), so a view can be shared.
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => [...document.querySelectorAll(sel)];
+    const input = $('#search');
+    const sections = $$('.university-section');
+    const cards = $$('.course-card');
+    const empty = $('#no-results');
+    const status = $('#search-status');
+    const clearAll = $('#clear-all');
+    const resultsHead = $('#results-head');
+    const filtersBox = $('#filters');
+    const chips = $$('.chip[data-filter]');
+    const tabs = $$('.tab[data-tab]');
+    const subtabs = $$('.subtab[data-uni]');
+    const panels = $$('[data-panel]');
+    const catalogue = $('#courses');
+    const filtersRow = $('#filters-row');
+    const filters = {}; // level, video (and topic from old shared links)
+    const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    let tab = 'unis';
+    let uni = subtabs[0]?.dataset.uni;
 
-    // "New" badge for 60 days after a course's `added` date, worked out here so it does not
-    // depend on when the page was last built.
     const NEW_FOR = 60 * 24 * 3600 * 1000;
     for (const card of cards) {
       const added = card.dataset.added && Date.parse(card.dataset.added);
       if (added && Date.now() - added < NEW_FOR) card.classList.add('is-new');
     }
 
-    // Short terms ("rl", "ml") match whole words only, so "rl" does not match "real-world".
-    const matcher = (term: string) => {
-      if (term.length > 3) return (text: string) => text.includes(term);
+    const matcher = (term) => {
+      if (term.length > 3) return (text) => text.includes(term);
       const re = new RegExp(`(^|[^a-z0-9])${escape(term)}($|[^a-z0-9])`);
-      return (text: string) => re.test(text);
+      return (text) => re.test(text);
     };
-    const fits = (card: HTMLElement) =>
-      (!filters.level || card.dataset.level === filters.level) &&
-      (!filters.topic || (card.dataset.topics ?? '').split(' ').includes(filters.topic)) &&
-      (!filters.video || card.dataset.video === '1');
 
     function apply() {
       const tests = input.value.toLowerCase().split(/\s+/).filter(Boolean).map(matcher);
+      const searching = tests.length > 0 || !!filters.topic;
+      const topicsForTab = TAB_TOPICS[tab] ?? [];
+      const showCatalogue = searching || tab === 'unis' || topicsForTab.length > 0;
       let shown = 0;
       for (const section of sections) {
         let visible = 0;
-        const inUni = !filters.uni || section.id === filters.uni;
-        for (const card of section.querySelectorAll<HTMLElement>('.course-card')) {
-          const match = inUni && fits(card) && tests.every((test) => test(card.dataset.search ?? ''));
+        const uniOk = searching || tab !== 'unis' || section.id === uni;
+        for (const card of section.querySelectorAll('.course-card')) {
+          const cardTopics = (card.dataset.topics ?? '').split(' ');
+          const match = uniOk && showCatalogue &&
+            (!filters.level || card.dataset.level === filters.level) &&
+            (!filters.video || card.dataset.video === '1') &&
+            (filters.topic ? cardTopics.includes(filters.topic) : searching || tab === 'unis' || topicsForTab.some((t) => cardTopics.includes(t))) &&
+            tests.every((test) => test(card.dataset.search ?? ''));
           card.hidden = !match;
           if (match) visible++;
         }
         section.hidden = visible === 0;
         shown += visible;
       }
-      const active = tests.length > 0 || Object.keys(filters).length > 0;
-      intro.hidden = active; // "Start here" and "Recently added" step aside while searching
-      empty.hidden = shown > 0;
+      document.body.dataset.view = searching ? 'search' : tab;
+      catalogue.hidden = !showCatalogue;
+      filtersRow.hidden = !showCatalogue;
+      for (const p of panels) p.hidden = searching || p.dataset.panel !== tab;
+      resultsHead.hidden = !searching && !filters.level && !filters.video;
+      empty.hidden = !showCatalogue || shown > 0;
+      const active = searching || !!filters.level || !!filters.video;
       clearAll.hidden = !active;
-      status.textContent = active ? `${shown} of ${cards.length} courses` : `${cards.length} courses`;
-      for (const b of uniButtons) b.setAttribute('aria-pressed', String(filters.uni === b.dataset.uni));
-      for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter!] === chip.dataset.value));
+      status.textContent = `${shown} of ${cards.length} courses`;
+      for (const t of tabs) t.setAttribute('aria-selected', String(!searching && t.dataset.tab === tab));
+      for (const s of subtabs) s.setAttribute('aria-selected', String(s.dataset.uni === uni));
+      for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter] === chip.dataset.value));
       const url = new URL(location.href);
-      const q = input.value.trim();
-      q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
-      for (const key of ['level', 'topic', 'video', 'uni']) filters[key] ? url.searchParams.set(key, filters[key]) : url.searchParams.delete(key);
+      url.hash = '';
+      const set = (k, v) => (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
+      set('q', input.value.trim());
+      set('tab', tab === 'unis' ? '' : tab);
+      set('uni', tab === 'unis' && uni !== subtabs[0]?.dataset.uni ? uni : '');
+      for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
     }
 
@@ -356,45 +389,51 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       input.value = '';
       for (const key of Object.keys(filters)) delete filters[key];
       apply();
-      input.focus();
     }
 
-    // A chip toggles its filter; choosing another value in the same group replaces it.
+    const tabbar = $('.tabbar');
+    const toTopOfContent = () => { const y = tabbar.getBoundingClientRect().top + scrollY - 60; if (scrollY > y) scrollTo({ top: y }); };
+    for (const t of tabs) t.addEventListener('click', () => { tab = t.dataset.tab; input.value = ''; delete filters.topic; apply(); toTopOfContent(); });
+    for (const s of subtabs) s.addEventListener('click', () => { tab = 'unis'; uni = s.dataset.uni; input.value = ''; delete filters.topic; apply(); });
     filtersBox.addEventListener('click', (event) => {
-      const chip = (event.target as Element).closest<HTMLButtonElement>('.chip[data-filter]');
+      const chip = event.target.closest('.chip[data-filter]');
       if (!chip) return;
-      const key = chip.dataset.filter!;
-      filters[key] === chip.dataset.value ? delete filters[key] : (filters[key] = chip.dataset.value!);
+      const key = chip.dataset.filter;
+      filters[key] === chip.dataset.value ? delete filters[key] : (filters[key] = chip.dataset.value);
       apply();
     });
-    const moreToggle = document.getElementById('more-topics-toggle') as HTMLButtonElement;
-    const moreTopics = document.getElementById('more-topics') as HTMLElement;
-    moreToggle.addEventListener('click', () => {
-      moreTopics.hidden = !moreTopics.hidden;
-      moreToggle.setAttribute('aria-expanded', String(!moreTopics.hidden));
-      moreToggle.textContent = moreTopics.hidden ? 'More topics' : 'Fewer topics';
-    });
-
     input.addEventListener('input', apply);
     input.addEventListener('keydown', (event) => { if (event.key === 'Escape' && input.value) { event.preventDefault(); input.value = ''; apply(); } });
     clearAll.addEventListener('click', reset);
-    document.getElementById('clear-empty')!.addEventListener('click', reset);
+    $('#clear-empty').addEventListener('click', reset);
 
-    // "/" jumps to the search box from anywhere on the page, unless the reader is typing.
-    document.addEventListener('keydown', (event) => {
-      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
-      const el = document.activeElement as HTMLElement | null;
-      if (el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName))) return;
-      event.preventDefault();
-      input.focus();
-      input.select();
+    // Links to a course (Start here, Recently added, #course in the address) open its institution's subtab.
+    function goTo(id) {
+      const card = document.getElementById(id);
+      if (!card || !card.classList.contains('course-card')) return false;
+      tab = 'unis'; uni = card.closest('.university-section').id; input.value = '';
+      for (const key of Object.keys(filters)) delete filters[key];
+      apply();
+      card.scrollIntoView({ block: 'center' });
+      card.classList.add('is-flash'); setTimeout(() => card.classList.remove('is-flash'), 1600);
+      return true;
+    }
+    document.addEventListener('click', (event) => {
+      const a = event.target.closest('a[data-goto]');
+      if (a && goTo(a.dataset.goto)) event.preventDefault();
     });
 
-    // "+N" shows a card's older editions; the button then reads "Less".
-    document.getElementById('courses')!.addEventListener('click', (event) => {
-      const toggle = (event.target as Element).closest<HTMLButtonElement>('.more-toggle');
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+      const el = document.activeElement;
+      if (el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName))) return;
+      event.preventDefault(); input.focus(); input.select();
+    });
+
+    catalogue.addEventListener('click', (event) => {
+      const toggle = event.target.closest('.more-toggle');
       if (!toggle) return;
-      const card = toggle.closest('.course-card')!;
+      const card = toggle.closest('.course-card');
       const open = card.classList.toggle('is-expanded');
       const title = card.querySelector('.course-title')?.textContent ?? '';
       toggle.setAttribute('aria-expanded', String(open));
@@ -402,8 +441,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       toggle.setAttribute('aria-label', open ? `Show fewer editions of ${title}` : `Show ${toggle.dataset.count} more editions of ${title}`);
     });
 
-    // A "Top" button appears once the reader is more than a screen down the page.
-    const toTop = document.getElementById('to-top') as HTMLElement;
+    const toTop = $('#to-top');
     const onScroll = () => { toTop.hidden = scrollY < innerHeight * 1.5; };
     addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -411,20 +449,24 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     filtersBox.hidden = false;
     const params = new URLSearchParams(location.search);
     input.value = params.get('q') ?? '';
-    for (const key of ['level', 'topic', 'video']) {
+    const tabParam = params.get('tab');
+    if (tabParam && tabs.some((t) => t.dataset.tab === tabParam)) tab = tabParam;
+    const uniParam = params.get('uni');
+    if (uniParam && subtabs.some((s) => s.dataset.uni === uniParam)) { uni = uniParam; tab = 'unis'; }
+    // Old links: ?topic=healthcare opens the matching subject tab.
+    const topicParam = params.get('topic');
+    if (topicParam) {
+      const match = Object.entries(TAB_TOPICS).find(([, ts]) => ts.includes(topicParam));
+      if (match) tab = match[0]; else if (chips.some((c) => c.dataset.value === topicParam)) filters.topic = topicParam;
+    }
+    for (const key of ['level', 'video']) {
       const value = params.get(key);
       if (value && chips.some((c) => c.dataset.filter === key && c.dataset.value === value)) filters[key] = value;
     }
-    const uniParam = params.get('uni');
-    if (uniParam && uniButtons.some((b) => b.dataset.uni === uniParam)) filters.uni = uniParam;
-    // University buttons in the hero filter the list to that university; a second click clears it.
-    for (const b of uniButtons) b.addEventListener('click', (event) => {
-      event.preventDefault();
-      filters.uni === b.dataset.uni ? delete filters.uni : (filters.uni = b.dataset.uni!);
-      apply();
-      document.getElementById('courses')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-    if (filters.topic && moreTopics.querySelector(`[data-value="${filters.topic}"]`)) moreToggle.click();
-    apply();
+    const hash = decodeURIComponent(location.hash.slice(1));
+    if (hash === 'archived' || hash.startsWith('shelf-')) tab = 'library';
+    if (hash === 'start-here-title') tab = 'start';
+    if (subtabs.some((s) => s.dataset.uni === hash)) { tab = 'unis'; uni = hash; }
+    if (!(hash && goTo(hash))) apply();
   </script>
 </Base>
