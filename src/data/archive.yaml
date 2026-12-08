@@ -1,0 +1,73 @@
+# Free learning material archived from the web. `copy: true` means a full copy lives in archive/<folder>/;
+# projects without a license are linked to the original only, since they don't allow copies.
+# All credit belongs to the original authors; each copy keeps the original license.
+- title: AI for Beginners
+  subject: ai
+  description: A 12-week, 24-lesson curriculum on artificial intelligence, from symbolic AI to neural networks, computer vision and NLP.
+  folder: AI-For-Beginners
+  original: microsoft/AI-For-Beginners
+  author: Microsoft
+  license: MIT
+  copy: true
+- title: ML for Beginners
+  subject: ai
+  description: Twelve weeks, 26 lessons and 52 quizzes on classic machine learning, built around Scikit-learn.
+  folder: ML-For-Beginners
+  original: microsoft/ML-For-Beginners
+  author: Microsoft
+  license: MIT
+  copy: true
+- title: Python for GenAI
+  subject: python
+  description: A six-day, structured Python foundation for people starting out in generative AI, with hands-on exercises.
+  original: vchandu111/python-for-genai
+  author: vchandu111
+  license: No license stated
+  copy: false
+- title: Homemade Machine Learning
+  subject: python
+  description: Popular machine-learning algorithms implemented from scratch in Python, with interactive Jupyter demos and the math explained.
+  folder: homemade-machine-learning
+  original: trekhleb/homemade-machine-learning
+  author: Oleksii Trekhleb
+  license: MIT
+  copy: true
+- title: Programming Projects
+  subject: cs
+  description: A list of practical projects that anyone can solve in any programming language.
+  folder: Programming-Projects
+  original: karan/Projects
+  author: Karan Goel
+  license: MIT
+  copy: true
+- title: Machine Learning Collection
+  subject: ai
+  description: A collection of machine-learning technology, tools and learning resources from Microsoft and its subsidiaries.
+  folder: machine-learning-collection
+  original: microsoft/machine-learning-collection
+  author: Microsoft
+  license: MIT
+  copy: true
+- title: CS Video Courses
+  subject: cs
+  description: A large index of computer-science university courses that have full video lectures.
+  original: Developer-Y/cs-video-courses
+  author: Developer-Y
+  license: No license stated
+  copy: false
+- title: Coding Interview University
+  subject: cs
+  description: A complete computer-science study plan for becoming a software engineer.
+  folder: coding-interview-university
+  original: jwasham/coding-interview-university
+  author: John Washam
+  license: CC BY-SA 4.0
+  copy: true
+- title: Intro Python for Machine Learning
+  subject: python
+  description: Teaching material introducing Python for data analysis and machine learning.
+  folder: intro-python-for-machine-learning
+  original: Tebs-Lab/intro-python-for-machine-learning
+  author: Tebs Lab
+  license: Unlicense
+  copy: true

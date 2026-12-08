@@ -3,6 +3,26 @@ import Base from '../layouts/Base.astro';
 import CourseCard from '../components/CourseCard.astro';
 import { LEVELS, LEVEL_LABELS, TOPIC_LABELS } from '../data/schema.mjs';
 import { additions, base, heading, homeUrl, loadData } from '../lib/site';
+import { readFileSync } from 'node:fs';
+import yaml from 'js-yaml';
+
+type Archived = { title: string; subject: string; description: string; folder?: string; copy: boolean; original: string; author: string; license: string };
+const archived = yaml.load(readFileSync('src/data/archive.yaml', 'utf8')) as Archived[];
+const REPO = 'https://github.com/askraja/askraja-aicourses';
+const SITE_NAME = 'Open Lecture Hall';
+const shelves = [
+  { id: 'ai', title: 'AI and machine learning', blurb: 'Full curricula and from-scratch implementations.' },
+  { id: 'python', title: 'Python and Jupyter', blurb: 'Notebooks and hands-on Python for data and AI.' },
+  { id: 'cs', title: 'Computer science and algorithms', blurb: 'Study plans, video lectures and practice projects.' },
+].map((sh) => ({ ...sh, items: archived.filter((a) => a.subject === sh.id) }));
+const subjects = [
+  { label: 'Machine learning', href: '?topic=machine-learning#courses', icon: '∑', tone: 'indigo' },
+  { label: 'Deep learning', href: '?topic=deep-learning#courses', icon: '⧉', tone: 'violet' },
+  { label: 'Language and LLMs', href: '?topic=nlp#courses', icon: '¶', tone: 'rose' },
+  { label: 'Python and Jupyter', href: '#shelf-python', icon: '❯_', tone: 'teal' },
+  { label: 'Computer science', href: '#shelf-cs', icon: '⌘', tone: 'amber' },
+  { label: 'Algorithms and interviews', href: '#shelf-cs', icon: '⟲', tone: 'green' },
+];
 
 const home = homeUrl(Astro.site);
 const { universities, courses: all, paths } = await loadData();
@@ -43,7 +63,7 @@ const uniById = new Map(universities.map((u) => [u.id, u]));
 const structured = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Free ML Courses',
+  name: 'Open Lecture Hall',
   url: home,
   numberOfItems: all.length,
   itemListElement: all.map((c, i) => {
@@ -64,24 +84,53 @@ const structured = {
 const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
 ---
 
-<Base title="Free ML Courses from Top Universities" description={description}>
+<Base title="Open Lecture Hall: free university courses in AI, Python and computer science" description={description}>
   <script type="application/ld+json" slot="head" set:html={structuredJson} />
-  <div class="container">
-    <header class="header" id="top">
-      <img class="site-logo" src={`${base}images/logo.svg`} alt="" width="72" height="72" />
-      <p class="eyebrow">Open courseware · Curated reading room</p>
-      <h1>Free ML Courses</h1>
-      <p>Machine-learning courses from leading universities, gathered in one searchable page. Every course is free to follow online.</p>
-      <p class="hero-unis" aria-label="Universities">{shorts.map((u) => <span class="hero-uni">{u}</span>)}</p>
-      <p class="hero-actions"><a class="hero-button hero-button--primary" href="#courses">Browse the courses</a>
-        <a class="hero-button" href="#start-here-title">Where to start</a></p>
-      <ul class="stats" aria-label="Collection at a glance">
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a class="brand" href={base}><span class="brand-mark" aria-hidden="true">OLH</span><span class="brand-name">Open Lecture Hall</span></a>
+      <nav class="topnav" aria-label="Site">
+        <a href="#courses">University courses</a>
+        <a href="#start-here-title">Start here</a>
+        <a href="#archived">Library</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Free · Open · University-grade</p>
+        <h1 id="hero-title">Open Lecture Hall</h1>
+        <p class="hero-lede">Free courses and open learning material in artificial intelligence, machine learning, Python, Jupyter,
+          computer science and algorithms, from leading universities and well-loved open projects. All in one place.</p>
+        <p class="hero-actions"><a class="hero-button hero-button--primary" href="#courses">Browse university courses</a>
+          <a class="hero-button" href="#archived">Open the library</a></p>
+      </div>
+      <ul class="hero-stats" aria-label="At a glance">
         {stats.map((s) => (
-          <li class="stat"><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
+          <li><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
+        ))}
+        <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
+      </ul>
+    </div>
+    <div class="hero-unis" aria-label="Universities">{shorts.map((u) => <span class="hero-uni">{u}</span>)}</div>
+  </section>
+
+  <div class="container">
+    <section class="subjects" aria-labelledby="subjects-title">
+      <h2 id="subjects-title">Explore by subject</h2>
+      <ul class="subject-grid">
+        {subjects.map((sub) => (
+          <li><a class={`subject subject--${sub.tone}`} href={sub.href}><span class="subject-icon" aria-hidden="true">{sub.icon}</span>{sub.label}</a></li>
         ))}
       </ul>
-    </header>
+    </section>
 
+    <div class="layout">
+      <aside class="sidebar" aria-label="Search and filters">
+        <h2 class="sidebar-title">Find a course</h2>
     <div class="toolbar" role="search">
       <div class="search-bar">
         <label for="search" class="visually-hidden">Search courses</label>
@@ -92,7 +141,6 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <button type="button" class="link-button" id="clear-all" hidden>Clear search and filters</button></p>
     </div>
 
-    <main id="courses">
       <div class="filters" id="filters" hidden>
         <div class="filter-group" role="group" aria-labelledby="f-level">
           <span class="filter-label" id="f-level">Level</span>
@@ -115,7 +163,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           </span>
         </div>
       </div>
-
+        <h2 class="sidebar-title">Universities</h2>
       <nav class="uni-nav" aria-label="Universities">
         <ul>
           {sections.map(({ uni, courses }) => (
@@ -123,7 +171,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           ))}
         </ul>
       </nav>
+      </aside>
 
+      <main id="courses">
       <p class="legend">
         <span class="course-link video-link sample">YT25</span> lecture videos
         <span class="course-link sample">2025</span> course page for that year. Symbols mark the term:
@@ -179,14 +229,58 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <p><button type="button" class="link-button" id="clear-empty">Clear search and filters</button> or
           <a href="https://github.com/askraja/askraja-aicourses/issues/new?template=suggest-a-course.yml">suggest a course</a>.</p>
       </div>
-    </main>
+      </main>
+    </div>
 
-    <footer class="footer">
-      <p>Know a free course that belongs here? <a href="https://github.com/askraja/askraja-aicourses/issues/new?template=suggest-a-course.yml">Suggest it on GitHub</a>.</p>
-      <p class="footer-small">Updated {updated}; links are checked weekly. · <a href={`${base}feed.xml`}>Atom feed</a> · <a href={`${base}courses.json`}>Data (JSON)</a> · <a href="#top">Back to top</a></p>
-      <p class="footer-small">Course content belongs to its universities and lecturers; this page only links to it. · <a href="https://github.com/askraja/askraja-aicourses">Source</a> · Based on <a href="https://github.com/kabartay/openunivcourses">openunivcourses</a> by Mukharbek Organokov · MIT License</p>
-    </footer>
+    <section class="archived" id="archived" aria-labelledby="archived-title">
+      <p class="archived-eyebrow">Free content archived from the web</p>
+      <h2 id="archived-title">Archived Content from the Web</h2>
+      <p class="archived-lede">Free, openly published learning material, archived in this site's repository so it stays available.
+        All credit belongs to the original authors: each archived copy keeps its original license and a note naming its source.
+        Two collections have no license, so they are linked rather than copied.</p>
+      {shelves.map((sh) => (
+        <div class="shelf" id={`shelf-${sh.id}`}>
+          <h3 class="shelf-title">{sh.title}</h3>
+          <p class="shelf-blurb">{sh.blurb}</p>
+          <div class="archived-grid">
+            {sh.items.map((a) => (
+              <article class="archived-card">
+                <h4><a href={a.copy ? `${REPO}/tree/main/archive/${a.folder}` : `https://github.com/${a.original}`} target="_blank" rel="noopener">{a.title}</a></h4>
+                <p class="archived-description">{a.description}</p>
+                <p class="archived-credit">By <a href={`https://github.com/${a.original.split('/')[0]}`} target="_blank" rel="noopener">{a.author}</a> · {a.license}</p>
+                <p class="archived-links">
+                  {a.copy && <a class="course-link" href={`${REPO}/tree/main/archive/${a.folder}`} target="_blank" rel="noopener">Archived copy</a>}
+                  <a class="course-link archived-original" href={`https://github.com/${a.original}`} target="_blank" rel="noopener">Original project</a>
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      ))}
+    </section>
   </div>
+
+  <footer class="site-footer" id="about">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand">Open Lecture Hall</p>
+        <p>Free courses and open learning material, curated in one place. Updated {updated}; course links are checked weekly.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul><li><a href="#courses">University courses</a></li><li><a href="#archived">Library</a></li><li><a href={`${base}feed.xml`}>Atom feed</a></li><li><a href={`${base}courses.json`}>Data (JSON)</a></li></ul>
+      </div>
+      <div>
+        <p class="footer-heading">Contribute</p>
+        <ul><li><a href={`${REPO}/issues/new?template=suggest-a-course.yml`}>Suggest a course</a></li><li><a href={`${REPO}/issues/new?template=broken-link.yml`}>Report a broken link</a></li><li><a href={REPO}>Source on GitHub</a></li></ul>
+      </div>
+      <div>
+        <p class="footer-heading">Credits</p>
+        <p>Course content belongs to its universities and lecturers; library content belongs to its original authors. The course catalogue and site code come from{' '}
+          <a href="https://github.com/kabartay/openunivcourses">openunivcourses</a> by Mukharbek Organokov (MIT License).</p>
+      </div>
+    </div>
+  </footer>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
   <script>

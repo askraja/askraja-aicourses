@@ -1,4 +1,29 @@
-> **About this copy.** This repository is a copy of [kabartay/openunivcourses](https://github.com/kabartay/openunivcourses) by Mukharbek Organokov (MIT License, see [LICENSE](LICENSE)), taken from commit `dedc029` on 2026-12-08. It is published at https://askraja.github.io/askraja-aicourses/. The original site is https://kabartay.github.io/openunivcourses/.
+# Open Lecture Hall
+
+Free university courses and open learning material in AI, machine learning, Python, Jupyter, computer science and algorithms.
+Live site: https://askraja.github.io/askraja-aicourses/
+
+## Archived content from the web
+
+The [`archive/`](archive/) folder holds archived copies of free, openly licensed learning material. All credit belongs to the original authors;
+each folder keeps its original license file and an `ARCHIVE-NOTE.md` naming the source. Translations were left out of the two Microsoft courses.
+
+| Collection | Original | Author | License |
+|---|---|---|---|
+| [AI for Beginners](archive/AI-For-Beginners) | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | Microsoft | MIT |
+| [ML for Beginners](archive/ML-For-Beginners) | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Microsoft | MIT |
+| [Machine Learning Collection](archive/machine-learning-collection) | [microsoft/machine-learning-collection](https://github.com/microsoft/machine-learning-collection) | Microsoft | MIT |
+| [Homemade Machine Learning](archive/homemade-machine-learning) | [trekhleb/homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | Oleksii Trekhleb | MIT |
+| [Intro Python for Machine Learning](archive/intro-python-for-machine-learning) | [Tebs-Lab/intro-python-for-machine-learning](https://github.com/Tebs-Lab/intro-python-for-machine-learning) | Tebs Lab | Unlicense |
+| [Programming Projects](archive/Programming-Projects) | [karan/Projects](https://github.com/karan/Projects) | Karan Goel | MIT |
+| [Coding Interview University](archive/coding-interview-university) | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | John Washam | CC BY-SA 4.0 |
+
+Two more collections are linked from the site but not copied, because they have no license:
+[vchandu111/python-for-genai](https://github.com/vchandu111/python-for-genai) and [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses).
+
+## Credits
+
+> The course catalogue and site code are based on [kabartay/openunivcourses](https://github.com/kabartay/openunivcourses) by Mukharbek Organokov (MIT License, see [LICENSE](LICENSE)), taken from commit `dedc029` on 2026-12-08. It is published at https://askraja.github.io/askraja-aicourses/. The original site is https://kabartay.github.io/openunivcourses/.
 
 <p align="center">
   <img src="public/images/logo.svg" width="96" alt="openunivcourses logo">
