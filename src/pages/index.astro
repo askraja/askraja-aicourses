@@ -117,7 +117,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
       </ul>
     </div>
-    <div class="hero-unis" aria-label="Universities">{shorts.map((u) => <span class="hero-uni">{u}</span>)}</div>
+    <div class="hero-unis" role="group" aria-label="Show courses from one university or institute">{sections.map(({ uni, courses }) => <a class="hero-uni" href={`?uni=${uni.id}#courses`} data-uni={uni.id} aria-pressed="false">{uni.short}<span class="hero-uni-count">{courses.length}</span></a>)}</div>
   </section>
 
   <div class="container">
@@ -165,7 +165,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           </span>
         </div>
       </div>
-        <h2 class="sidebar-title">Universities</h2>
+        <h2 class="sidebar-title">Universities &amp; institutes</h2>
       <nav class="uni-nav" aria-label="Universities">
         <ul>
           {sections.map(({ uni, courses }) => (
@@ -298,7 +298,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const filtersBox = document.getElementById('filters') as HTMLElement;
     const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-filter]')];
     const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const filters: Record<string, string> = {}; // level, topic, video: one value each
+    const filters: Record<string, string> = {}; // level, topic, video, uni: one value each
+    const uniButtons = [...document.querySelectorAll<HTMLAnchorElement>('.hero-uni[data-uni]')];
     const intro = document.getElementById('intro-blocks') as HTMLElement;
 
     // "New" badge for 60 days after a course's `added` date, worked out here so it does not
@@ -325,8 +326,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       let shown = 0;
       for (const section of sections) {
         let visible = 0;
+        const inUni = !filters.uni || section.id === filters.uni;
         for (const card of section.querySelectorAll<HTMLElement>('.course-card')) {
-          const match = fits(card) && tests.every((test) => test(card.dataset.search ?? ''));
+          const match = inUni && fits(card) && tests.every((test) => test(card.dataset.search ?? ''));
           card.hidden = !match;
           if (match) visible++;
         }
@@ -338,11 +340,12 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       empty.hidden = shown > 0;
       clearAll.hidden = !active;
       status.textContent = active ? `${shown} of ${cards.length} courses` : `${cards.length} courses`;
+      for (const b of uniButtons) b.setAttribute('aria-pressed', String(filters.uni === b.dataset.uni));
       for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter!] === chip.dataset.value));
       const url = new URL(location.href);
       const q = input.value.trim();
       q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
-      for (const key of ['level', 'topic', 'video']) filters[key] ? url.searchParams.set(key, filters[key]) : url.searchParams.delete(key);
+      for (const key of ['level', 'topic', 'video', 'uni']) filters[key] ? url.searchParams.set(key, filters[key]) : url.searchParams.delete(key);
       history.replaceState(null, '', url);
     }
 
@@ -409,6 +412,15 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const value = params.get(key);
       if (value && chips.some((c) => c.dataset.filter === key && c.dataset.value === value)) filters[key] = value;
     }
+    const uniParam = params.get('uni');
+    if (uniParam && uniButtons.some((b) => b.dataset.uni === uniParam)) filters.uni = uniParam;
+    // University buttons in the hero filter the list to that university; a second click clears it.
+    for (const b of uniButtons) b.addEventListener('click', (event) => {
+      event.preventDefault();
+      filters.uni === b.dataset.uni ? delete filters.uni : (filters.uni = b.dataset.uni!);
+      apply();
+      document.getElementById('courses')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
     if (filters.topic && moreTopics.querySelector(`[data-value="${filters.topic}"]`)) moreToggle.click();
     apply();
   </script>

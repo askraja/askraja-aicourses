@@ -864,3 +864,9 @@ a { color: inherit; }
 .course-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 10px; }
 .course-heading .course-title { margin-bottom: 0; }
 .course-card .course-icon { display: block; width: 137px; height: 36px; max-width: none; margin: 0; object-fit: contain; }
+.hero .hero-uni { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; transition: background 0.15s ease, transform 0.15s ease; }
+.hero .hero-uni:hover { background: rgba(255,255,255,0.28); transform: translateY(-1px); }
+.hero-uni-count { font-size: 0.72rem; font-weight: 700; padding: 0 6px; border-radius: 999px; color: #1e1b4b; background: #fde68a; }
+.hero .hero-uni[aria-pressed="true"] { background: #fbbf24; border-color: #fbbf24; color: #1e1b4b; }
+.hero .hero-uni[aria-pressed="true"] .hero-uni-count { background: #1e1b4b; color: #fde68a; }
+#courses { scroll-margin-top: 80px; }
