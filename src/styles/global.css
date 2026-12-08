@@ -856,3 +856,7 @@ a { color: inherit; }
 }
 :root[data-theme="academia"] .hero .hero-actions { justify-content: flex-start; }
 @media (max-width: 600px) { .subject-grid { grid-template-columns: 1fr 1fr; } .subject { padding: 12px; gap: 8px; font-size: 0.9rem; } .subject-icon { width: 34px; height: 34px; } }
+.subject--red { --tone: #dc2626; }
+.subject-grid { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+.subject { padding: 14px; gap: 10px; font-size: 0.93rem; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .subject-grid { grid-template-columns: 1fr 1fr; } }
