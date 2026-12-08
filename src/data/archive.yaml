@@ -71,3 +71,46 @@
   author: Tebs Lab
   license: Unlicense
   copy: true
+- title: Mastering Observability with OpenTelemetry
+  subject: observability
+  description: Exercise files for the LinkedIn Learning course on instrumenting applications and building observability with OpenTelemetry.
+  original: LinkedInLearning/mastering-observability-with-opentelemetry-4515650
+  author: LinkedIn Learning
+  license: See repository
+  copy: false
+- title: Observability Labs
+  subject: observability
+  description: Hands-on labs and exercises for learning observability, covering metrics, logging and distributed tracing.
+  original: courselabs/observability
+  author: Course Labs
+  license: CC BY-SA 4.0
+  copy: false
+- title: Observability Workshop
+  subject: observability
+  description: A workshop on instrumenting your application with OpenTelemetry, step by step.
+  original: jespino/observability-workshop
+  author: Jesús Espino
+  license: MIT
+  copy: false
+- title: Observability Zero to Hero
+  subject: observability
+  description: A learning path from the basics of observability to monitoring, logging and tracing in practice.
+  original: iam-veeramalla/observability-zero-to-hero
+  author: Abhishek Veeramalla
+  license: No license stated
+  copy: false
+- title: Linux Foundation OpenTelemetry Training
+  subject: observability
+  description: Official OpenTelemetry training and certification resources, including the Linux Foundation's courses.
+  url: https://opentelemetry.io/training/
+  original: open-telemetry
+  author: OpenTelemetry / Linux Foundation
+  license: Free and paid options
+  copy: false
+- title: OpenTelemetry Tutorials
+  subject: observability
+  description: A curated list of OpenTelemetry resources, tutorials, talks and tools.
+  original: magsther/awesome-opentelemetry
+  author: Magsther
+  license: CC0 1.0
+  copy: false

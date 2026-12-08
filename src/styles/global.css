@@ -870,3 +870,10 @@ a { color: inherit; }
 .hero .hero-uni[aria-pressed="true"] { background: #fbbf24; border-color: #fbbf24; color: #1e1b4b; }
 .hero .hero-uni[aria-pressed="true"] .hero-uni-count { background: #1e1b4b; color: #fde68a; }
 #courses { scroll-margin-top: 80px; }
+.subject--sky { --tone: #0369a1; }
+#shelf-observability .archived-card { --tint: #0369a1; }
+:root[data-theme="academia"] #shelf-observability .archived-card { border-top-color: var(--tint); }
+.subject-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.subject { overflow-wrap: normal; font-size: 0.98rem; padding: 16px 18px; }
+@media (max-width: 900px) { .subject-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .subject { font-size: 0.86rem; padding: 12px; } }
