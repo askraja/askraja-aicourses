@@ -148,8 +148,12 @@ search engines treat the other as a copy.
 
 ### Where it is served
 
-The deploy workflow publishes the build to the `gh-pages` branch, which GitHub Pages serves at
-**https://askraja.github.io/askraja-aicourses/**.
+A ready-built copy of the site is kept in [`docs/`](docs/) (open `docs/index.html`). To publish it,
+make the repository public, then go to Settings → Pages and choose **Deploy from a branch**,
+branch `main`, folder `/docs`. It will be served at **https://askraja.github.io/askraja-aicourses/**.
+
+The deploy workflow also publishes each build to the `gh-pages` branch; you can pick that branch
+in Settings → Pages instead. After editing `src/data/*.yaml`, run `npm run build` and copy `dist/` to `docs/`.
 
 ## More from the original author
 
