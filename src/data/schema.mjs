@@ -6,7 +6,7 @@ import { z } from 'astro/zod';
 export const TOPICS = [
   'machine-learning', 'deep-learning', 'nlp', 'computer-vision', 'reinforcement-learning',
   'generative-models', 'llms', 'learning-theory', 'math-for-ml', 'probabilistic-models',
-  'healthcare', 'biology', 'creative-ai', 'ai-foundations', 'data-science', 'programming',
+  'healthcare', 'medicine', 'biology', 'creative-ai', 'ai-foundations', 'data-science', 'programming',
   'multimodal', 'mlops', 'ai-ethics', 'algorithms',
   'computer-science', 'mathematics', 'technology', 'ethics',
   'leadership', 'cognitive-science', 'sustainability',
@@ -22,7 +22,7 @@ export const TOPIC_LABELS = {
   'machine-learning': 'Machine learning', 'deep-learning': 'Deep learning', nlp: 'NLP',
   'computer-vision': 'Computer vision', 'reinforcement-learning': 'Reinforcement learning',
   'generative-models': 'Generative models', llms: 'LLMs', 'learning-theory': 'Learning theory',
-  'math-for-ml': 'Math for ML', 'probabilistic-models': 'Probabilistic models', healthcare: 'Healthcare',
+  'math-for-ml': 'Math for ML', 'probabilistic-models': 'Probabilistic models', healthcare: 'AI in healthcare', medicine: 'Medicine and health',
   biology: 'Biology', 'creative-ai': 'Creative AI', 'ai-foundations': 'AI foundations',
   'data-science': 'Data science', programming: 'Programming', multimodal: 'Multimodal', mlops: 'MLOps', 'ai-ethics': 'AI ethics', algorithms: 'Algorithms',
   'computer-science': 'Computer science', mathematics: 'Mathematics', technology: 'Technology', ethics: 'Ethics',

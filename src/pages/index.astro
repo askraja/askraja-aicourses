@@ -31,12 +31,13 @@ const subjectTabs = [
     lib: byTitle('AI for Beginners') },
   { id: 'llm', label: 'Language and LLMs', icon: '¶', tone: 'rose', topics: ['nlp', 'llms'], blurb: 'Natural language processing and large language models.',
     lib: byTitle('Python for GenAI') },
-  { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI and machine learning applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
+  { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI, machine learning, data and computing applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
+  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics', 'ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI, plus ethics in computing and science.', lib: bySubject('ethics') },
   { id: 'python', label: 'Python and Jupyter', icon: '❯_', tone: 'teal', topics: ['programming'], blurb: 'Programming courses and hands-on Python and Jupyter notebooks.', lib: bySubject('python') },
   { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: ['algorithms', 'computer-science'], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
+  { id: 'medicine', label: 'Medicine and health', icon: '⚕', tone: 'red', topics: ['medicine'], blurb: 'Clinical practice, patient safety, public health and biomedical courses for health professionals and curious learners.', lib: [] as Archived[] },
   { id: 'tech', label: 'Technology', icon: '⚙', tone: 'slate', topics: ['technology'], blurb: 'Cyber security, networks, electronics and designing technology for people.', lib: [] as Archived[] },
   { id: 'algo', label: 'Algorithms', icon: '⟲', tone: 'green', topics: ['algorithms'], blurb: 'Data structures and algorithms, from university courses.', lib: [] as Archived[] },
-  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics', 'ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI, plus ethics in computing and science.', lib: bySubject('ethics') },
   { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },
   // Practice Board stays the last subject tab (Raja, 2026-12-27): add new subjects above it.
   { id: 'practice', label: 'Practice Board', icon: '✎', tone: 'orange', topics: [] as string[], blurb: 'Interview preparation and hands-on practice: study plans, coding problems and projects to build.',
@@ -65,7 +66,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'engineering', label: 'Engineering', topics: ['engineering'] },
     { id: 'physics', label: 'Physics', topics: ['physics'] },
     { id: 'materials', label: 'Materials and chemistry', topics: ['materials'] },
-    { id: 'bio', label: 'Biology and neuroscience', topics: ['biology', 'neuroscience', 'healthcare'] },
+    { id: 'bio', label: 'Biology and neuroscience', topics: ['biology', 'neuroscience', 'healthcare', 'medicine'] },
     { id: 'earth', label: 'Earth, oceans and planets', topics: ['earth-science', 'astronomy'] },
     { id: 'economics', label: 'Economics and management', topics: ['economics', 'management'] },
     { id: 'architecture', label: 'Architecture and planning', topics: ['architecture'] },
@@ -80,7 +81,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'cs', label: 'Computer science', topics: ['computer-science', 'algorithms', 'programming'] },
     { id: 'maths', label: 'Mathematics', topics: ['mathematics', 'math-for-ml'] },
     { id: 'engineering', label: 'Engineering', topics: ['engineering'] },
-    { id: 'bio', label: 'Medicine and healthcare', topics: ['healthcare', 'biology'] },
+    { id: 'bio', label: 'Medicine and healthcare', topics: ['healthcare', 'medicine', 'biology'] },
     { id: 'education', label: 'Education', topics: ['education'] },
     { id: 'economics', label: 'Economics and society', topics: ['economics'] },
     { id: 'more', label: 'More', topics: [] },
@@ -88,7 +89,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
   yale: [
     { id: 'physics', label: 'Physics and astronomy', topics: ['physics', 'astronomy'] },
     { id: 'materials', label: 'Chemistry', topics: ['materials'] },
-    { id: 'bio', label: 'Biology and biomedical engineering', topics: ['biology', 'healthcare'] },
+    { id: 'bio', label: 'Biology and biomedical engineering', topics: ['biology', 'healthcare', 'medicine'] },
     { id: 'economics', label: 'Economics', topics: ['economics'] },
     { id: 'philosophy', label: 'Philosophy', topics: ['philosophy'] },
     { id: 'more', label: 'More', topics: [] },
@@ -131,13 +132,34 @@ const areaButtons = [
 ];
 // "Start here" (Raja, 2026-12-27): a tile for every subject, in the menu's order, with its branches.
 const subjectCount = (t: (typeof subjectTabs)[number]) => all.filter((c) => t.topics.some((tp) => c.topics.includes(tp as never))).length;
-const startTiles = subjectTabs.map((t) => ({
-  ...t,
-  n: subjectCount(t),
+type Branch = { tab: string; area?: string; label: string; n: number };
+type Tile = { id: string; label: string; icon: string; tone: string; blurb: string; n: number; libN: number; link: boolean; branches: Branch[] };
+const tileOf = (t: (typeof subjectTabs)[number]): Tile => ({
+  id: t.id, label: t.label, icon: t.icon, tone: t.tone, blurb: t.blurb, n: subjectCount(t), libN: t.lib.length, link: true,
   branches: t.id === 'maths'
-    ? Object.entries(MATH_AREAS).map(([id, label]) => ({ id, label, n: all.filter((c) => c.area === id && t.topics.some((tp) => c.topics.includes(tp as never))).length }))
-    : (splits.find((sp) => sp.key === t.id)?.topics ?? []).map((tp) => ({ id: tp.id, label: tp.label, n: tp.courses.length })),
-}));
+    ? Object.entries(MATH_AREAS).map(([id, label]) => ({ tab: t.id, area: id, label, n: all.filter((c) => c.area === id && t.topics.some((tp) => c.topics.includes(tp as never))).length }))
+    : (splits.find((sp) => sp.key === t.id)?.topics ?? []).map((tp) => ({ tab: t.id, area: tp.id, label: tp.label, n: tp.courses.length })),
+});
+// Groups of subject tabs (Raja, 2026-12-27): one tile, menu branch and dropdown group each; a course in
+// more than one of a group's tabs counts once. The group sits where its first tab would be.
+const SUBJECT_GROUPS = [
+  { id: 'aiml', label: 'AI/ML', icon: '∑', tone: 'indigo', tabs: ['ml', 'dl', 'llm'], blurb: 'Machine learning, deep learning, and language models and NLP, from university courses and open curricula.' },
+  { id: 'applied', label: 'Applied AI', icon: '✚', tone: 'red', tabs: ['health', 'ethics'], blurb: 'AI put to work in medicine and healthcare, and the ethics of building and using it.' },
+];
+const groupTile = (g: (typeof SUBJECT_GROUPS)[number]): Tile => {
+  const tabs = subjectTabs.filter((t) => g.tabs.includes(t.id));
+  const topics = tabs.flatMap((t) => t.topics);
+  return {
+    id: g.id, label: g.label, icon: g.icon, tone: g.tone, blurb: g.blurb, link: false,
+    n: all.filter((c) => topics.some((tp) => c.topics.includes(tp as never))).length,
+    libN: new Set(tabs.flatMap((t) => t.lib.map((l) => l.title))).size,
+    branches: tabs.map((t) => ({ tab: t.id, label: t.label, n: subjectCount(t) || t.lib.length })),
+  };
+};
+const groupOfTab = (id: string) => SUBJECT_GROUPS.find((g) => g.tabs.includes(id));
+const groupFirst = (id: string) => subjectTabs.find((t) => groupOfTab(id)?.tabs.includes(t.id))?.id === id;
+const startTiles: Tile[] = subjectTabs.flatMap((t) => { const g = groupOfTab(t.id); return g ? (groupFirst(t.id) ? [groupTile(g)] : []) : [tileOf(t)]; });
+const menuGroups = SUBJECT_GROUPS.map(({ id, label, tabs }) => ({ id, label, tabs }));
 const uniShort = new Map(universities.map((u) => [u.id, u.short]));
 const recent = (await additions()).slice(0, 6);
 const dateText = (d: string, opts: Intl.DateTimeFormatOptions) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { ...opts, timeZone: 'UTC' });
@@ -432,12 +454,17 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           </li>
           {startTiles.map((t) => (
             <li class={`subject-tile subject-tile--${t.tone}`}>
-              <a class="subject-tile-link" href={`${base}?tab=${t.id}`} data-go-tab={t.id}><span class="tab-icon" aria-hidden="true">{t.icon}</span><span class="subject-tile-name">{t.label}</span><span class="subject-tile-count">{[t.n ? `${t.n} ${t.n === 1 ? 'course' : 'courses'}` : '', t.lib.length ? `${t.lib.length} ${t.lib.length === 1 ? 'collection' : 'collections'}` : ''].filter(Boolean).join(' · ')}</span></a>
+              {(() => {
+                const inner = <><span class="tab-icon" aria-hidden="true">{t.icon}</span><span class="subject-tile-name">{t.label}</span><span class="subject-tile-count">{[t.n ? `${t.n} ${t.n === 1 ? 'course' : 'courses'}` : '', t.libN ? `${t.libN} ${t.libN === 1 ? 'collection' : 'collections'}` : ''].filter(Boolean).join(' · ')}</span></>;
+                return t.link
+                  ? <a class="subject-tile-link" href={`${base}?tab=${t.id}`} data-go-tab={t.id}>{inner}</a>
+                  : <h3 class="subject-tile-link subject-tile-head">{inner}</h3>;
+              })()}
               <p class="subject-tile-blurb">{t.blurb}</p>
-              {t.id === 'ml' && <p class="subject-tile-extra"><a href={`${base}?tab=ml#new-to-ai`} data-go-tab="ml" data-go-anchor="new-to-ai">New to AI? Four learning paths</a></p>}
+              {t.id === 'aiml' && <p class="subject-tile-extra"><a href={`${base}?tab=ml#new-to-ai`} data-go-tab="ml" data-go-anchor="new-to-ai">New to AI? Four learning paths</a></p>}
               {t.branches.length > 0 && (
-                <ul class="subject-tile-branches" aria-label={`${t.label} topics`}>
-                  {t.branches.filter((b) => b.n > 0).map((b) => <li><a href={`${base}?tab=${t.id}&area=${b.id}`} data-go-tab={t.id} data-go-area={b.id}>{b.label}</a></li>)}
+                <ul class={`subject-tile-branches${t.link ? '' : ' subject-tile-branches--main'}`} aria-label={`${t.label} topics`}>
+                  {t.branches.filter((b) => b.n > 0).map((b) => <li><a href={`${base}?tab=${b.tab}${b.area ? `&area=${b.area}` : ''}`} data-go-tab={b.tab} data-go-area={b.area}>{b.label}</a></li>)}
                 </ul>
               )}
             </li>
@@ -493,7 +520,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   </footer>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
-  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson), GROUP_OF: groupOf, SPLIT_OF: splitOf }}>
+  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson), GROUP_OF: groupOf, SPLIT_OF: splitOf, MENU_GROUPS: menuGroups }}>
     // Tabs: "Universities & Institutes" shows one institution at a time (a subtab each); a subject tab
     // shows the courses on that subject from every institution, plus library collections; "Start
     // here" and "Archived content" are their own panels. Typing in the search box searches
@@ -643,7 +670,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         const select = box.querySelector('select');
         const key = buttons.map(labelOf).join('|');
         if (select.dataset.key !== key) {
-          const opts = buttons.map((b, i) => new Option(labelOf(b), String(i)));
+          const opts = buttons.map((b, i) => new Option((level === 'tab' && groupLabel(b.dataset.tab) ? `${groupLabel(b.dataset.tab)}: ` : '') + labelOf(b), String(i)));
           if (level === 'tab') {
             const og = document.createElement('optgroup'); og.label = 'Major Subjects';
             const subj = opts.filter((o, i) => SUBJECT_IDS.has(buttons[i].dataset.tab));
@@ -678,6 +705,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const btns = live ? areaTabs.filter((b) => !b.hidden) : areaTabs.filter((b) => b.dataset.split === split || b.dataset.areaTab === 'all');
       return btns.map((b) => ({ key: `area:${split}:${b.dataset.areaTab}`, btn: b, noCount: !live, go: () => { if (!live) parentBtn.click(); b.click(); } }));
     };
+    const groupLabel = (id) => MENU_GROUPS.find((g) => g.tabs.includes(id))?.label;
     const SUBJECT_IDS = new Set(Object.keys(TAB_TOPICS).filter((id) => id !== 'practice')); // Practice Board sits on its own after Major Subjects (Raja, 2026-12-27)
     function treeNodes() {
       const nodes = tabs.map((t) => {
@@ -700,10 +728,16 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         if (SPLIT_OF[id]) return { key: `tab:${id}`, btn: t, kids: () => topicKids(id, t) };
         return { key: `tab:${id}`, btn: t, kids: null };
       });
-      const subjects = nodes.filter((n) => SUBJECT_IDS.has(n.btn.dataset.tab));
+      let subjects = nodes.filter((n) => SUBJECT_IDS.has(n.btn.dataset.tab));
+      for (const g of MENU_GROUPS) {
+        const members = subjects.filter((n) => n.btn && g.tabs.includes(n.btn.dataset.tab));
+        if (!members.length) continue;
+        const gNode = { key: `group:${g.id}`, label: g.label, btn: null, on: () => members.some((n) => selected(n.btn)), kids: () => members };
+        subjects = subjects.flatMap((n) => (n === members[0] ? [gNode] : members.includes(n) ? [] : [n]));
+      }
       const at = nodes.indexOf(subjects[0]);
-      const group = { key: 'group:subjects', label: 'Major Subjects', btn: null, on: () => subjects.some((n) => selected(n.btn)), kids: () => subjects };
-      return [...nodes.slice(0, at), group, ...nodes.filter((n) => !subjects.includes(n)).slice(at)];
+      const group = { key: 'group:subjects', label: 'Major Subjects', btn: null, on: () => subjects.some((n) => (n.btn ? selected(n.btn) : n.on())), kids: () => subjects };
+      return [...nodes.slice(0, at), group, ...nodes.filter((n) => !SUBJECT_IDS.has(n.btn.dataset.tab)).slice(at)];
     }
     function renderTree() {
       const searching = document.body.dataset.view === 'search';
@@ -749,7 +783,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           if (!node.btn) a.setAttribute('aria-expanded', String(open));
           a.addEventListener('click', () => {
             if (!node.btn) { opened.set(node.key, !open); renderTree(); return; }
-            const keep = [...opened].filter(([k]) => k === 'group:subjects');
+            const keep = [...opened].filter(([k]) => k.startsWith('group:'));
             opened.clear(); for (const [k, v] of keep) opened.set(k, v);
             (node.go ?? (() => node.btn.click()))();
           });
