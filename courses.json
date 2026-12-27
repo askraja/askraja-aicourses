@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:59:31.850Z",
+ "generated": "2026-12-27T16:04:00.135Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -208,6 +208,60 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-res-6-013"
+  },
+  {
+   "id": "mit-15-975",
+   "code": "15.975",
+   "aliases": [
+    "leadership",
+    "sustainability",
+    "Otto Scharmer",
+    "MIT OpenCourseWare"
+   ],
+   "title": "U.Lab: Leading Profound Innovation for a More Sustainable World",
+   "description": "An experiential leadership class on driving deep innovation toward a more sustainable economy and society, built on reflective practice.",
+   "topics": [
+    "leadership"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/15-975-u-lab-leading-profound-innovation-for-a-more-sustainable-world-fall-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-15-975"
+  },
+  {
+   "id": "mit-9-59j",
+   "code": "9.59J",
+   "aliases": [
+    "psycholinguistics",
+    "linguistics",
+    "24.905J",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Lab in Psycholinguistics",
+   "description": "Hands-on lab in designing, running, analyzing and presenting experiments on how people understand and produce language.",
+   "topics": [
+    "cognitive-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2017,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/9-59j-lab-in-psycholinguistics-spring-2017/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-9-59j"
   },
   {
    "id": "mit-6-006",
@@ -547,6 +601,484 @@
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-033"
   },
   {
+   "id": "mit-6-974",
+   "code": "6.974",
+   "aliases": [
+    "photonics",
+    "lasers",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Fundamentals of Photonics: Quantum Electronics",
+   "description": "Optical and optoelectronic devices from classical and quantum physics: electromagnetic waves, resonators, light-matter interaction and lasers.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-974"
+  },
+  {
+   "id": "mit-22-903",
+   "code": "22.903",
+   "aliases": [
+    "physics",
+    "spectroscopy",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Photon and Neutron Scattering Spectroscopy and Its Applications in Condensed Matter",
+   "description": "How X-ray photons and neutrons are generated, and how scattering spectroscopy reveals the properties of condensed matter. A physics course.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/22-903-photon-and-neutron-scattering-spectroscopy-and-its-applications-in-condensed-matter-spring-2005/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-903"
+  },
+  {
+   "id": "mit-22-52j",
+   "code": "22.52J",
+   "aliases": [
+    "8.592J",
+    "physics",
+    "soft matter",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Statistical Thermodynamics of Complex Liquids",
+   "description": "Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2004,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/22-52j-statistical-thermodynamics-of-complex-liquids-spring-2004/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-52j"
+  },
+  {
+   "id": "mit-3-46",
+   "code": "3.46",
+   "aliases": [
+    "photonics",
+    "materials science",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Photonic Materials and Devices",
+   "description": "Theory, design, fabrication and uses of photonic materials and devices: optical materials, waveguides, optoelectronics and photonic circuits.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/3-46-photonic-materials-and-devices-spring-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-46"
+  },
+  {
+   "id": "mit-6-635",
+   "code": "6.635",
+   "aliases": [
+    "electromagnetics",
+    "physics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Advanced Electromagnetism",
+   "description": "Graduate electromagnetism: relativity, waves in dispersive media, quantum optics, remote sensing, radiative transfer and scattering.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2003,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-635-advanced-electromagnetism-spring-2003/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-635"
+  },
+  {
+   "id": "mit-8-07",
+   "code": "8.07",
+   "aliases": [
+    "physics",
+    "electromagnetics",
+    "Maxwell",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Electromagnetism II",
+   "description": "A second course in electromagnetism: statics, fields in matter, Maxwell's equations, waves, radiation and relativistic electrodynamics.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2012,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-8-07"
+  },
+  {
+   "id": "mit-8-701",
+   "code": "8.701",
+   "aliases": [
+    "physics",
+    "particle physics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to Nuclear and Particle Physics",
+   "description": "Graduate introduction to nuclear and particle physics: fundamental forces and particles, and the experiments behind the Standard Model.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-8-701"
+  },
+  {
+   "id": "mit-8-04",
+   "code": "8.04",
+   "aliases": [
+    "physics",
+    "quantum mechanics",
+    "Allan Adams",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Quantum Physics I",
+   "description": "The first undergraduate quantum course: experimental basis of quantum physics, wave mechanics and Schrödinger's equation.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-8-04"
+  },
+  {
+   "id": "mit-5-74",
+   "code": "5.74",
+   "aliases": [
+    "physics",
+    "quantum mechanics",
+    "chemistry",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introductory Quantum Mechanics II",
+   "description": "Time-dependent quantum mechanics and spectroscopy: perturbation theory, two-level systems, light-matter interaction and nonlinear spectroscopy.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2004,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-5-74"
+  },
+  {
+   "id": "mit-8-033",
+   "code": "8.033",
+   "aliases": [
+    "physics",
+    "special relativity",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Relativity",
+   "description": "Special relativity for physics majors: Einstein's postulates, Lorentz transformations, paradoxes, and uses in electromagnetism and particle physics.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/8-033-relativity-fall-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-8-033"
+  },
+  {
+   "id": "mit-2-997",
+   "code": "2.997",
+   "aliases": [
+    "energy",
+    "solar",
+    "photovoltaics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Direct Solar/Thermal to Electrical Energy Conversion Technologies",
+   "description": "Turning heat and sunlight into electricity with solid-state devices: thermoelectrics, thermionics, photovoltaics and thermophotovoltaics.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/2-997-direct-solar-thermal-to-electrical-energy-conversion-technologies-fall-2009/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-2-997"
+  },
+  {
+   "id": "mit-2-57",
+   "code": "2.57",
+   "aliases": [
+    "heat transfer",
+    "nanotechnology",
+    "energy",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Nano-to-Macro Transport Processes",
+   "description": "How photons, electrons, phonons and molecules carry energy and heat, from the nanoscale up to the macroscale.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2012,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-2-57"
+  },
+  {
+   "id": "mit-3-15",
+   "code": "3.15",
+   "aliases": [
+    "materials science",
+    "semiconductors",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Electrical, Optical & Magnetic Materials and Devices",
+   "description": "How the microstructure of materials shapes the performance of electrical, optical and magnetic devices, taught through real devices.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-15"
+  },
+  {
+   "id": "mit-3-024",
+   "code": "3.024",
+   "aliases": [
+    "materials science",
+    "semiconductors",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Electronic, Optical and Magnetic Properties of Materials",
+   "description": "How a material's electronic and molecular structure gives rise to its electronic, optical and magnetic behavior, with hands-on labs.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2013,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/3-024-electronic-optical-and-magnetic-properties-of-materials-spring-2013/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-024"
+  },
+  {
+   "id": "mit-3-091",
+   "code": "3.091",
+   "aliases": [
+    "chemistry",
+    "materials science",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to Solid-State Chemistry",
+   "description": "Why materials behave as they do: atomic structure, bonding, crystals and the chemistry behind everyday engineering materials.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-091"
+  },
+  {
+   "id": "mit-5-069",
+   "code": "5.069",
+   "aliases": [
+    "chemistry",
+    "crystallography",
+    "X-ray diffraction",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Crystal Structure Analysis",
+   "description": "Solving crystal structures with X-ray diffraction: symmetry, space groups, structure factors, the phase problem and structure refinement.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/5-069-crystal-structure-analysis-spring-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-5-069"
+  },
+  {
+   "id": "mit-6-007",
+   "code": "6.007",
+   "aliases": [
+    "electromagnetics",
+    "energy",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Electromagnetic Energy: From Motors to Lasers",
+   "description": "Electromagnetic and quantum principles behind devices from motors to lasers and solar cells: energy conversion and power flow.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-007-electromagnetic-energy-from-motors-to-lasers-spring-2011/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-007"
+  },
+  {
+   "id": "mit-22-56j",
+   "code": "22.56J",
+   "aliases": [
+    "medical imaging",
+    "MRI",
+    "neuroimaging",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Noninvasive Imaging in Biology and Medicine",
+   "description": "Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.",
+   "topics": [
+    "healthcare",
+    "biology",
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-56j"
+  },
+  {
    "id": "mit-6-s191",
    "code": "6.S191",
    "title": "Introduction to Deep Learning",
@@ -816,6 +1348,33 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-864"
+  },
+  {
+   "id": "mit-6-863j",
+   "code": "6.863J",
+   "aliases": [
+    "9.611J",
+    "natural language processing",
+    "computational linguistics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Natural Language and the Computer Representation of Knowledge",
+   "description": "A lab course on building language-processing systems, grounded in the linguistics and cognitive science behind their design.",
+   "topics": [
+    "nlp"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2003,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-863j"
   },
   {
    "id": "mit-9-520",
