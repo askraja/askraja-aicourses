@@ -3550,6 +3550,17 @@
   added: "2026-12-27"
   editions:
     - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/2-29-numerical-marine-hydrodynamics-13-024-spring-2003/", added: "2026-12-27" }
+- id: mit-2-993
+  university: mit
+  code: "2.993"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Designing Paths to Peace"
+  description: "Learning design by doing it: planning, engineering and making a detailed inlaid tile, with the basics of visual art along the way."
+  topics: [engineering, arts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: F, url: "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/", added: "2026-12-27" }
 - id: mit-2-993j
   university: mit
   code: "2.993J"
@@ -4659,7 +4670,8 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Gödel, Escher, Bach"
   description: "A reading of Hofstadter's book on how mathematics, art, music, language and intelligence connect."
-  topics: [cognitive-science, philosophy]
+  topics: [philosophy, mathematics, music]
+  area: explore
   level: intermediate
   added: "2026-12-27"
   editions:

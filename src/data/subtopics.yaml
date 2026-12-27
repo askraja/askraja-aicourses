@@ -6,6 +6,7 @@ mit:
     - id: eng-systems
       label: "Systems, design and product development"
       courses:
+        - mit-2-993
         - mit-esd-33
         - mit-16-842
         - mit-16-a47

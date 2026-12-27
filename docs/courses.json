@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T20:27:52.762Z",
+ "generated": "2026-12-27T22:02:48.190Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -8086,6 +8086,31 @@
    "url": "https://askraja.github.io/askraja-courses/#mit-2-29-2003"
   },
   {
+   "id": "mit-2-993",
+   "code": "2.993",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Designing Paths to Peace",
+   "description": "Learning design by doing it: planning, engineering and making a detailed inlaid tile, with the basics of visual art along the way.",
+   "topics": [
+    "engineering",
+    "arts"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2002,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-2-993"
+  },
+  {
    "id": "mit-2-993j",
    "code": "2.993J",
    "aliases": [
@@ -10540,9 +10565,11 @@
    "title": "Gödel, Escher, Bach",
    "description": "A reading of Hofstadter's book on how mathematics, art, music, language and intelligence connect.",
    "topics": [
-    "cognitive-science",
-    "philosophy"
+    "philosophy",
+    "mathematics",
+    "music"
    ],
+   "area": "explore",
    "level": "intermediate",
    "added": "2026-12-27",
    "editions": [
