@@ -8,6 +8,20 @@
   <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Open Lecture Hall</name></author>
   <entry>
+    <title>MIT 6.034: Artificial Intelligence</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-034"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-034</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Patrick Winston's classic MIT course: search, constraints, rule-based systems, learning and how to build intelligent systems.</summary>
+  </entry>
+  <entry>
+    <title>MIT RES.LL-005: Mathematics of Big Data and Machine Learning</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-ll-005"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-res-ll-005</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>MIT Lincoln Laboratory IAP short course on the mathematics behind big data, AI and machine learning: associative arrays and graphs.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>

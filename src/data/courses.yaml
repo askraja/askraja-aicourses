@@ -22,6 +22,30 @@
     - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/" }
     - { year: 2019, url: "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about" }
 
+- id: mit-6-034
+  university: mit
+  code: "6.034"
+  aliases: ["Patrick Winston", "MIT OpenCourseWare"]
+  title: Artificial Intelligence
+  description: "Patrick Winston's classic MIT course: search, constraints, rule-based systems, learning and how to build intelligent systems."
+  topics: [ai-foundations, machine-learning]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-1-introduction-and-scope/", video: true, added: "2026-12-27" }
+
+- id: mit-res-ll-005
+  university: mit
+  code: RES.LL-005
+  aliases: ["Mathematics of Big Data and Machine Learning", "MIT Lincoln Laboratory", "IAP"]
+  title: Mathematics of Big Data and Machine Learning
+  description: "MIT Lincoln Laboratory IAP short course on the mathematics behind big data, AI and machine learning: associative arrays and graphs."
+  topics: [math-for-ml, machine-learning]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: W, url: "https://ocw.mit.edu/courses/res-ll-005-mathematics-of-big-data-and-machine-learning-january-iap-2020/resources/artificial-intelligence-and-machine-learning/", video: true, added: "2026-12-27" }
+
 - id: mit-6-s191
   university: mit
   code: 6.S191
