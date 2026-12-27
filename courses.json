@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-08T08:23:57.266Z",
+ "generated": "2026-12-27T14:55:37.727Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -58,6 +58,13 @@
    "short": "NIH",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/nih.png",
    "website": "https://www.nih.gov"
+  },
+  {
+   "id": "helsinki",
+   "name": "University of Helsinki",
+   "short": "Helsinki",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/helsinki.svg",
+   "website": "https://www.helsinki.fi"
   }
  ],
  "courses": [
@@ -3042,6 +3049,31 @@
    ],
    "university": "nih",
    "url": "https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub"
+  },
+  {
+   "id": "helsinki-ethics-of-ai",
+   "aliases": [
+    "MOOC.fi",
+    "AI ethics",
+    "responsible AI"
+   ],
+   "title": "Ethics of AI",
+   "description": "Free online course on the ethical side of AI: fairness, accountability, transparency, privacy and the human rights questions AI raises.",
+   "topics": [
+    "ai-ethics",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://ethics-of-ai.mooc.fi/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "helsinki",
+   "url": "https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai"
   }
  ],
  "paths": [
