@@ -1067,3 +1067,13 @@ body:not([data-view="unis"]) .university-count { display: none; }
     .hero .tabbar-inner { flex-wrap: nowrap; overflow-x: auto; padding: 4px 10px; }
     .hero .tab { flex-shrink: 0; padding: 9px 8px; border-radius: 0; }
 }
+
+/* Darker right side of the header, so the white links and counts keep at least 4.5:1 contrast (Raja, 2026-12-27). */
+.hero.hero--compact {
+    background:
+        radial-gradient(600px 300px at 0% 100%, rgba(45, 212, 191, 0.22), transparent 60%),
+        linear-gradient(120deg, #1e1b4b 0%, #312e81 40%, #4c1d95 72%, #3b0a45 100%);
+}
+.hero--compact .hero-stats li { background: rgba(15, 12, 50, 0.35); }
+.hero .tab { color: rgba(255, 255, 255, 0.93); }
+.hero--compact .hero-stats .stat-label { color: rgba(255, 255, 255, 0.93); }
