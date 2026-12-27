@@ -227,8 +227,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         </div>
         <nav class="tabbar" aria-label="Sections">
           <div class="tabbar-inner" role="tablist">
-            <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
-            <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>University / Institute Courses</button>
+            <button type="button" role="tab" class="tab" data-tab="start" aria-selected="true"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
+            <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="false"><span class="tab-icon" aria-hidden="true">🏛</span>University / Institute Courses</button>
             {subjectTabs.map((t) => (
               <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
             ))}
@@ -296,7 +296,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     </div>
 
     <!-- Universities & Institutes: one subtab per institution -->
-    <div class="panel-head" data-panel="unis">
+    <div class="panel-head" data-panel="unis" hidden>
       <div class="subtabs" role="tablist" aria-label="Universities and institutes">
         {sections.map(({ uni, courses }, i) => (
           <button type="button" role="tab" class="subtab" data-uni={uni.id} aria-selected={i === 0 ? 'true' : 'false'}>
@@ -412,7 +412,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       </section>
     ))}
 
-    <div class="intro-blocks panel" id="intro-blocks" data-panel="start" hidden>
+    <div class="intro-blocks panel" id="intro-blocks" data-panel="start">
       {recent.length > 0 && (
         <section class="recent" aria-labelledby="recent-title">
           <h2 id="recent-title">Recently added</h2>
@@ -516,7 +516,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const filtersRow = $('#filters-row');
     const filters = {}; // level, video (and topic from old shared links)
     const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    let tab = 'unis';
+    let tab = 'start'; // the plain address opens Start here, which www.askraja.com forwards to (Raja, 2026-12-27)
     let uni = subtabs[0]?.dataset.uni;
     // Subject subtabs inside an institution (MIT): one row per institution, buttons carry data-grp.
     const groupRows = $$('[data-groups-for]');
@@ -607,9 +607,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       url.hash = '';
       const set = (k, v) => (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
       set('q', input.value.trim());
-      set('tab', tab === 'unis' ? '' : tab);
       set('uni', tab === 'unis' && uni !== subtabs[0]?.dataset.uni ? uni : '');
       set('grp', tab === 'unis' && rowFor(uni) && grp !== firstGroup(uni) ? grp : '');
+      // Start here has the plain address; ?uni= or ?grp= already mean the universities tab.
+      set('tab', tab === 'start' || (tab === 'unis' && (url.searchParams.has('uni') || url.searchParams.has('grp'))) ? '' : tab);
       set('area', byArea && shownArea !== firstArea ? shownArea : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(history.state, '', url);
@@ -823,6 +824,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         toCourses();
         setTimeout(() => tree.querySelector('[data-key="tab:unis"].tree-item')?.focus({ preventScroll: true }), 50);
       } else {
+        history.replaceState({ olh: 'page', tab, uni, grp, area }, ''); // Back returns to this view
         history.pushState({ olh: 'index' }, '');
         showGrid();
       }
@@ -871,7 +873,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       if (st?.olh === 'index') showGrid();
       else if (st?.olh === 'groups') { backBar.hidden = true; openGroups(st.uni); }
       else if (st?.olh === 'courses') openCourses(st.uni, st.grp);
-      else { showPanel(null); backBar.hidden = true; }
+      else {
+        showPanel(null); backBar.hidden = true;
+        if (st?.olh === 'page') { ({ tab, uni, grp, area } = st); apply(); }
+      }
     });
 
     function reset() {
