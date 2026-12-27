@@ -15,11 +15,39 @@
     <summary>MIT's undergraduate ethics course for engineers, focused on AI: moral reasoning, case studies and the responsibilities of those who build AI.</summary>
   </entry>
   <entry>
+    <title>MIT RES.10-002: The Ethics of AI Bias</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-10-002"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-res-10-002</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A short MIT OpenCourseWare video case study on how bias enters AI systems and how engineers work toward fairer solutions.</summary>
+  </entry>
+  <entry>
+    <title>MIT RES.TLL-008: Social and Ethical Responsibilities of Computing: AI and Algorithms</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-tll-008"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-res-tll-008</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>MIT SERC case studies and teaching materials on the social and ethical questions raised by AI and algorithms.</summary>
+  </entry>
+  <entry>
     <title>Helsinki Ethics of AI</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Free online course on the ethical side of AI: fairness, accountability, transparency, privacy and the human rights questions AI raises.</summary>
+  </entry>
+  <entry>
+    <title>TUM AI Ethics: Global Perspectives</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#tum-ai-ethics-global-perspectives"/>
+    <id>https://askraja.github.io/askraja-aicourses/#tum-ai-ethics-global-perspectives</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Free online course of 20 lectures by AI-ethics experts from universities worldwide, from TUM's Institute for Ethics in AI with NYU's GovLab.</summary>
+  </entry>
+  <entry>
+    <title>UNESCO Global MOOC on the Ethics of AI</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai"/>
+    <id>https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>UNESCO's free course on Coursera, built on its global Recommendation on the Ethics of AI: human rights, fairness, governance and policy.</summary>
   </entry>
   <entry>
     <title>MIT HST.947: AI in Healthcare</title>

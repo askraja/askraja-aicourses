@@ -54,3 +54,15 @@
   short: Helsinki
   logo: helsinki.svg
   website: https://www.helsinki.fi
+
+- id: tum
+  name: Technical University of Munich
+  short: TUM
+  logo: tum.svg
+  website: https://www.tum.de
+
+- id: unesco
+  name: UNESCO
+  short: UNESCO
+  logo: unesco.svg
+  website: https://www.unesco.org

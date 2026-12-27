@@ -204,6 +204,30 @@
   editions:
     - { year: 2020, term: S, url: "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/", added: "2026-12-27" }
 
+- id: mit-res-10-002
+  university: mit
+  code: RES.10-002
+  aliases: ["Ethics of AI Bias", "Evolution of a Solution", "MIT OpenCourseWare"]
+  title: "The Ethics of AI Bias"
+  description: "A short MIT OpenCourseWare video case study on how bias enters AI systems and how engineers work toward fairer solutions."
+  topics: [ai-ethics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/", video: true, added: "2026-12-27" }
+
+- id: mit-res-tll-008
+  university: mit
+  code: RES.TLL-008
+  aliases: ["SERC", "Social and Ethical Responsibilities of Computing", "AI and algorithms", "MIT OpenCourseWare"]
+  title: "Social and Ethical Responsibilities of Computing: AI and Algorithms"
+  description: "MIT SERC case studies and teaching materials on the social and ethical questions raised by AI and algorithms."
+  topics: [ai-ethics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://ocw.mit.edu/courses/res-tll-008-social-and-ethical-responsibilities-of-computing-serc/pages/ai-algorithms/", added: "2026-12-27" }
+
 - id: mit-6-7920
   university: mit
   code: "6.7920"
@@ -1014,3 +1038,25 @@
   added: "2026-12-27"
   editions:
     - { year: 2026, url: "https://ethics-of-ai.mooc.fi/", added: "2026-12-27" }
+
+- id: tum-ai-ethics-global-perspectives
+  university: tum
+  title: "AI Ethics: Global Perspectives"
+  aliases: ["Ethik in der KI", "TUM Institute for Ethics in Artificial Intelligence", "GovLab", "NYU"]
+  description: "Free online course of 20 lectures by AI-ethics experts from universities worldwide, from TUM's Institute for Ethics in AI with NYU's GovLab."
+  topics: [ai-ethics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, url: "https://www.ieai.sot.tum.de/free-online-course-ai-ethics-global-perspectives/", video: true, added: "2026-12-27" }
+
+- id: unesco-global-mooc-ethics-of-ai
+  university: unesco
+  title: Global MOOC on the Ethics of AI
+  aliases: ["Coursera", "UNESCO Recommendation on the Ethics of AI"]
+  description: "UNESCO's free course on Coursera, built on its global Recommendation on the Ethics of AI: human rights, fairness, governance and policy."
+  topics: [ai-ethics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://www.coursera.org/learn/global-mooc-on-the-ethics-of-ai", added: "2026-12-27" }

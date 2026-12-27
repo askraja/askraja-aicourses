@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:32:52.844Z",
+ "generated": "2026-12-27T15:36:16.979Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -65,6 +65,20 @@
    "short": "Helsinki",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/helsinki.svg",
    "website": "https://www.helsinki.fi"
+  },
+  {
+   "id": "tum",
+   "name": "Technical University of Munich",
+   "short": "TUM",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/tum.svg",
+   "website": "https://www.tum.de"
+  },
+  {
+   "id": "unesco",
+   "name": "UNESCO",
+   "short": "UNESCO",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/unesco.svg",
+   "website": "https://www.unesco.org"
   }
  ],
  "courses": [
@@ -597,6 +611,59 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"
+  },
+  {
+   "id": "mit-res-10-002",
+   "code": "RES.10-002",
+   "aliases": [
+    "Ethics of AI Bias",
+    "Evolution of a Solution",
+    "MIT OpenCourseWare"
+   ],
+   "title": "The Ethics of AI Bias",
+   "description": "A short MIT OpenCourseWare video case study on how bias enters AI systems and how engineers work toward fairer solutions.",
+   "topics": [
+    "ai-ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-res-10-002"
+  },
+  {
+   "id": "mit-res-tll-008",
+   "code": "RES.TLL-008",
+   "aliases": [
+    "SERC",
+    "Social and Ethical Responsibilities of Computing",
+    "AI and algorithms",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Social and Ethical Responsibilities of Computing: AI and Algorithms",
+   "description": "MIT SERC case studies and teaching materials on the social and ethical questions raised by AI and algorithms.",
+   "topics": [
+    "ai-ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://ocw.mit.edu/courses/res-tll-008-social-and-ethical-responsibilities-of-computing-serc/pages/ai-algorithms/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-res-tll-008"
   },
   {
    "id": "mit-6-7920",
@@ -3101,6 +3168,55 @@
    ],
    "university": "helsinki",
    "url": "https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai"
+  },
+  {
+   "id": "tum-ai-ethics-global-perspectives",
+   "aliases": [
+    "Ethik in der KI",
+    "TUM Institute for Ethics in Artificial Intelligence",
+    "GovLab",
+    "NYU"
+   ],
+   "title": "AI Ethics: Global Perspectives",
+   "description": "Free online course of 20 lectures by AI-ethics experts from universities worldwide, from TUM's Institute for Ethics in AI with NYU's GovLab.",
+   "topics": [
+    "ai-ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2021,
+     "url": "https://www.ieai.sot.tum.de/free-online-course-ai-ethics-global-perspectives/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "tum",
+   "url": "https://askraja.github.io/askraja-aicourses/#tum-ai-ethics-global-perspectives"
+  },
+  {
+   "id": "unesco-global-mooc-ethics-of-ai",
+   "aliases": [
+    "Coursera",
+    "UNESCO Recommendation on the Ethics of AI"
+   ],
+   "title": "Global MOOC on the Ethics of AI",
+   "description": "UNESCO's free course on Coursera, built on its global Recommendation on the Ethics of AI: human rights, fairness, governance and policy.",
+   "topics": [
+    "ai-ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://www.coursera.org/learn/global-mooc-on-the-ethics-of-ai",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "unesco",
+   "url": "https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai"
   }
  ],
  "paths": [
