@@ -104,6 +104,17 @@ const groupRows = Object.entries(UNI_GROUPS).map(([uniId, groups]) => ({
     .filter((g) => g.n > 0),
   total: all.filter((c) => c.university.id === uniId).length,
 }));
+// Topics inside an institution's long subtabs, keyed "mit/engineering"; unlisted courses go to "Other".
+type Subtopic = { id: string; label: string; courses: string[] };
+const subtopicData = yaml.load(readFileSync('src/data/subtopics.yaml', 'utf8')) as Record<string, Record<string, Subtopic[]>>;
+const splits = Object.entries(subtopicData).flatMap(([uniId, groups]) =>
+  Object.entries(groups).map(([grpId, topics]) => ({ key: `${uniId}/${grpId}`, topics })));
+const splitOf = Object.fromEntries(splits.map((s) => [s.key, Object.fromEntries(s.topics.flatMap((t) => t.courses.map((id) => [id, t.id])))]));
+const areaButtons = [
+  ...Object.entries(MATH_AREAS).map(([id, label]) => ({ split: 'maths', id, label })),
+  ...splits.flatMap((s) => [...s.topics.map((t) => ({ split: s.key, id: t.id, label: t.label })), { split: s.key, id: 'other', label: 'Other' }]),
+  { split: '', id: 'all', label: 'All' },
+];
 const uniShort = new Map(universities.map((u) => [u.id, u.short]));
 const recent = (await additions()).slice(0, 6);
 const dateText = (d: string, opts: Intl.DateTimeFormatOptions) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { ...opts, timeZone: 'UTC' });
@@ -233,12 +244,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       </div>
     ))}
 
-    <!-- Areas of mathematics: shown in the Mathematics tab and in an institution's mathematics subtab. Counts are filled in below. -->
-    <div class="subtabs subtabs--areas" id="areas" role="tablist" aria-label="Areas of mathematics" hidden>
-      {Object.entries(MATH_AREAS).map(([id, label]) => (
-        <button type="button" role="tab" class="subtab subtab--area" data-area-tab={id} aria-selected="false">{label}<span class="chip-count"></span></button>
+    <!-- Topics that split a long list: areas of mathematics (the Mathematics tab and an institution's mathematics subtab) and src/data/subtopics.yaml. Counts are filled in below. -->
+    <div class="subtabs subtabs--areas" id="areas" role="tablist" aria-label="Topics" hidden>
+      {areaButtons.map(({ split, id, label }) => (
+        <button type="button" role="tab" class="subtab subtab--area" data-area-tab={id} data-split={split} aria-selected="false">{label}<span class="chip-count"></span></button>
       ))}
-      <button type="button" role="tab" class="subtab subtab--area" data-area-tab="all" aria-selected="false">All<span class="chip-count"></span></button>
     </div>
 
     <div class="filters-row" id="filters-row">
@@ -382,7 +392,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   </footer>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
-  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson), GROUP_OF: groupOf }}>
+  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson), GROUP_OF: groupOf, SPLIT_OF: splitOf }}>
     // Tabs: "Universities & Institutes" shows one institution at a time (a subtab each); a subject tab
     // shows the courses on that subject from every institution, plus library collections; "Start
     // here" and "Archived content" are their own panels. Typing in the search box searches
@@ -412,11 +422,19 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const rowFor = (u) => groupRows.find((r) => r.dataset.groupsFor === u);
     const firstGroup = (u) => rowFor(u)?.querySelector('[data-grp]')?.dataset.grp ?? '';
     let grp = firstGroup(uni);
-    // Areas of mathematics split the long mathematics lists (the tab, and an institution with over 20); the first area shows by default.
+    // Topics split the long lists; a list's first topic shows by default.
     const areasRow = $('#areas');
     const areaTabs = $$('[data-area-tab]');
-    const firstArea = areaTabs[0].dataset.areaTab;
-    let area = firstArea;
+    let area = '';
+    // The split that applies to a view, its buttons, and the topic of a card in it.
+    const splitFor = () => {
+      if (tab === 'maths') return 'maths';
+      if (tab !== 'unis') return '';
+      if (grp === 'maths' && rowFor(uni)?.dataset.splitAreas === 'true') return 'maths';
+      return SPLIT_OF[`${uni}/${grp}`] ? `${uni}/${grp}` : '';
+    };
+    const inSplit = (b, split) => b.dataset.split === split || b.dataset.areaTab === 'all';
+    const topicOf = (card, split) => (split === 'maths' ? card.dataset.area : SPLIT_OF[split]?.[card.id]) ?? 'other';
 
     const NEW_FOR = 60 * 24 * 3600 * 1000;
     for (const card of cards) {
@@ -434,8 +452,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const tests = input.value.toLowerCase().split(/\s+/).filter(Boolean).map(matcher);
       const searching = tests.length > 0 || !!filters.topic;
       const topicsForTab = TAB_TOPICS[tab] ?? [];
-      const byArea = !searching && (tab === 'maths' || (tab === 'unis' && grp === 'maths' && rowFor(uni)?.dataset.splitAreas === 'true'));
+      const split = searching ? '' : splitFor();
+      const byArea = !!split;
       const areaCounts = { all: 0 };
+      const firstArea = areaTabs.find((b) => inSplit(b, split))?.dataset.areaTab;
+      const shownArea = areaTabs.some((b) => inSplit(b, split) && b.dataset.areaTab === area) ? area : firstArea;
       const showCatalogue = searching || tab === 'unis' || topicsForTab.length > 0;
       let shown = 0;
       for (const section of sections) {
@@ -449,8 +470,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
             (!filters.video || card.dataset.video === '1') &&
             (filters.topic ? cardTopics.includes(filters.topic) : searching || tab === 'unis' || topicsForTab.some((t) => cardTopics.includes(t))) &&
             tests.every((test) => test(card.dataset.search ?? ''));
-          if (byArea && inList) { areaCounts.all++; areaCounts[card.dataset.area] = (areaCounts[card.dataset.area] ?? 0) + 1; }
-          const match = inList && (!byArea || area === 'all' || card.dataset.area === area);
+          const topic = byArea ? topicOf(card, split) : '';
+          if (byArea && inList) { areaCounts.all++; areaCounts[topic] = (areaCounts[topic] ?? 0) + 1; }
+          const match = inList && (!byArea || shownArea === 'all' || topic === shownArea);
           card.hidden = !match;
           if (match) visible++;
         }
@@ -476,8 +498,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       for (const b of areaTabs) {
         const n = areaCounts[b.dataset.areaTab] ?? 0;
         b.querySelector('.chip-count').textContent = n;
-        b.hidden = !n && b.dataset.areaTab !== area;
-        b.setAttribute('aria-selected', String(b.dataset.areaTab === area));
+        b.hidden = !inSplit(b, split) || (!n && b.dataset.areaTab !== shownArea);
+        b.setAttribute('aria-selected', String(inSplit(b, split) && b.dataset.areaTab === shownArea));
       }
       for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter] === chip.dataset.value));
       const url = new URL(location.href);
@@ -487,7 +509,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       set('tab', tab === 'unis' ? '' : tab);
       set('uni', tab === 'unis' && uni !== subtabs[0]?.dataset.uni ? uni : '');
       set('grp', tab === 'unis' && rowFor(uni) && grp !== firstGroup(uni) ? grp : '');
-      set('area', byArea && area !== firstArea ? area : '');
+      set('area', byArea && shownArea !== firstArea ? shownArea : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
     }
@@ -520,7 +542,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     function goTo(id) {
       const card = document.getElementById(id);
       if (!card || !card.classList.contains('course-card')) return false;
-      tab = 'unis'; uni = card.closest('.university-section').id; grp = GROUP_OF[id]?.[0] ?? firstGroup(uni); area = card.dataset.area ?? firstArea; input.value = '';
+      tab = 'unis'; uni = card.closest('.university-section').id; grp = GROUP_OF[id]?.[0] ?? firstGroup(uni); area = topicOf(card, splitFor()); input.value = '';
       for (const key of Object.keys(filters)) delete filters[key];
       apply();
       card.scrollIntoView({ block: 'center' });

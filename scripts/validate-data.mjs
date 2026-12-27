@@ -54,6 +54,25 @@ courses.forEach((c, i) => {
   });
 });
 
+// subtopics.yaml: known institutions and courses, unique topic ids, and each course once per subtab.
+const topicIds = new Set();
+for (const [uni, groups] of Object.entries(load('src/data/subtopics.yaml') ?? {})) {
+  if (!uniIds.has(uni)) report('subtopics.yaml', `unknown university "${uni}"`);
+  for (const [grp, topics] of Object.entries(groups)) {
+    const listed = new Set();
+    for (const t of topics) {
+      const where = `subtopics.yaml ${uni}/${grp} (${t.id})`;
+      if (topicIds.has(t.id)) report(where, 'duplicate topic id');
+      topicIds.add(t.id);
+      for (const id of t.courses) {
+        if (!courseIds.has(id)) report(where, `unknown course "${id}"`);
+        if (listed.has(id)) report(where, `"${id}" is already in another topic of this subtab`);
+        listed.add(id);
+      }
+    }
+  }
+}
+
 const pathSchema = z.object(pathFields(z.string())).strict();
 const pathIds = new Set();
 paths.forEach((p, i) => {
