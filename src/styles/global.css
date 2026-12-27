@@ -1015,3 +1015,5 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .subtab--area { padding: 4px 11px; font-size: 0.82rem; border-radius: 999px; }
 .subtab--area:hover { border-color: #155e75; }
 .subtab--area[aria-selected="true"] { background: #155e75; border-color: #155e75; }
+
+.tab--emerald { --tone: #047857; } .panel-title--emerald { --tone: #047857; }
