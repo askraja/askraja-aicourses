@@ -210,7 +210,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         </div>
         <nav class="tabbar" aria-label="Sections">
           <div class="tabbar-inner" role="tablist">
-            <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>Universities &amp; Institutes</button>
+            <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>University / Institute Courses</button>
             {subjectTabs.map((t) => (
               <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
             ))}
