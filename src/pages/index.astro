@@ -261,9 +261,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     <section class="archived panel" id="archived" data-panel="library" hidden aria-labelledby="archived-title">
       <p class="archived-eyebrow">Free content archived from the web</p>
       <h2 id="archived-title">Archived Content from the Web</h2>
-      <p class="archived-lede">Free, openly published learning material, archived in this site's repository so it stays available.
-        All credit belongs to the original authors: each archived copy keeps its original license and a note naming its source.
-        Collections without a license, and courses hosted elsewhere, are linked rather than copied.</p>
+      <p class="archived-lede">Free, openly published learning material from around the web. Every entry links to the original project,
+        and all credit belongs to its authors, under the license shown on each card.</p>
       {shelves.map((sh) => (
         <div class="shelf" id={`shelf-${sh.id}`}>
           <h3 class="shelf-title">{sh.title}</h3>
