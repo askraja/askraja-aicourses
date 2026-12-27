@@ -45,6 +45,17 @@
   added: "2026-12-27"
   editions:
     - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/9-66j-computational-cognitive-science-fall-2004/", added: "2026-12-27" }
+- id: mit-res-9-003
+  university: mit
+  code: "RES.9-003"
+  aliases: ["CBMM", "intelligence", "neuroscience", "MIT OpenCourseWare"]
+  title: "Brains, Minds and Machines Summer Course"
+  description: "How intelligence arises in the brain and how to build it in machines, combining cognitive science, neuroscience and AI."
+  topics: [machine-learning, cognitive-science, ai-foundations]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: U, url: "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/", added: "2026-12-27" }
 - id: mit-6-034
   university: mit
   code: "6.034"
@@ -211,6 +222,28 @@
   editions:
     - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/", added: "2026-12-27" }
 
+- id: mit-16-622
+  university: mit
+  code: "16.622"
+  aliases: ["aerospace", "aeronautics", "lab", "MIT OpenCourseWare"]
+  title: "Experimental Projects II"
+  description: "The second half of an aerospace project lab: students carry out, analyze and report an experiment they designed."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/16-622-experimental-projects-ii-fall-2003/", added: "2026-12-27" }
+- id: mit-12-s56
+  university: mit
+  code: "12.S56"
+  aliases: ["GPS", "navigation", "geodesy", "MIT OpenCourseWare"]
+  title: "GPS: Where Are You?"
+  description: "A small first-year seminar on how the Global Positioning System works and how it is used."
+  topics: [technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/12-s56-gps-where-are-you-fall-2008/", added: "2026-12-27" }
 - id: mit-16-a47
   university: mit
   code: 16.A47
@@ -410,6 +443,61 @@
   added: "2026-12-27"
   editions:
     - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/8-033-relativity-fall-2006/", added: "2026-12-27" }
+- id: mit-8-01l
+  university: mit
+  code: "8.01L"
+  aliases: ["physics", "mechanics", "8.01", "MIT OpenCourseWare"]
+  title: "Physics I: Classical Mechanics"
+  description: "Introductory Newtonian mechanics at a steadier pace, running through the fall and into January."
+  topics: [technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/8-01l-physics-i-classical-mechanics-fall-2005/", added: "2026-12-27" }
+- id: mit-8-044
+  university: mit
+  code: "8.044"
+  aliases: ["physics", "thermodynamics", "statistical mechanics", "MIT OpenCourseWare"]
+  title: "Statistical Physics I"
+  description: "Probability, statistical mechanics and thermodynamics, illustrated with magnetism, gases, thermal radiation and more."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/", added: "2026-12-27" }
+- id: mit-8-421
+  university: mit
+  code: "8.421"
+  aliases: ["physics", "AMO", "Wolfgang Ketterle", "MIT OpenCourseWare"]
+  title: "Atomic and Optical Physics I"
+  description: "Foundations of modern atomic and optical physics: how radiation interacts with atoms, atomic structure and resonance."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/", added: "2026-12-27" }
+- id: mit-8-422
+  university: mit
+  code: "8.422"
+  aliases: ["physics", "AMO", "laser cooling", "MIT OpenCourseWare"]
+  title: "Atomic and Optical Physics II"
+  description: "The second half of the atomic and optical physics sequence: light-atom interaction, laser cooling, trapping and quantum gases."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/8-422-atomic-and-optical-physics-ii-spring-2013/", added: "2026-12-27" }
+- id: mit-22-616
+  university: mit
+  code: "22.616"
+  aliases: ["physics", "plasma", "fusion", "MIT OpenCourseWare"]
+  title: "Plasma Transport Theory"
+  description: "How mass, momentum and energy move through plasmas, with a focus on magnetic confinement fusion."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/", added: "2026-12-27" }
 - id: mit-2-997
   university: mit
   code: "2.997"
@@ -538,6 +626,28 @@
   added: "2026-12-27"
   editions:
     - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/", added: "2026-12-27" }
+- id: mit-6-877j
+  university: mit
+  code: "6.877J"
+  aliases: ["evolution", "population genetics", "HST.949J", "MIT OpenCourseWare"]
+  title: "Computational Evolutionary Biology"
+  description: "Evolution through computational and mathematical models: natural selection, population genetics and why evolution takes the paths it does."
+  topics: [healthcare, biology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-877j-computational-evolutionary-biology-fall-2005/", added: "2026-12-27" }
+- id: mit-7-002
+  university: mit
+  code: "7.002"
+  aliases: ["molecular biology", "lab", "E. coli", "MIT OpenCourseWare"]
+  title: "Fundamentals of Experimental Molecular Biology"
+  description: "A lab course in core molecular biology techniques, learned by studying a bacterial protein from gene to function."
+  topics: [healthcare, biology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: S, url: "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/", added: "2026-12-27" }
 - id: mit-9-123
   university: mit
   code: "9.123"
@@ -560,6 +670,17 @@
   added: "2026-12-27"
   editions:
     - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/", added: "2026-12-27" }
+- id: mit-9-17
+  university: mit
+  code: "9.17"
+  aliases: ["neuroscience", "lab", "brain", "MIT OpenCourseWare"]
+  title: "Systems Neuroscience Lab"
+  description: "Hands-on labs in the basic techniques of systems neuroscience research, from anatomy to neurophysiology."
+  topics: [healthcare, biology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/9-17-systems-neuroscience-lab-spring-2013/", added: "2026-12-27" }
 - id: mit-6-s191
   university: mit
   code: 6.S191
@@ -695,6 +816,7 @@
     - { year: 2018, term: F, url: "https://www.mit.edu/~9.520/fall18/" }
     - { year: 2017, term: F, url: "https://www.mit.edu/~9.520/fall17/" }
     - { year: 2016, term: F, url: "https://www.mit.edu/~9.520/fall16/" }
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/9-520-statistical-learning-theory-and-applications-spring-2003/", added: "2026-12-27" }
 
 - id: mit-6-8701
   university: mit

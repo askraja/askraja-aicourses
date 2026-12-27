@@ -22,6 +22,13 @@
     <summary>Computational theories of how people learn, reason and represent knowledge, using probabilistic models drawn from AI.</summary>
   </entry>
   <entry>
+    <title>MIT RES.9-003: Brains, Minds and Machines Summer Course</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-9-003"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-res-9-003</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How intelligence arises in the brain and how to build it in machines, combining cognitive science, neuroscience and AI.</summary>
+  </entry>
+  <entry>
     <title>MIT 6.034: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-034"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-6-034</id>
@@ -118,6 +125,20 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-16-842</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.</summary>
+  </entry>
+  <entry>
+    <title>MIT 16.622: Experimental Projects II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-622"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-16-622</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The second half of an aerospace project lab: students carry out, analyze and report an experiment they designed.</summary>
+  </entry>
+  <entry>
+    <title>MIT 12.S56: GPS: Where Are You?</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-12-s56"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-12-s56</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A small first-year seminar on how the Global Positioning System works and how it is used.</summary>
   </entry>
   <entry>
     <title>MIT 16.A47: The Engineer of 2020</title>
@@ -239,6 +260,41 @@
     <summary>Special relativity for physics majors: Einstein's postulates, Lorentz transformations, paradoxes, and uses in electromagnetism and particle physics.</summary>
   </entry>
   <entry>
+    <title>MIT 8.01L: Physics I: Classical Mechanics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-01l"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-01l</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Introductory Newtonian mechanics at a steadier pace, running through the fall and into January.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.044: Statistical Physics I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-044"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-044</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Probability, statistical mechanics and thermodynamics, illustrated with magnetism, gases, thermal radiation and more.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.421: Atomic and Optical Physics I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-421"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-421</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Foundations of modern atomic and optical physics: how radiation interacts with atoms, atomic structure and resonance.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.422: Atomic and Optical Physics II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-422"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-422</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The second half of the atomic and optical physics sequence: light-atom interaction, laser cooling, trapping and quantum gases.</summary>
+  </entry>
+  <entry>
+    <title>MIT 22.616: Plasma Transport Theory</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-616"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-616</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How mass, momentum and energy move through plasmas, with a focus on magnetic confinement fusion.</summary>
+  </entry>
+  <entry>
     <title>MIT 2.997: Direct Solar/Thermal to Electrical Energy Conversion Technologies</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-997"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-2-997</id>
@@ -300,61 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-22-56j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.</summary>
-  </entry>
-  <entry>
-    <title>MIT 20.109: Laboratory Fundamentals in Biological Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-20-109"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-20-109</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Biochemical and molecular lab techniques taught from a quantitative engineering view, with discovery-based experiments and data analysis.</summary>
-  </entry>
-  <entry>
-    <title>MIT 7.90J: Computational Functional Genomics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-7-90j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-7-90j</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Systems biology and functional genomics framed as computational problems: genome function, gene regulation and the tools to study them.</summary>
-  </entry>
-  <entry>
-    <title>MIT 9.123: Neurotechnology in Action</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-123"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-9-123</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A tour of the neurotechnologies driving modern neuroscience, from improved methods to new tools for studying the brain.</summary>
-  </entry>
-  <entry>
-    <title>MIT 9.40: Introduction to Neural Computation</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-40"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-9-40</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How neurons and brain circuits compute: models of neurons, networks and neural coding, linked to real experimental data.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.863J: Natural Language and the Computer Representation of Knowledge</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-863j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-863j</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A lab course on building language-processing systems, grounded in the linguistics and cognitive science behind their design.</summary>
-  </entry>
-  <entry>
-    <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>MIT's undergraduate ethics course for engineers, focused on AI: moral reasoning, case studies and the responsibilities of those who build AI.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.10-002: The Ethics of AI Bias</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-10-002"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-res-10-002</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A short MIT OpenCourseWare video case study on how bias enters AI systems and how engineers work toward fairer solutions.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.TLL-008: Social and Ethical Responsibilities of Computing: AI and Algorithms</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-tll-008"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-res-tll-008</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>MIT SERC case studies and teaching materials on the social and ethical questions raised by AI and algorithms.</summary>
   </entry>
 </feed>
