@@ -29,6 +29,20 @@
     <summary>A short, non-technical MIT introduction to artificial intelligence and machine learning for people with no background in the field.</summary>
   </entry>
   <entry>
+    <title>MIT 15.975: U.Lab: Leading Profound Innovation for a More Sustainable World</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-15-975"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-15-975</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>An experiential leadership class on driving deep innovation toward a more sustainable economy and society, built on reflective practice.</summary>
+  </entry>
+  <entry>
+    <title>MIT 9.59J: Lab in Psycholinguistics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-59j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-9-59j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Hands-on lab in designing, running, analyzing and presenting experiments on how people understand and produce language.</summary>
+  </entry>
+  <entry>
     <title>MIT 6.006: Introduction to Algorithms</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-006"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-6-006</id>
@@ -118,6 +132,132 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-6-033</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.974: Fundamentals of Photonics: Quantum Electronics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-974"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-974</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Optical and optoelectronic devices from classical and quantum physics: electromagnetic waves, resonators, light-matter interaction and lasers.</summary>
+  </entry>
+  <entry>
+    <title>MIT 22.903: Photon and Neutron Scattering Spectroscopy and Its Applications in Condensed Matter</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-903"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-903</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How X-ray photons and neutrons are generated, and how scattering spectroscopy reveals the properties of condensed matter. A physics course.</summary>
+  </entry>
+  <entry>
+    <title>MIT 3.46: Photonic Materials and Devices</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-46"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-46</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Theory, design, fabrication and uses of photonic materials and devices: optical materials, waveguides, optoelectronics and photonic circuits.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.635: Advanced Electromagnetism</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-635"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-635</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Graduate electromagnetism: relativity, waves in dispersive media, quantum optics, remote sensing, radiative transfer and scattering.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.07: Electromagnetism II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-07"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-07</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A second course in electromagnetism: statics, fields in matter, Maxwell's equations, waves, radiation and relativistic electrodynamics.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.701: Introduction to Nuclear and Particle Physics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-701"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-701</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Graduate introduction to nuclear and particle physics: fundamental forces and particles, and the experiments behind the Standard Model.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.04: Quantum Physics I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-04"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-04</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The first undergraduate quantum course: experimental basis of quantum physics, wave mechanics and Schrödinger's equation.</summary>
+  </entry>
+  <entry>
+    <title>MIT 5.74: Introductory Quantum Mechanics II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-5-74"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-5-74</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Time-dependent quantum mechanics and spectroscopy: perturbation theory, two-level systems, light-matter interaction and nonlinear spectroscopy.</summary>
+  </entry>
+  <entry>
+    <title>MIT 8.033: Relativity</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-033"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-8-033</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Special relativity for physics majors: Einstein's postulates, Lorentz transformations, paradoxes, and uses in electromagnetism and particle physics.</summary>
+  </entry>
+  <entry>
+    <title>MIT 2.997: Direct Solar/Thermal to Electrical Energy Conversion Technologies</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-997"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-2-997</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Turning heat and sunlight into electricity with solid-state devices: thermoelectrics, thermionics, photovoltaics and thermophotovoltaics.</summary>
+  </entry>
+  <entry>
+    <title>MIT 2.57: Nano-to-Macro Transport Processes</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-57"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-2-57</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How photons, electrons, phonons and molecules carry energy and heat, from the nanoscale up to the macroscale.</summary>
+  </entry>
+  <entry>
+    <title>MIT 3.15: Electrical, Optical &amp; Magnetic Materials and Devices</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-15"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-15</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How the microstructure of materials shapes the performance of electrical, optical and magnetic devices, taught through real devices.</summary>
+  </entry>
+  <entry>
+    <title>MIT 3.024: Electronic, Optical and Magnetic Properties of Materials</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-024"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-024</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How a material's electronic and molecular structure gives rise to its electronic, optical and magnetic behavior, with hands-on labs.</summary>
+  </entry>
+  <entry>
+    <title>MIT 3.091: Introduction to Solid-State Chemistry</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-091"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-091</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Why materials behave as they do: atomic structure, bonding, crystals and the chemistry behind everyday engineering materials.</summary>
+  </entry>
+  <entry>
+    <title>MIT 5.069: Crystal Structure Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-5-069"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-5-069</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Solving crystal structures with X-ray diffraction: symmetry, space groups, structure factors, the phase problem and structure refinement.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.007: Electromagnetic Energy: From Motors to Lasers</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-007"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-007</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Electromagnetic and quantum principles behind devices from motors to lasers and solar cells: energy conversion and power flow.</summary>
+  </entry>
+  <entry>
+    <title>MIT 22.56J: Noninvasive Imaging in Biology and Medicine</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-56j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-56j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.863J: Natural Language and the Computer Representation of Knowledge</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-863j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-863j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A lab course on building language-processing systems, grounded in the linguistics and cognitive science behind their design.</summary>
   </entry>
   <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
@@ -216,145 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How numbers, characters, sets and sequences are represented, and the processes that work on them. About 14 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University An Introduction to Web Applications Architecture</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-web-applications-architecture"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-web-applications-architecture</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Client-server and multi-tier designs, service-oriented architecture and cloud service models. About 8 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University The Database Development Life Cycle</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-database-development-life-cycle"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-database-development-life-cycle</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>The stages of building a database, from data analysis onward, compared with ordinary software development. About 4 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Machines, Minds and Computers</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-machines-minds-and-computers"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-machines-minds-and-computers</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Quantum Computing</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-quantum-computing"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-quantum-computing</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Qubits, one- and two-qubit gates, entanglement, quantum circuits and how real devices are built. About 8 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Learn to Code for Data Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-learn-to-code-for-data-analysis"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-learn-to-code-for-data-analysis</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Write Python in Jupyter notebooks to clean, analyse and chart open data from the WHO and World Bank. About 24 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Algorithmic Design</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-algorithmic-design"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-algorithmic-design</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Learn algorithmic thinking by coding repeating patterns in JavaScript with the p5.js library. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Approaches to Software Development</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-approaches-to-software-development"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-approaches-to-software-development</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Software engineering practice: quality, development life cycles, agile methods and modelling with UML. About 9 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Cyber Security: Stay Safe Online</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-cyber-security"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-cyber-security</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Malware, phishing, authentication, cryptography, network security and identity theft for beginners. About 24 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Internet of Everything</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-internet-of-everything"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-internet-of-everything</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How people, processes, data and things connect, with network device setup, benefits and risks. About 15 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Learning from Major Cyber Security Incidents</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-learning-from-major-cyber-security-incidents"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-learning-from-major-cyber-security-incidents</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Case studies of the WannaCry, TalkTalk and Mirai botnet attacks and the lessons they left. About 8 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University An Introduction to Interaction Design</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-interaction-design"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-interaction-design</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>User-centred design principles, understanding users in context, prototyping and evaluation. About 10 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University An Introduction to Electronics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-electronics"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-electronics</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Basic circuit theory, common building-block circuits, signals and signal processing. About 10 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Network Security</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-network-security"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-network-security</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Attacks and weaknesses, symmetric and asymmetric encryption, integrity, authentication and firewalls. About 25 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Digital Forensics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-digital-forensics"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-digital-forensics</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Gathering, analysing and presenting digital evidence, with the tools and laws involved. About 8 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Algebra</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-algebra"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-algebra</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Using letters for numbers, simplifying expressions, index notation, brackets and simple linear equations. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Differentiation</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differentiation"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differentiation</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Gradients, derivatives from first principles, basic rules, rates of change and stationary points. About 18 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Differential Equations</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differential-equations"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differential-equations</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>First-order equations by integration, separation of variables and integrating factors, with growth and decay. About 18 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Number Theory</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-number-theory"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-number-theory</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Integer division, Euclid's algorithm, modular arithmetic and solving linear congruences. About 18 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Data Analysis: Hypothesis Testing</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-data-analysis-hypothesis-testing"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-data-analysis-hypothesis-testing</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>One- and two-tailed tests, significance levels, and testing means and proportions in a spreadsheet. About 9 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Linear Equations and Matrices</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours.</summary>
   </entry>
 </feed>
