@@ -97,7 +97,7 @@ below). A course fits the collection when:
 
 - it is taught at a university,
 - its lectures or materials are free to access without an account or payment,
-- it is about machine learning, AI or the mathematics behind them.
+- it is about AI, machine learning, computer science, programming, mathematics, technology or ethics.
 
 A broken or outdated link is worth [reporting](https://github.com/askraja/askraja-aicourses/issues/new?template=broken-link.yml) too. A weekly check also opens an issue listing any link that stops working.
 

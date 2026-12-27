@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:51:54.118Z",
+ "generated": "2026-12-27T15:54:13.257Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -86,6 +86,13 @@
    "short": "Oxford",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/oxford.svg",
    "website": "https://www.ox.ac.uk"
+  },
+  {
+   "id": "open-university",
+   "name": "The Open University",
+   "short": "Open University",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/open-university.svg",
+   "website": "https://www.open.edu/openlearn/"
   }
  ],
  "courses": [
@@ -3407,6 +3414,752 @@
    ],
    "university": "oxford",
    "url": "https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast"
+  },
+  {
+   "id": "ou-introduction-to-artificial-intelligence",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "An Introduction to Artificial Intelligence",
+   "description": "What AI is and where it came from, with its benefits, risks and ethical, social and political questions. About 6 hours.",
+   "topics": [
+    "ai-ethics",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://www.open.edu/openlearn/education-development/ai-matters/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-artificial-intelligence"
+  },
+  {
+   "id": "ou-ai-fluency",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "AI Fluency",
+   "description": "AI and generative AI basics, a look at Microsoft Copilot, and responsible use: bias, privacy, misinformation and deepfakes. About 5 hours.",
+   "topics": [
+    "ai-ethics",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://www.open.edu/openlearn/digital-computing/ai-fluency/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-ai-fluency"
+  },
+  {
+   "id": "ou-introducing-ethics-in-information-and-computer-sciences",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introducing Ethics in Information and Computer Sciences",
+   "description": "Ethical questions in computing and professional practice, and how to reason, negotiate and argue about them. About 40 hours.",
+   "topics": [
+    "ethics",
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "url": "https://www.open.edu/openlearn/education-development/education/introducing-ethics-information-and-computer-sciences/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introducing-ethics-in-information-and-computer-sciences"
+  },
+  {
+   "id": "ou-ethics-in-science",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Ethics in Science?",
+   "description": "Research integrity and moral dilemmas in science, starting from the early scurvy and smallpox trials. About 3 hours.",
+   "topics": [
+    "ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/ethics-science/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-ethics-in-science"
+  },
+  {
+   "id": "ou-introduction-to-computers-and-computer-systems",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "An Introduction to Computers and Computer Systems",
+   "description": "Hardware, operating systems, applications, software design and networks, for people new to computing. About 16 hours.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2021,
+     "url": "https://www.open.edu/openlearn/digital-computing/an-introduction-computers-and-computer-systems/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computers-and-computer-systems"
+  },
+  {
+   "id": "ou-introduction-to-computational-thinking",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Computational Thinking",
+   "description": "Abstraction and algorithms, and how computational thinking is used in biology, physics, economics and sport. About 12 hours.",
+   "topics": [
+    "computer-science",
+    "algorithms"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-computational-thinking/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking"
+  },
+  {
+   "id": "ou-data-and-processes-in-computing",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Data and Processes in Computing",
+   "description": "How numbers, characters, sets and sequences are represented, and the processes that work on them. About 14 hours.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/digital-computing/data-and-processes-computing/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing"
+  },
+  {
+   "id": "ou-introduction-to-web-applications-architecture",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "An Introduction to Web Applications Architecture",
+   "description": "Client-server and multi-tier designs, service-oriented architecture and cloud service models. About 8 hours.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-web-applications-architecture/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-web-applications-architecture"
+  },
+  {
+   "id": "ou-database-development-life-cycle",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "The Database Development Life Cycle",
+   "description": "The stages of building a database, from data analysis onward, compared with ordinary software development. About 4 hours.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/the-database-development-life-cycle/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-database-development-life-cycle"
+  },
+  {
+   "id": "ou-machines-minds-and-computers",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Machines, Minds and Computers",
+   "description": "Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours.",
+   "topics": [
+    "computer-science",
+    "ai-foundations"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2017,
+     "url": "https://www.open.edu/openlearn/digital-computing/machines-minds-and-computers/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-machines-minds-and-computers"
+  },
+  {
+   "id": "ou-introduction-to-quantum-computing",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Quantum Computing",
+   "description": "Qubits, one- and two-qubit gates, entanglement, quantum circuits and how real devices are built. About 8 hours.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-quantum-computing/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-quantum-computing"
+  },
+  {
+   "id": "ou-learn-to-code-for-data-analysis",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Learn to Code for Data Analysis",
+   "description": "Write Python in Jupyter notebooks to clean, analyse and chart open data from the WHO and World Bank. About 24 hours.",
+   "topics": [
+    "programming",
+    "data-science"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "url": "https://www.open.edu/openlearn/digital-computing/learn-code-data-analysis/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-learn-to-code-for-data-analysis"
+  },
+  {
+   "id": "ou-algorithmic-design",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Algorithmic Design",
+   "description": "Learn algorithmic thinking by coding repeating patterns in JavaScript with the p5.js library. About 12 hours.",
+   "topics": [
+    "programming",
+    "algorithms"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/design-innovation/algorithmic-design/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-algorithmic-design"
+  },
+  {
+   "id": "ou-approaches-to-software-development",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Approaches to Software Development",
+   "description": "Software engineering practice: quality, development life cycles, agile methods and modelling with UML. About 9 hours.",
+   "topics": [
+    "programming",
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/approaches-software-development/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-approaches-to-software-development"
+  },
+  {
+   "id": "ou-introduction-to-cyber-security",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Cyber Security: Stay Safe Online",
+   "description": "Malware, phishing, authentication, cryptography, network security and identity theft for beginners. About 24 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-cyber-security"
+  },
+  {
+   "id": "ou-internet-of-everything",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Internet of Everything",
+   "description": "How people, processes, data and things connect, with network device setup, benefits and risks. About 15 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/digital-computing/internet-everything/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-internet-of-everything"
+  },
+  {
+   "id": "ou-learning-from-major-cyber-security-incidents",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Learning from Major Cyber Security Incidents",
+   "description": "Case studies of the WannaCry, TalkTalk and Mirai botnet attacks and the lessons they left. About 8 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "url": "https://www.open.edu/openlearn/digital-computing/learning-major-cyber-security-incidents/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-learning-from-major-cyber-security-incidents"
+  },
+  {
+   "id": "ou-introduction-to-interaction-design",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "An Introduction to Interaction Design",
+   "description": "User-centred design principles, understanding users in context, prototyping and evaluation. About 10 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-interaction-design/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-interaction-design"
+  },
+  {
+   "id": "ou-introduction-to-electronics",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "An Introduction to Electronics",
+   "description": "Basic circuit theory, common building-block circuits, signals and signal processing. About 10 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-electronics"
+  },
+  {
+   "id": "ou-network-security",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Network Security",
+   "description": "Attacks and weaknesses, symmetric and asymmetric encryption, integrity, authentication and firewalls. About 25 hours.",
+   "topics": [
+    "technology",
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "url": "https://www.open.edu/openlearn/digital-computing/network-security/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-network-security"
+  },
+  {
+   "id": "ou-digital-forensics",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Digital Forensics",
+   "description": "Gathering, analysing and presenting digital evidence, with the tools and laws involved. About 8 hours.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/digital-forensics/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-digital-forensics"
+  },
+  {
+   "id": "ou-introduction-to-algebra",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Algebra",
+   "description": "Using letters for numbers, simplifying expressions, index notation, brackets and simple linear equations. About 16 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-algebra/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-algebra"
+  },
+  {
+   "id": "ou-introduction-to-differentiation",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Differentiation",
+   "description": "Gradients, derivatives from first principles, basic rules, rates of change and stationary points. About 18 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2024,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-differentiation/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differentiation"
+  },
+  {
+   "id": "ou-introduction-to-differential-equations",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Differential Equations",
+   "description": "First-order equations by integration, separation of variables and integrating factors, with growth and decay. About 18 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-differential-equations/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differential-equations"
+  },
+  {
+   "id": "ou-introduction-to-number-theory",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Number Theory",
+   "description": "Integer division, Euclid's algorithm, modular arithmetic and solving linear congruences. About 18 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-number-theory/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-number-theory"
+  },
+  {
+   "id": "ou-data-analysis-hypothesis-testing",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Data Analysis: Hypothesis Testing",
+   "description": "One- and two-tailed tests, significance levels, and testing means and proportions in a spreadsheet. About 9 hours.",
+   "topics": [
+    "mathematics",
+    "data-science"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/data-analysis-hypothesis-testing/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-data-analysis-hypothesis-testing"
+  },
+  {
+   "id": "ou-introduction-to-linear-equations-and-matrices",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Linear Equations and Matrices",
+   "description": "Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-linear-equations-and-matrices/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices"
+  },
+  {
+   "id": "ou-bayesian-statistics",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Bayesian Statistics",
+   "description": "Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/bayesian-statistics/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics"
+  },
+  {
+   "id": "ou-linear-programming",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Linear Programming: The Basic Ideas",
+   "description": "Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2019,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/linear-programming-the-basic-ideas/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-linear-programming"
+  },
+  {
+   "id": "ou-introduction-to-analysis",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Analysis",
+   "description": "Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-analysis/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis"
+  },
+  {
+   "id": "ou-introduction-to-group-theory",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Group Theory",
+   "description": "Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-group-theory/content-section-0",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory"
+  },
+  {
+   "id": "ou-introduction-to-complex-analysis",
+   "aliases": [
+    "OpenLearn",
+    "OU"
+   ],
+   "title": "Introduction to Complex Analysis",
+   "description": "Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours.",
+   "topics": [
+    "mathematics"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2023,
+     "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-complex-analysis/content-section-overview",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "open-university",
+   "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis"
   }
  ],
  "paths": [

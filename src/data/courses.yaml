@@ -5,7 +5,8 @@
 # aliases: other or former course numbers; searchable, not shown.
 # topics (1-3): machine-learning, deep-learning, nlp, computer-vision, reinforcement-learning,
 #   generative-models, llms, learning-theory, math-for-ml, probabilistic-models, healthcare, biology,
-#   creative-ai, ai-foundations, data-science, programming, multimodal, mlops
+#   creative-ai, ai-foundations, data-science, programming, multimodal, mlops,
+#   ai-ethics, algorithms, computer-science, mathematics, technology, ethics
 # level: intro | intermediate | advanced
 # added: "YYYY-MM-DD" on a new course or edition; shows a New badge and goes into the feed.
 
@@ -1143,3 +1144,355 @@
   added: "2026-12-27"
   editions:
     - { year: 2026, url: "https://podcasts.ox.ac.uk/series/ethics-ai", video: true, added: "2026-12-27" }
+
+- id: ou-introduction-to-artificial-intelligence
+  university: open-university
+  title: "An Introduction to Artificial Intelligence"
+  aliases: ["OpenLearn", "OU"]
+  description: "What AI is and where it came from, with its benefits, risks and ethical, social and political questions. About 6 hours."
+  topics: [ai-ethics, ai-foundations]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://www.open.edu/openlearn/education-development/ai-matters/content-section-overview", added: "2026-12-27" }
+
+- id: ou-ai-fluency
+  university: open-university
+  title: "AI Fluency"
+  aliases: ["OpenLearn", "OU"]
+  description: "AI and generative AI basics, a look at Microsoft Copilot, and responsible use: bias, privacy, misinformation and deepfakes. About 5 hours."
+  topics: [ai-ethics, ai-foundations]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, url: "https://www.open.edu/openlearn/digital-computing/ai-fluency/content-section-overview", added: "2026-12-27" }
+
+- id: ou-introducing-ethics-in-information-and-computer-sciences
+  university: open-university
+  title: "Introducing Ethics in Information and Computer Sciences"
+  aliases: ["OpenLearn", "OU"]
+  description: "Ethical questions in computing and professional practice, and how to reason, negotiate and argue about them. About 40 hours."
+  topics: [ethics, computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, url: "https://www.open.edu/openlearn/education-development/education/introducing-ethics-information-and-computer-sciences/content-section-0", added: "2026-12-27" }
+
+- id: ou-ethics-in-science
+  university: open-university
+  title: "Ethics in Science?"
+  aliases: ["OpenLearn", "OU"]
+  description: "Research integrity and moral dilemmas in science, starting from the early scurvy and smallpox trials. About 3 hours."
+  topics: [ethics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/ethics-science/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-computers-and-computer-systems
+  university: open-university
+  title: "An Introduction to Computers and Computer Systems"
+  aliases: ["OpenLearn", "OU"]
+  description: "Hardware, operating systems, applications, software design and networks, for people new to computing. About 16 hours."
+  topics: [computer-science]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, url: "https://www.open.edu/openlearn/digital-computing/an-introduction-computers-and-computer-systems/content-section-overview", added: "2026-12-27" }
+
+- id: ou-introduction-to-computational-thinking
+  university: open-university
+  title: "Introduction to Computational Thinking"
+  aliases: ["OpenLearn", "OU"]
+  description: "Abstraction and algorithms, and how computational thinking is used in biology, physics, economics and sport. About 12 hours."
+  topics: [computer-science, algorithms]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-computational-thinking/content-section-0", added: "2026-12-27" }
+
+- id: ou-data-and-processes-in-computing
+  university: open-university
+  title: "Data and Processes in Computing"
+  aliases: ["OpenLearn", "OU"]
+  description: "How numbers, characters, sets and sequences are represented, and the processes that work on them. About 14 hours."
+  topics: [computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/digital-computing/data-and-processes-computing/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-web-applications-architecture
+  university: open-university
+  title: "An Introduction to Web Applications Architecture"
+  aliases: ["OpenLearn", "OU"]
+  description: "Client-server and multi-tier designs, service-oriented architecture and cloud service models. About 8 hours."
+  topics: [computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/an-introduction-web-applications-architecture/content-section-0", added: "2026-12-27" }
+
+- id: ou-database-development-life-cycle
+  university: open-university
+  title: "The Database Development Life Cycle"
+  aliases: ["OpenLearn", "OU"]
+  description: "The stages of building a database, from data analysis onward, compared with ordinary software development. About 4 hours."
+  topics: [computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, url: "https://www.open.edu/openlearn/science-maths-technology/the-database-development-life-cycle/content-section-0", added: "2026-12-27" }
+
+- id: ou-machines-minds-and-computers
+  university: open-university
+  title: "Machines, Minds and Computers"
+  aliases: ["OpenLearn", "OU"]
+  description: "Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours."
+  topics: [computer-science, ai-foundations]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2017, url: "https://www.open.edu/openlearn/digital-computing/machines-minds-and-computers/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-quantum-computing
+  university: open-university
+  title: "Introduction to Quantum Computing"
+  aliases: ["OpenLearn", "OU"]
+  description: "Qubits, one- and two-qubit gates, entanglement, quantum circuits and how real devices are built. About 8 hours."
+  topics: [computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-quantum-computing/content-section-0", added: "2026-12-27" }
+
+- id: ou-learn-to-code-for-data-analysis
+  university: open-university
+  title: "Learn to Code for Data Analysis"
+  aliases: ["OpenLearn", "OU"]
+  description: "Write Python in Jupyter notebooks to clean, analyse and chart open data from the WHO and World Bank. About 24 hours."
+  topics: [programming, data-science]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, url: "https://www.open.edu/openlearn/digital-computing/learn-code-data-analysis/content-section-overview", added: "2026-12-27" }
+
+- id: ou-algorithmic-design
+  university: open-university
+  title: "Algorithmic Design"
+  aliases: ["OpenLearn", "OU"]
+  description: "Learn algorithmic thinking by coding repeating patterns in JavaScript with the p5.js library. About 12 hours."
+  topics: [programming, algorithms]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, url: "https://www.open.edu/openlearn/science-maths-technology/design-innovation/algorithmic-design/content-section-0", added: "2026-12-27" }
+
+- id: ou-approaches-to-software-development
+  university: open-university
+  title: "Approaches to Software Development"
+  aliases: ["OpenLearn", "OU"]
+  description: "Software engineering practice: quality, development life cycles, agile methods and modelling with UML. About 9 hours."
+  topics: [programming, computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/approaches-software-development/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-cyber-security
+  university: open-university
+  title: "Introduction to Cyber Security: Stay Safe Online"
+  aliases: ["OpenLearn", "OU"]
+  description: "Malware, phishing, authentication, cryptography, network security and identity theft for beginners. About 24 hours."
+  topics: [technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/content-section-overview", added: "2026-12-27" }
+
+- id: ou-internet-of-everything
+  university: open-university
+  title: "Internet of Everything"
+  aliases: ["OpenLearn", "OU"]
+  description: "How people, processes, data and things connect, with network device setup, benefits and risks. About 15 hours."
+  topics: [technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/digital-computing/internet-everything/content-section-overview", added: "2026-12-27" }
+
+- id: ou-learning-from-major-cyber-security-incidents
+  university: open-university
+  title: "Learning from Major Cyber Security Incidents"
+  aliases: ["OpenLearn", "OU"]
+  description: "Case studies of the WannaCry, TalkTalk and Mirai botnet attacks and the lessons they left. About 8 hours."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, url: "https://www.open.edu/openlearn/digital-computing/learning-major-cyber-security-incidents/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-interaction-design
+  university: open-university
+  title: "An Introduction to Interaction Design"
+  aliases: ["OpenLearn", "OU"]
+  description: "User-centred design principles, understanding users in context, prototyping and evaluation. About 10 hours."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/an-introduction-interaction-design/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-electronics
+  university: open-university
+  title: "An Introduction to Electronics"
+  aliases: ["OpenLearn", "OU"]
+  description: "Basic circuit theory, common building-block circuits, signals and signal processing. About 10 hours."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/content-section-0", added: "2026-12-27" }
+
+- id: ou-network-security
+  university: open-university
+  title: "Network Security"
+  aliases: ["OpenLearn", "OU"]
+  description: "Attacks and weaknesses, symmetric and asymmetric encryption, integrity, authentication and firewalls. About 25 hours."
+  topics: [technology, computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, url: "https://www.open.edu/openlearn/digital-computing/network-security/content-section-0", added: "2026-12-27" }
+
+- id: ou-digital-forensics
+  university: open-university
+  title: "Digital Forensics"
+  aliases: ["OpenLearn", "OU"]
+  description: "Gathering, analysing and presenting digital evidence, with the tools and laws involved. About 8 hours."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/digital-forensics/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-algebra
+  university: open-university
+  title: "Introduction to Algebra"
+  aliases: ["OpenLearn", "OU"]
+  description: "Using letters for numbers, simplifying expressions, index notation, brackets and simple linear equations. About 16 hours."
+  topics: [mathematics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-algebra/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-differentiation
+  university: open-university
+  title: "Introduction to Differentiation"
+  aliases: ["OpenLearn", "OU"]
+  description: "Gradients, derivatives from first principles, basic rules, rates of change and stationary points. About 18 hours."
+  topics: [mathematics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-differentiation/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-differential-equations
+  university: open-university
+  title: "Introduction to Differential Equations"
+  aliases: ["OpenLearn", "OU"]
+  description: "First-order equations by integration, separation of variables and integrating factors, with growth and decay. About 18 hours."
+  topics: [mathematics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-differential-equations/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-number-theory
+  university: open-university
+  title: "Introduction to Number Theory"
+  aliases: ["OpenLearn", "OU"]
+  description: "Integer division, Euclid's algorithm, modular arithmetic and solving linear congruences. About 18 hours."
+  topics: [mathematics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-number-theory/content-section-0", added: "2026-12-27" }
+
+- id: ou-data-analysis-hypothesis-testing
+  university: open-university
+  title: "Data Analysis: Hypothesis Testing"
+  aliases: ["OpenLearn", "OU"]
+  description: "One- and two-tailed tests, significance levels, and testing means and proportions in a spreadsheet. About 9 hours."
+  topics: [mathematics, data-science]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, url: "https://www.open.edu/openlearn/science-maths-technology/data-analysis-hypothesis-testing/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-linear-equations-and-matrices
+  university: open-university
+  title: "Introduction to Linear Equations and Matrices"
+  aliases: ["OpenLearn", "OU"]
+  description: "Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours."
+  topics: [mathematics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-linear-equations-and-matrices/content-section-0", added: "2026-12-27" }
+
+- id: ou-bayesian-statistics
+  university: open-university
+  title: "Bayesian Statistics"
+  aliases: ["OpenLearn", "OU"]
+  description: "Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours."
+  topics: [mathematics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/bayesian-statistics/content-section-0", added: "2026-12-27" }
+
+- id: ou-linear-programming
+  university: open-university
+  title: "Linear Programming: The Basic Ideas"
+  aliases: ["OpenLearn", "OU"]
+  description: "Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours."
+  topics: [mathematics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, url: "https://www.open.edu/openlearn/science-maths-technology/linear-programming-the-basic-ideas/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-analysis
+  university: open-university
+  title: "Introduction to Analysis"
+  aliases: ["OpenLearn", "OU"]
+  description: "Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours."
+  topics: [mathematics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-analysis/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-group-theory
+  university: open-university
+  title: "Introduction to Group Theory"
+  aliases: ["OpenLearn", "OU"]
+  description: "Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours."
+  topics: [mathematics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-group-theory/content-section-0", added: "2026-12-27" }
+
+- id: ou-introduction-to-complex-analysis
+  university: open-university
+  title: "Introduction to Complex Analysis"
+  aliases: ["OpenLearn", "OU"]
+  description: "Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours."
+  topics: [mathematics]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, url: "https://www.open.edu/openlearn/science-maths-technology/introduction-complex-analysis/content-section-overview", added: "2026-12-27" }
