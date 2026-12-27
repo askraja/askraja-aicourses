@@ -418,3 +418,51 @@ mit:
         - mit-sts-014
         - mit-sts-034
         - mit-sts-067
+
+stanford:
+  bio:
+    - id: stanford-health-ai
+      label: AI in medicine
+      courses:
+        - stanford-ai-in-healthcare
+        - stanford-ai-in-life-sciences-symposium
+    - id: stanford-clinical
+      label: Clinical care
+      courses:
+        - stanford-online-bedside-tte-ultrasound
+        - stanford-online-hypertension-primary-care
+        - stanford-online-congenital-hypothyroidism
+        - stanford-online-musculoskeletal-primer
+        - stanford-online-early-signs-psychosis
+        - stanford-online-native-youth-mental-health
+        - stanford-online-anti-doping
+        - stanford-online-clinicians-firearms
+    - id: stanford-prescribing
+      label: Antibiotics and opioids
+      courses:
+        - stanford-online-antimicrobial-stewardship
+        - stanford-online-antibiotic-timeouts
+        - stanford-online-to-prescribe-or-not
+        - stanford-online-opioid-tapering
+    - id: stanford-safety
+      label: Patient safety and quality
+      courses:
+        - stanford-online-medical-errors
+        - stanford-online-safetyquest-1
+        - stanford-online-safetyquest-2
+        - stanford-online-safetyquest-3
+        - stanford-online-safetyquest-4
+    - id: stanford-equity
+      label: Communication and equity
+      courses:
+        - stanford-online-communicating-presence
+        - stanford-online-virtual-care-presence
+        - stanford-online-unconscious-bias
+        - stanford-online-gender-spectrum
+    - id: stanford-research
+      label: Population health and research
+      courses:
+        - stanford-online-population-health
+        - stanford-online-co-production
+        - stanford-online-randomized-trials
+        - stanford-online-screening-trials
