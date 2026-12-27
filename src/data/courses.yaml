@@ -143,6 +143,18 @@
   editions:
     - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/", added: "2026-12-27" }
 
+- id: mit-16-842
+  university: mit
+  code: "16.842"
+  aliases: ["Fundamentals of Systems Engineering", "MIT OpenCourseWare", "aerospace"]
+  title: Fundamentals of Systems Engineering
+  description: "MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration."
+  topics: [technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/", added: "2026-12-27" }
+
 - id: mit-6-s191
   university: mit
   code: 6.S191

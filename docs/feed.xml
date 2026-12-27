@@ -78,6 +78,13 @@
     <summary>How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.</summary>
   </entry>
   <entry>
+    <title>MIT 16.842: Fundamentals of Systems Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-842"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-16-842</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -349,12 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>MIT HST.947: AI in Healthcare</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-hst-947"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-hst-947</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>MIT's Medical Artificial Intelligence course on OpenCourseWare: how AI methods are applied to clinical reasoning and medical decision-making.</summary>
   </entry>
 </feed>

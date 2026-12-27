@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:57:42.989Z",
+ "generated": "2026-12-27T15:57:56.089Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -389,6 +389,32 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-22-312"
+  },
+  {
+   "id": "mit-16-842",
+   "code": "16.842",
+   "aliases": [
+    "Fundamentals of Systems Engineering",
+    "MIT OpenCourseWare",
+    "aerospace"
+   ],
+   "title": "Fundamentals of Systems Engineering",
+   "description": "MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-16-842"
   },
   {
    "id": "mit-6-s191",
