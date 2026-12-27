@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T16:07:52.237Z",
+ "generated": "2026-12-27T16:11:36.575Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -545,7 +545,7 @@
    "title": "Systems Engineering",
    "description": "Principles and methods of systems engineering: requirements, architecture, design trade-offs, robustness and managing complex projects.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -571,7 +571,7 @@
    "title": "Engineering of Nuclear Reactors",
    "description": "How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -597,7 +597,7 @@
    "title": "Fundamentals of Systems Engineering",
    "description": "MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -624,7 +624,7 @@
    "title": "Experimental Projects II",
    "description": "The second half of an aerospace project lab: students carry out, analyze and report an experiment they designed.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -651,6 +651,7 @@
    "title": "GPS: Where Are You?",
    "description": "A small first-year seminar on how the Global Positioning System works and how it is used.",
    "topics": [
+    "engineering",
     "technology"
    ],
    "level": "intro",
@@ -676,7 +677,7 @@
    "title": "The Engineer of 2020",
    "description": "A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -703,8 +704,8 @@
    "title": "Uncertainty in Engineering",
    "description": "Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.",
    "topics": [
-    "mathematics",
-    "technology"
+    "engineering",
+    "mathematics"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -758,7 +759,7 @@
    "title": "Optical Engineering",
    "description": "Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -783,7 +784,7 @@
    "title": "Principles of Engineering Practice",
    "description": "The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -835,7 +836,7 @@
    "title": "Fundamentals of Photonics: Quantum Electronics",
    "description": "Optical and optoelectronic devices from classical and quantum physics: electromagnetic waves, resonators, light-matter interaction and lasers.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -861,7 +862,7 @@
    "title": "Photon and Neutron Scattering Spectroscopy and Its Applications in Condensed Matter",
    "description": "How X-ray photons and neutrons are generated, and how scattering spectroscopy reveals the properties of condensed matter. A physics course.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -888,7 +889,7 @@
    "title": "Statistical Thermodynamics of Complex Liquids",
    "description": "Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -914,7 +915,7 @@
    "title": "Photonic Materials and Devices",
    "description": "Theory, design, fabrication and uses of photonic materials and devices: optical materials, waveguides, optoelectronics and photonic circuits.",
    "topics": [
-    "technology"
+    "materials"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -940,7 +941,7 @@
    "title": "Advanced Electromagnetism",
    "description": "Graduate electromagnetism: relativity, waves in dispersive media, quantum optics, remote sensing, radiative transfer and scattering.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -967,7 +968,7 @@
    "title": "Electromagnetism II",
    "description": "A second course in electromagnetism: statics, fields in matter, Maxwell's equations, waves, radiation and relativistic electrodynamics.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -993,7 +994,7 @@
    "title": "Introduction to Nuclear and Particle Physics",
    "description": "Graduate introduction to nuclear and particle physics: fundamental forces and particles, and the experiments behind the Standard Model.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1020,7 +1021,7 @@
    "title": "Quantum Physics I",
    "description": "The first undergraduate quantum course: experimental basis of quantum physics, wave mechanics and Schrödinger's equation.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1047,7 +1048,7 @@
    "title": "Applied Quantum and Statistical Physics",
    "description": "Elementary quantum mechanics and statistical physics with an experimental slant, applied to electronic devices and circuits.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1074,7 +1075,7 @@
    "title": "Introductory Quantum Mechanics II",
    "description": "Time-dependent quantum mechanics and spectroscopy: perturbation theory, two-level systems, light-matter interaction and nonlinear spectroscopy.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1100,7 +1101,7 @@
    "title": "Relativity",
    "description": "Special relativity for physics majors: Einstein's postulates, Lorentz transformations, paradoxes, and uses in electromagnetism and particle physics.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1127,7 +1128,7 @@
    "title": "Physics I: Classical Mechanics",
    "description": "Introductory Newtonian mechanics at a steadier pace, running through the fall and into January.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -1154,7 +1155,7 @@
    "title": "Statistical Physics I",
    "description": "Probability, statistical mechanics and thermodynamics, illustrated with magnetism, gases, thermal radiation and more.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1181,7 +1182,7 @@
    "title": "Atomic and Optical Physics I",
    "description": "Foundations of modern atomic and optical physics: how radiation interacts with atoms, atomic structure and resonance.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1208,7 +1209,7 @@
    "title": "Atomic and Optical Physics II",
    "description": "The second half of the atomic and optical physics sequence: light-atom interaction, laser cooling, trapping and quantum gases.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1237,7 +1238,7 @@
    "title": "Introduction to Plasma Physics I",
    "description": "An introduction to plasmas, the fourth state of matter, with uses from astrophysics to controlled fusion.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1264,7 +1265,7 @@
    "title": "Plasma Transport Theory",
    "description": "How mass, momentum and energy move through plasmas, with a focus on magnetic confinement fusion.",
    "topics": [
-    "technology"
+    "physics"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1291,7 +1292,7 @@
    "title": "Direct Solar/Thermal to Electrical Energy Conversion Technologies",
    "description": "Turning heat and sunlight into electricity with solid-state devices: thermoelectrics, thermionics, photovoltaics and thermophotovoltaics.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1318,7 +1319,7 @@
    "title": "Nano-to-Macro Transport Processes",
    "description": "How photons, electrons, phonons and molecules carry energy and heat, from the nanoscale up to the macroscale.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1344,7 +1345,7 @@
    "title": "Electrical, Optical & Magnetic Materials and Devices",
    "description": "How the microstructure of materials shapes the performance of electrical, optical and magnetic devices, taught through real devices.",
    "topics": [
-    "technology"
+    "materials"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1370,7 +1371,7 @@
    "title": "Electronic, Optical and Magnetic Properties of Materials",
    "description": "How a material's electronic and molecular structure gives rise to its electronic, optical and magnetic behavior, with hands-on labs.",
    "topics": [
-    "technology"
+    "materials"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1397,7 +1398,7 @@
    "title": "Nanomechanics of Materials and Biomaterials",
    "description": "Forces and motion at the nanometer scale in synthetic and biological materials, and how they shape mechanical behavior.",
    "topics": [
-    "technology",
+    "materials",
     "biology"
    ],
    "level": "intermediate",
@@ -1424,7 +1425,7 @@
    "title": "Introduction to Solid-State Chemistry",
    "description": "Why materials behave as they do: atomic structure, bonding, crystals and the chemistry behind everyday engineering materials.",
    "topics": [
-    "technology"
+    "materials"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -1451,7 +1452,7 @@
    "title": "Crystal Structure Analysis",
    "description": "Solving crystal structures with X-ray diffraction: symmetry, space groups, structure factors, the phase problem and structure refinement.",
    "topics": [
-    "technology"
+    "materials"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1477,7 +1478,7 @@
    "title": "Electromagnetic Energy: From Motors to Lasers",
    "description": "Electromagnetic and quantum principles behind devices from motors to lasers and solar cells: energy conversion and power flow.",
    "topics": [
-    "technology"
+    "engineering"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1505,8 +1506,7 @@
    "description": "Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.",
    "topics": [
     "healthcare",
-    "biology",
-    "technology"
+    "biology"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1533,9 +1533,7 @@
    "title": "Laboratory Fundamentals in Biological Engineering",
    "description": "Biochemical and molecular lab techniques taught from a quantitative engineering view, with discovery-based experiments and data analysis.",
    "topics": [
-    "healthcare",
-    "biology",
-    "technology"
+    "biology"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -1568,7 +1566,6 @@
    "title": "Computational Functional Genomics",
    "description": "Systems biology and functional genomics framed as computational problems: genome function, gene regulation and the tools to study them.",
    "topics": [
-    "healthcare",
     "biology",
     "data-science"
    ],
@@ -1597,7 +1594,6 @@
    "title": "Computational Evolutionary Biology",
    "description": "Evolution through computational and mathematical models: natural selection, population genetics and why evolution takes the paths it does.",
    "topics": [
-    "healthcare",
     "biology"
    ],
    "level": "advanced",
@@ -1625,7 +1621,6 @@
    "title": "Fundamentals of Experimental Molecular Biology",
    "description": "A lab course in core molecular biology techniques, learned by studying a bacterial protein from gene to function.",
    "topics": [
-    "healthcare",
     "biology"
    ],
    "level": "intro",
@@ -1653,9 +1648,8 @@
    "title": "Neurotechnology in Action",
    "description": "A tour of the neurotechnologies driving modern neuroscience, from improved methods to new tools for studying the brain.",
    "topics": [
-    "healthcare",
-    "biology",
-    "technology"
+    "neuroscience",
+    "biology"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -1681,7 +1675,7 @@
    "title": "Introduction to Neuroscience",
    "description": "The mammalian nervous system and human brain: nerve cells, the senses, movement, learning and memory.",
    "topics": [
-    "healthcare",
+    "neuroscience",
     "biology"
    ],
    "level": "intro",
@@ -1708,7 +1702,7 @@
    "title": "Introduction to Neural Computation",
    "description": "How neurons and brain circuits compute: models of neurons, networks and neural coding, linked to real experimental data.",
    "topics": [
-    "healthcare",
+    "neuroscience",
     "biology",
     "cognitive-science"
    ],
@@ -1737,7 +1731,7 @@
    "title": "Systems Neuroscience Lab",
    "description": "Hands-on labs in the basic techniques of systems neuroscience research, from anatomy to neurophysiology.",
    "topics": [
-    "healthcare",
+    "neuroscience",
     "biology"
    ],
    "level": "intermediate",

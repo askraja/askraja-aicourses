@@ -993,3 +993,10 @@ body:not([data-view="unis"]) .university-count { display: none; }
 #shelf-ethics .archived-card { --tint: #86198f; }
 .tab--cyan { --tone: #155e75; } .panel-title--cyan { --tone: #155e75; }
 .tab--slate { --tone: #475569; } .panel-title--slate { --tone: #475569; }
+
+/* Subject subtabs inside an institution (MIT) */
+.subtabs--groups { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.subtab--group { padding: 5px 12px; font-size: 0.84rem; border-radius: 999px; }
+.subtab--group[aria-selected="true"] { background: #7c2d12; border-color: #7c2d12; }
+.subtab--group:hover { border-color: #7c2d12; }
+@media (max-width: 720px) { .subtabs--groups { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; } .subtab--group { flex-shrink: 0; } }

@@ -46,6 +46,36 @@ const sections = universities
   .map((uni) => ({ uni, courses: all.filter((c) => c.university.id === uni.id) }))
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
+// Subject subtabs inside an institution's section, for institutions with many courses. A course goes
+// in the first group (in GROUP_MATCH order) that shares one of its topics; `more` takes the rest.
+const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }[]> = {
+  mit: [
+    { id: 'ai', label: 'AI and machine learning', topics: ['machine-learning', 'deep-learning', 'nlp', 'computer-vision', 'reinforcement-learning', 'generative-models', 'llms', 'learning-theory', 'probabilistic-models', 'ai-foundations', 'creative-ai', 'multimodal', 'mlops'] },
+    { id: 'cs', label: 'Computer science', topics: ['computer-science', 'algorithms', 'programming'] },
+    { id: 'maths', label: 'Mathematics and statistics', topics: ['mathematics', 'math-for-ml'] },
+    { id: 'ethics', label: 'Ethics', topics: ['ai-ethics', 'ethics'] },
+    { id: 'engineering', label: 'Engineering', topics: ['engineering'] },
+    { id: 'physics', label: 'Physics', topics: ['physics'] },
+    { id: 'materials', label: 'Materials and chemistry', topics: ['materials'] },
+    { id: 'bio', label: 'Biology and neuroscience', topics: ['biology', 'neuroscience', 'healthcare'] },
+    { id: 'more', label: 'Leadership and more', topics: [] },
+  ],
+};
+const GROUP_MATCH = ['ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio'];
+const groupOf: Record<string, string> = {};
+for (const c of all) {
+  const groups = UNI_GROUPS[c.university.id];
+  if (!groups) continue;
+  const hit = GROUP_MATCH.map((id) => groups.find((g) => g.id === id)).find((g) => g && g.topics.some((t) => c.topics.includes(t as never)));
+  groupOf[c.id] = hit?.id ?? 'more';
+}
+const groupRows = Object.entries(UNI_GROUPS).map(([uniId, groups]) => ({
+  uniId,
+  groups: groups
+    .map((g) => ({ ...g, n: all.filter((c) => c.university.id === uniId && groupOf[c.id] === g.id).length }))
+    .filter((g) => g.n > 0),
+  total: all.filter((c) => c.university.id === uniId).length,
+}));
 const uniShort = new Map(universities.map((u) => [u.id, u.short]));
 const recent = (await additions()).slice(0, 6);
 const dateText = (d: string, opts: Intl.DateTimeFormatOptions) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { ...opts, timeZone: 'UTC' });
@@ -156,6 +186,14 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           </button>
         ))}
       </div>
+      {groupRows.map(({ uniId, groups, total }) => (
+        <div class="subtabs subtabs--groups" role="tablist" aria-label="Subjects" data-groups-for={uniId} hidden>
+          {groups.map((g, i) => (
+            <button type="button" role="tab" class="subtab subtab--group" data-grp={g.id} aria-selected={i === 0 ? 'true' : 'false'}>{g.label}<span class="chip-count">{g.n}</span></button>
+          ))}
+          <button type="button" role="tab" class="subtab subtab--group" data-grp="all" aria-selected="false">All<span class="chip-count">{total}</span></button>
+        </div>
+      ))}
     </div>
 
     {subjectTabs.map((t) => (
@@ -306,7 +344,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   </footer>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
-  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson) }}>
+  <script define:vars={{ TAB_TOPICS: JSON.parse(tabTopicsJson), GROUP_OF: groupOf }}>
     // Tabs: "Universities & Institutes" shows one institution at a time (a subtab each); a subject tab
     // shows the courses on that subject from every institution, plus library collections; "Start
     // here" and "Archived content" are their own panels. Typing in the search box searches
@@ -331,6 +369,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     let tab = 'unis';
     let uni = subtabs[0]?.dataset.uni;
+    // Subject subtabs inside an institution (MIT): one row per institution, buttons carry data-grp.
+    const groupRows = $$('[data-groups-for]');
+    const rowFor = (u) => groupRows.find((r) => r.dataset.groupsFor === u);
+    const firstGroup = (u) => rowFor(u)?.querySelector('[data-grp]')?.dataset.grp ?? '';
+    let grp = firstGroup(uni);
 
     const NEW_FOR = 60 * 24 * 3600 * 1000;
     for (const card of cards) {
@@ -353,9 +396,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       for (const section of sections) {
         let visible = 0;
         const uniOk = searching || tab !== 'unis' || section.id === uni;
+        const grouped = !searching && tab === 'unis' && !!rowFor(section.id) && grp && grp !== 'all';
         for (const card of section.querySelectorAll('.course-card')) {
           const cardTopics = (card.dataset.topics ?? '').split(' ');
-          const match = uniOk && showCatalogue &&
+          const match = uniOk && showCatalogue && (!grouped || GROUP_OF[card.id] === grp) &&
             (!filters.level || card.dataset.level === filters.level) &&
             (!filters.video || card.dataset.video === '1') &&
             (filters.topic ? cardTopics.includes(filters.topic) : searching || tab === 'unis' || topicsForTab.some((t) => cardTopics.includes(t))) &&
@@ -377,6 +421,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       status.textContent = `${shown} of ${cards.length} courses`;
       for (const t of tabs) t.setAttribute('aria-selected', String(!searching && t.dataset.tab === tab));
       for (const s of subtabs) s.setAttribute('aria-selected', String(s.dataset.uni === uni));
+      for (const r of groupRows) {
+        r.hidden = searching || tab !== 'unis' || r.dataset.groupsFor !== uni;
+        for (const b of r.querySelectorAll('[data-grp]')) b.setAttribute('aria-selected', String(b.dataset.grp === grp));
+      }
       for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter] === chip.dataset.value));
       const url = new URL(location.href);
       url.hash = '';
@@ -384,6 +432,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       set('q', input.value.trim());
       set('tab', tab === 'unis' ? '' : tab);
       set('uni', tab === 'unis' && uni !== subtabs[0]?.dataset.uni ? uni : '');
+      set('grp', tab === 'unis' && rowFor(uni) && grp !== firstGroup(uni) ? grp : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
     }
@@ -397,7 +446,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const tabbar = $('.tabbar');
     const toTopOfContent = () => { const y = tabbar.getBoundingClientRect().top + scrollY - 60; if (scrollY > y) scrollTo({ top: y }); };
     for (const t of tabs) t.addEventListener('click', () => { tab = t.dataset.tab; input.value = ''; delete filters.topic; apply(); toTopOfContent(); });
-    for (const s of subtabs) s.addEventListener('click', () => { tab = 'unis'; uni = s.dataset.uni; input.value = ''; delete filters.topic; apply(); });
+    for (const s of subtabs) s.addEventListener('click', () => { tab = 'unis'; if (uni !== s.dataset.uni) grp = firstGroup(s.dataset.uni); uni = s.dataset.uni; input.value = ''; delete filters.topic; apply(); });
+    for (const b of $$('[data-grp]')) b.addEventListener('click', () => { tab = 'unis'; uni = b.closest('[data-groups-for]').dataset.groupsFor; grp = b.dataset.grp; input.value = ''; delete filters.topic; apply(); });
     filtersBox.addEventListener('click', (event) => {
       const chip = event.target.closest('.chip[data-filter]');
       if (!chip) return;
@@ -414,7 +464,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     function goTo(id) {
       const card = document.getElementById(id);
       if (!card || !card.classList.contains('course-card')) return false;
-      tab = 'unis'; uni = card.closest('.university-section').id; input.value = '';
+      tab = 'unis'; uni = card.closest('.university-section').id; grp = GROUP_OF[id] ?? firstGroup(uni); input.value = '';
       for (const key of Object.keys(filters)) delete filters[key];
       apply();
       card.scrollIntoView({ block: 'center' });
@@ -455,7 +505,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const tabParam = params.get('tab');
     if (tabParam && tabs.some((t) => t.dataset.tab === tabParam)) tab = tabParam;
     const uniParam = params.get('uni');
-    if (uniParam && subtabs.some((s) => s.dataset.uni === uniParam)) { uni = uniParam; tab = 'unis'; }
+    if (uniParam && subtabs.some((s) => s.dataset.uni === uniParam)) { uni = uniParam; tab = 'unis'; grp = firstGroup(uni); }
+    const grpParam = params.get('grp');
+    if (grpParam && rowFor(uni)?.querySelector(`[data-grp="${CSS.escape(grpParam)}"]`)) { grp = grpParam; tab = 'unis'; }
     // Old links: ?topic=healthcare opens the matching subject tab.
     const topicParam = params.get('topic');
     if (topicParam) {
@@ -469,7 +521,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const hash = decodeURIComponent(location.hash.slice(1));
     if (hash === 'archived' || hash.startsWith('shelf-')) tab = 'library';
     if (hash === 'start-here-title') tab = 'start';
-    if (subtabs.some((s) => s.dataset.uni === hash)) { tab = 'unis'; uni = hash; }
+    if (subtabs.some((s) => s.dataset.uni === hash)) { tab = 'unis'; uni = hash; grp = firstGroup(uni); }
     if (!(hash && goTo(hash))) apply();
   </script>
 </Base>
