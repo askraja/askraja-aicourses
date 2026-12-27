@@ -106,6 +106,13 @@
     <summary>Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.</summary>
   </entry>
   <entry>
+    <title>MIT 3.003: Principles of Engineering Practice</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-003"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-003</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -349,12 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Linear Programming: The Basic Ideas</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-linear-programming"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-linear-programming</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours.</summary>
   </entry>
 </feed>

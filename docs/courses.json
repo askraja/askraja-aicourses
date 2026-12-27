@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:58:28.427Z",
+ "generated": "2026-12-27T15:58:45.404Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -494,6 +494,31 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-2-717j"
+  },
+  {
+   "id": "mit-3-003",
+   "code": "3.003",
+   "aliases": [
+    "Principles of Engineering Practice",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Principles of Engineering Practice",
+   "description": "The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-003"
   },
   {
    "id": "mit-6-s191",
