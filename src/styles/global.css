@@ -1181,3 +1181,15 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .tree-row--d0 .tree-item { font-weight: 700; }
 .tree-row--d2 .tree-item, .tree-row--d3 .tree-item { font-size: 0.84rem; font-weight: 500; }
 .tree-branch { margin-left: 14px; padding-left: 4px; }
+
+/* Header text runs the full width, justified; counts sit on two lines at the right (Raja, 2026-12-27). */
+.hero--compact .hero-inner { grid-template-columns: minmax(0, 1fr) auto; gap: 32px; }
+.hero--compact .hero-copy .hero-thanks, .hero--compact .hero-copy .hero-lede, .hero--compact .hero-copy .hero-note { max-width: none; text-align: justify; hyphens: auto; }
+.hero--compact .hero-side { max-width: 470px; }
+@media (max-width: 960px) {
+    .hero--compact .hero-inner { grid-template-columns: minmax(0, 1fr); }
+    .hero--compact .hero-side { max-width: none; }
+}
+@media (max-width: 700px) {
+    .hero--compact .hero-copy .hero-thanks, .hero--compact .hero-copy .hero-lede, .hero--compact .hero-copy .hero-note { text-align: left; hyphens: manual; }
+}

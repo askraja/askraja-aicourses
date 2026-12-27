@@ -194,10 +194,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       </div>
       <div class="hero-side">
         <ul class="hero-stats" aria-label="At a glance">
+          <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
           {stats.map((s) => (
             <li><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
           ))}
-          <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
         </ul>
         <div class="crumbs" id="crumbs" role="group" aria-label="Choose what to browse">
           <label class="crumb" data-level="tab"><span class="visually-hidden">Section</span><select aria-label="Section"></select></label>
