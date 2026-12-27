@@ -1288,3 +1288,11 @@ body[data-index] .page-main > :not(.uni-index) { display: none !important; }
 .subject-tiles { align-items: start; }
 .subject-tile-branches { gap: 2px 0; line-height: 1.5; }
 .subject-tile-branches li:not(:last-child)::after { content: "·"; color: var(--muted); margin: 0 6px; }
+/* Recently added sits above the tiles on Start here, kept compact (Raja, 2026-12-27) */
+.intro-blocks .recent { margin: 0 0 16px; padding: 14px 20px; }
+.intro-blocks .recent h2 { font-size: 1.05rem; }
+.intro-blocks .recent ul { margin-top: 6px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2px 20px; }
+.intro-blocks .recent li { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.intro-blocks .recent-more { margin-top: 6px; font-size: 0.8rem; }
+@media (max-width: 640px) { .intro-blocks .recent ul { grid-template-columns: minmax(0, 1fr); } .intro-blocks .recent { padding: 12px 14px; } }
+@media (max-width: 640px) { .intro-blocks .recent li:nth-child(n+5) { display: none; } }

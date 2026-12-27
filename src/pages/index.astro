@@ -412,6 +412,15 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     ))}
 
     <div class="intro-blocks panel" id="intro-blocks" data-panel="start" hidden>
+      {recent.length > 0 && (
+        <section class="recent" aria-labelledby="recent-title">
+          <h2 id="recent-title">Recently added</h2>
+          <ul>
+            {recent.map((a) => <li><time datetime={a.date}>{dateText(a.date, { month: 'short', day: 'numeric' })}</time> <a href={`#${a.course}`} data-goto={a.course}>{a.title}</a></li>)}
+          </ul>
+          <p class="recent-more"><a href={`${base}feed.xml`}>Follow new additions (Atom feed)</a></p>
+        </section>
+      )}
       <section class="start-here" aria-labelledby="start-here-title">
         <h2 id="start-here-title">Start here</h2>
         <p class="start-here-lede">Pick a subject to see its courses from every university, or browse by university.</p>
@@ -434,15 +443,6 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           ))}
         </ul>
       </section>
-      {recent.length > 0 && (
-        <section class="recent" aria-labelledby="recent-title">
-          <h2 id="recent-title">Recently added</h2>
-          <ul>
-            {recent.map((a) => <li><time datetime={a.date}>{dateText(a.date, { month: 'short', day: 'numeric' })}</time> <a href={`#${a.course}`} data-goto={a.course}>{a.title}</a></li>)}
-          </ul>
-          <p class="recent-more"><a href={`${base}feed.xml`}>Follow new additions (Atom feed)</a></p>
-        </section>
-      )}
     </div>
 
     <section class="archived panel" id="archived" data-panel="library" hidden aria-labelledby="archived-title">
