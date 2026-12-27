@@ -66,3 +66,9 @@
   short: UNESCO
   logo: unesco.svg
   website: https://www.unesco.org
+
+- id: oxford
+  name: University of Oxford
+  short: Oxford
+  logo: oxford.svg
+  website: https://www.ox.ac.uk

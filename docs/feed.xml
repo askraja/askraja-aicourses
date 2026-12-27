@@ -22,6 +22,34 @@
     <summary>MIT Lincoln Laboratory IAP short course on the mathematics behind big data, AI and machine learning: associative arrays and graphs.</summary>
   </entry>
   <entry>
+    <title>MIT RES.6-013: AI 101</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-6-013"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-res-6-013</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A short, non-technical MIT introduction to artificial intelligence and machine learning for people with no background in the field.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.006: Introduction to Algorithms</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-006"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-006</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>MIT's core algorithms course: data structures, sorting, graph search, shortest paths and dynamic programming, with full lecture videos.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.801: Machine Vision</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-801"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-801</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Recovering information about the world from images: image formation, photometry, motion, shape from shading and 3D vision.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.S062: Generative Artificial Intelligence in K-12 Education</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-s062"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-s062</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How generative AI works and how it is changing teaching and learning in schools, with practical and ethical considerations.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -62,6 +90,13 @@
     <id>https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>UNESCO's free course on Coursera, built on its global Recommendation on the Ethics of AI: human rights, fairness, governance and policy.</summary>
+  </entry>
+  <entry>
+    <title>Oxford Ethics in AI (podcast series)</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast"/>
+    <id>https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>University of Oxford podcast series of talks and seminars on the ethics of artificial intelligence by researchers and guest speakers.</summary>
   </entry>
   <entry>
     <title>MIT HST.947: AI in Healthcare</title>

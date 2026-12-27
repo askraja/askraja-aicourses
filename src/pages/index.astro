@@ -15,6 +15,7 @@ const shelves = [
   { id: 'ai', title: 'AI and machine learning', blurb: 'Full curricula and from-scratch implementations.' },
   { id: 'python', title: 'Python and Jupyter', blurb: 'Notebooks and hands-on Python for data and AI.' },
   { id: 'cs', title: 'Computer science and algorithms', blurb: 'Study plans, video lectures and practice projects.' },
+  { id: 'ethics', title: 'AI ethics', blurb: 'Free courses on the ethics of AI from outside the university catalogue.' },
   { id: 'observability', title: 'Telemetry and observability', blurb: 'Courses, labs and workshops on OpenTelemetry, metrics, logs and tracing.' },
 ].map((sh) => ({ ...sh, items: archived.filter((a) => a.subject === sh.id) }));
 const byTitle = (...titles: string[]) => archived.filter((a) => titles.includes(a.title));
@@ -29,10 +30,10 @@ const subjectTabs = [
     lib: byTitle('Python for GenAI') },
   { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI and machine learning applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
   { id: 'python', label: 'Python and Jupyter', icon: '❯_', tone: 'teal', topics: ['programming'], blurb: 'Programming courses and hands-on Python and Jupyter notebooks.', lib: bySubject('python') },
-  { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: [] as string[], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
-  { id: 'algo', label: 'Algorithms and interviews', icon: '⟲', tone: 'green', topics: [] as string[], blurb: 'Data structures, algorithms and interview preparation.',
+  { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: ['algorithms'], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
+  { id: 'algo', label: 'Algorithms and interviews', icon: '⟲', tone: 'green', topics: ['algorithms'], blurb: 'Data structures, algorithms and interview preparation.',
     lib: byTitle('Coding Interview University', 'Programming Projects') },
-  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI.', lib: [] as Archived[] },
+  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI.', lib: bySubject('ethics') },
   { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },
 ];
 const tabTopicsJson = JSON.stringify(Object.fromEntries(subjectTabs.map((t) => [t.id, t.topics])));

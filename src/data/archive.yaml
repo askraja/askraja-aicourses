@@ -121,3 +121,11 @@
   author: LM Academy
   license: No license stated
   copy: false
+- title: "The Ethics of AI & Machine Learning (Full Course)"
+  subject: ethics
+  description: A free full-length video course on the ethics of AI and machine learning, on freeCodeCamp's YouTube channel.
+  url: https://www.youtube.com/watch?v=qpp1G0iEL_c
+  original: freeCodeCamp
+  author: freeCodeCamp.org
+  license: Free on YouTube
+  copy: false
