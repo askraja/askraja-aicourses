@@ -745,7 +745,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     $('#sidenav-show').addEventListener('click', () => { setNav(true); tree.querySelector('[aria-current], .tree-item')?.focus(); });
     {
       let saved = null; try { saved = localStorage.getItem(NAV_KEY); } catch {}
-      const open = saved ? saved === 'open' : innerWidth >= 1024;
+      const open = innerWidth >= 1024 || saved === 'open'; // open on every visit on computers (Raja, 2026-12-27)
       document.body.classList.toggle('nav-closed', !open); $('#sidenav-show').hidden = open;
     }
 
@@ -929,6 +929,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     if (hash === 'archived' || hash.startsWith('shelf-')) tab = 'library';
     if (hash === 'start-here-title') tab = 'start';
     if (subtabs.some((s) => s.dataset.uni === hash)) { tab = 'unis'; uni = hash; grp = firstGroup(uni); }
+    // Arriving at the plain address: the menu shows only its top-level items, every branch closed (Raja, 2026-12-27).
+    if (!location.search && !hash) opened.set('tab:unis', false);
     if (!(hash && goTo(hash))) apply();
   </script>
 </Base>
