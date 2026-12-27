@@ -70,7 +70,7 @@
 - id: unesco
   name: UNESCO
   short: UNESCO
-  logo: unesco.png
+  logo: unesco.svg
   website: https://www.unesco.org
 
 - id: oxford
@@ -82,5 +82,5 @@
 - id: open-university
   name: The Open University
   short: Open University
-  logo: open-university.svg
+  logo: open-university.png
   website: https://www.open.edu/openlearn/

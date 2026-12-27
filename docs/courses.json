@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T18:06:50.629Z",
+ "generated": "2026-12-27T18:09:21.210Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -84,7 +84,7 @@
    "id": "unesco",
    "name": "UNESCO",
    "short": "UNESCO",
-   "logo": "https://askraja.github.io/askraja-courses/images/logos/unesco.png",
+   "logo": "https://askraja.github.io/askraja-courses/images/logos/unesco.svg",
    "website": "https://www.unesco.org"
   },
   {
@@ -98,7 +98,7 @@
    "id": "open-university",
    "name": "The Open University",
    "short": "Open University",
-   "logo": "https://askraja.github.io/askraja-courses/images/logos/open-university.svg",
+   "logo": "https://askraja.github.io/askraja-courses/images/logos/open-university.png",
    "website": "https://www.open.edu/openlearn/"
   }
  ],

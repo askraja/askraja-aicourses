@@ -50,7 +50,8 @@ const sections = universities
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
 // Institutions whose file in public/images/logos/ is their real logo; the rest are simple monograms, shown by name in the header row.
-const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford', 'helsinki', 'tum', 'unesco']);
+const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford', 'helsinki', 'tum', 'open-university']);
+const HERO_LOGO: Record<string, string> = { 'open-university': 'open-university-white.png' };
 // Subject subtabs inside an institution's section, for institutions with many courses. A course goes
 // in the first group (in GROUP_MATCH order) that shares one of its topics, and also in any other
 // ALSO_IN group it matches; `more` takes the rest.
@@ -226,9 +227,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <nav class="hero-logos" aria-label="Courses by institution">
           <ul>
             {[...sections].sort((a, b) => b.courses.length - a.courses.length).map(({ uni, courses }) => (
-              <li><a href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} data-tip={`${uni.short}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`} aria-label={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
+              <li><a class={HERO_LOGO[uni.id] ? 'hero-logo-dark' : undefined} href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} data-tip={`${uni.short}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`} aria-label={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
                 {OFFICIAL_LOGOS.has(uni.id)
-                  ? <img src={`${base}images/logos/${uni.logo}`} alt="" height="28" loading="lazy" />
+                  ? <img src={`${base}images/logos/${HERO_LOGO[uni.id] ?? uni.logo}`} alt="" height="28" loading="lazy" />
                   : <span class={`hero-logo-name hero-logo-name--${uni.id}`}>{uni.short}</span>}
               </a></li>
             ))}
