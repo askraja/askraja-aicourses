@@ -1193,3 +1193,12 @@ body:not([data-view="unis"]) .university-count { display: none; }
 @media (max-width: 700px) {
     .hero--compact .hero-copy .hero-thanks, .hero--compact .hero-copy .hero-lede, .hero--compact .hero-copy .hero-note { text-align: left; hyphens: manual; }
 }
+
+/* Tree toggles: "+" when closed, a down arrow when open, 32px click area (Raja, 2026-12-27). */
+.tree-toggle, .tree-spacer { flex: 0 0 32px; width: 32px; height: 32px; }
+.tree-toggle { font-size: 1.3rem; font-weight: 800; color: #1e1b4b; background: #efedfb; border: 1px solid #c9c3ef; }
+.tree-toggle span, .tree-toggle[aria-expanded="true"] span { transform: none; transition: none; line-height: 1; }
+.tree-toggle[aria-expanded="true"] { color: #fff; background: #4338ca; border-color: #4338ca; font-size: 1.15rem; }
+.tree-toggle:hover { background: #dcd7f7; color: #1e1b4b; }
+.tree-toggle[aria-expanded="true"]:hover { background: #312e81; color: #fff; }
+.tree-row { gap: 6px; margin: 1px 0; }
