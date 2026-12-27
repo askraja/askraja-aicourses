@@ -186,6 +186,17 @@
   editions:
     - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/", added: "2026-12-27" }
 
+- id: mit-mas-963
+  university: mit
+  code: "MAS.963"
+  aliases: ["context-aware computing", "Media Lab", "Henry Lieberman", "MIT OpenCourseWare"]
+  title: "Out of Context: A Course on Computer Systems That Adapt To, and Learn From, Context"
+  description: "A Media Lab seminar on making software and devices smarter by sensing and learning from the user's context."
+  topics: [computer-science, machine-learning]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2001, term: F, url: "https://ocw.mit.edu/courses/mas-963-out-of-context-a-course-on-computer-systems-that-adapt-to-and-learn-from-context-fall-2001/", added: "2026-12-27" }
 - id: mit-esd-33
   university: mit
   code: ESD.33
@@ -487,6 +498,18 @@
   added: "2026-12-27"
   editions:
     - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/8-422-atomic-and-optical-physics-ii-spring-2013/", added: "2026-12-27" }
+- id: mit-22-611j
+  university: mit
+  code: "22.611J"
+  aliases: ["physics", "plasma", "fusion", "6.651J", "8.613J", "MIT OpenCourseWare"]
+  title: "Introduction to Plasma Physics I"
+  description: "An introduction to plasmas, the fourth state of matter, with uses from astrophysics to controlled fusion."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/", added: "2026-12-27" }
+
 - id: mit-22-616
   university: mit
   code: "22.616"
@@ -659,6 +682,18 @@
   added: "2026-12-27"
   editions:
     - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/9-123-neurotechnology-in-action-fall-2014/", added: "2026-12-27" }
+- id: mit-9-01
+  university: mit
+  code: "9.01"
+  aliases: ["neuroscience", "brain", "MIT OpenCourseWare"]
+  title: "Introduction to Neuroscience"
+  description: "The mammalian nervous system and human brain: nerve cells, the senses, movement, learning and memory."
+  topics: [healthcare, biology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/", added: "2026-12-27" }
+
 - id: mit-9-40
   university: mit
   code: "9.40"

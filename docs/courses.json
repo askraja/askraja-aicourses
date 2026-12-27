@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T16:07:31.978Z",
+ "generated": "2026-12-27T16:07:52.237Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -506,6 +506,34 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-828"
+  },
+  {
+   "id": "mit-mas-963",
+   "code": "MAS.963",
+   "aliases": [
+    "context-aware computing",
+    "Media Lab",
+    "Henry Lieberman",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Out of Context: A Course on Computer Systems That Adapt To, and Learn From, Context",
+   "description": "A Media Lab seminar on making software and devices smarter by sensing and learning from the user's context.",
+   "topics": [
+    "computer-science",
+    "machine-learning"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2001,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/mas-963-out-of-context-a-course-on-computer-systems-that-adapt-to-and-learn-from-context-fall-2001/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-mas-963"
   },
   {
    "id": "mit-esd-33",
@@ -1196,6 +1224,35 @@
    "url": "https://askraja.github.io/askraja-aicourses/#mit-8-422"
   },
   {
+   "id": "mit-22-611j",
+   "code": "22.611J",
+   "aliases": [
+    "physics",
+    "plasma",
+    "fusion",
+    "6.651J",
+    "8.613J",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to Plasma Physics I",
+   "description": "An introduction to plasmas, the fourth state of matter, with uses from astrophysics to controlled fusion.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-611j"
+  },
+  {
    "id": "mit-22-616",
    "code": "22.616",
    "aliases": [
@@ -1612,6 +1669,33 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-9-123"
+  },
+  {
+   "id": "mit-9-01",
+   "code": "9.01",
+   "aliases": [
+    "neuroscience",
+    "brain",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to Neuroscience",
+   "description": "The mammalian nervous system and human brain: nerve cells, the senses, movement, learning and memory.",
+   "topics": [
+    "healthcare",
+    "biology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-9-01"
   },
   {
    "id": "mit-9-40",

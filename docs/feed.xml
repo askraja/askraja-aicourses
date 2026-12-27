@@ -106,6 +106,13 @@
     <summary>How operating systems work, built hands-on: virtual memory, processes, file systems and concurrency, with labs on a small teaching OS.</summary>
   </entry>
   <entry>
+    <title>MIT MAS.963: Out of Context: A Course on Computer Systems That Adapt To, and Learn From, Context</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-mas-963"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-mas-963</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A Media Lab seminar on making software and devices smarter by sensing and learning from the user's context.</summary>
+  </entry>
+  <entry>
     <title>MIT ESD.33: Systems Engineering</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-esd-33"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-esd-33</id>
@@ -288,6 +295,13 @@
     <summary>The second half of the atomic and optical physics sequence: light-atom interaction, laser cooling, trapping and quantum gases.</summary>
   </entry>
   <entry>
+    <title>MIT 22.611J: Introduction to Plasma Physics I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-611j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-611j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>An introduction to plasmas, the fourth state of matter, with uses from astrophysics to controlled fusion.</summary>
+  </entry>
+  <entry>
     <title>MIT 22.616: Plasma Transport Theory</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-616"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-22-616</id>
@@ -342,19 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-5-069</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Solving crystal structures with X-ray diffraction: symmetry, space groups, structure factors, the phase problem and structure refinement.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.007: Electromagnetic Energy: From Motors to Lasers</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-007"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-007</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Electromagnetic and quantum principles behind devices from motors to lasers and solar cells: energy conversion and power flow.</summary>
-  </entry>
-  <entry>
-    <title>MIT 22.56J: Noninvasive Imaging in Biology and Medicine</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-56j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-56j</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.</summary>
   </entry>
 </feed>
