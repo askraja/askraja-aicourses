@@ -2388,7 +2388,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Paradox and Infinity"
   description: "Infinity, paradoxes and Godel's theorem: the technical side of philosophy, made approachable."
-  topics: [mathematics]
+  topics: [mathematics, philosophy]
   area: discrete
   level: intro
   added: "2026-12-27"
@@ -2400,7 +2400,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Logic II"
   description: "Computability theory followed by a close study of Godel's incompleteness theorem."
-  topics: [mathematics]
+  topics: [mathematics, philosophy]
   area: discrete
   level: intermediate
   added: "2026-12-27"
@@ -4405,7 +4405,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Ancient Greek Philosophy and Mathematics"
   description: "How ancient Greek ideas of proof, number and reason joined philosophy and mathematics."
-  topics: [mathematics]
+  topics: [mathematics, philosophy]
   area: explore
   level: intermediate
   added: "2026-12-27"
@@ -4659,7 +4659,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Gödel, Escher, Bach"
   description: "A reading of Hofstadter's book on how mathematics, art, music, language and intelligence connect."
-  topics: [cognitive-science]
+  topics: [cognitive-science, philosophy]
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -6247,7 +6247,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "The Meaning of Life"
   description: "How different cultures answer the question of how to live well."
-  topics: [humanities]
+  topics: [humanities, philosophy]
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -8067,7 +8067,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "History and Philosophy of Mechanics: Newton's Principia Mathematica"
   description: "A close reading of the book in which Newton set out his mechanics."
-  topics: [humanities, physics]
+  topics: [humanities, physics, philosophy]
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -8931,7 +8931,7 @@
   aliases: ["MIT OpenCourseWare"]
   title: "Bioethics"
   description: "Learning to recognize and reason about moral problems in science and medicine."
-  topics: [sts, ethics]
+  topics: [sts, ethics, philosophy]
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -10803,7 +10803,7 @@
   title: "Machines, Minds and Computers"
   aliases: ["OpenLearn", "OU"]
   description: "Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours."
-  topics: [computer-science, ai-foundations]
+  topics: [computer-science, ai-foundations, philosophy]
   level: advanced
   added: "2026-12-27"
   editions:
