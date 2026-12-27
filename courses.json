@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T16:38:44.603Z",
+ "generated": "2026-12-27T16:40:32.323Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -51,6 +51,13 @@
    "short": "Caltech",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/caltech.svg",
    "website": "https://www.caltech.edu"
+  },
+  {
+   "id": "yale",
+   "name": "Yale University",
+   "short": "Yale",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/yale.svg",
+   "website": "https://www.yale.edu"
   },
   {
    "id": "nih",
@@ -15090,6 +15097,371 @@
    ],
    "university": "open-university",
    "url": "https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis"
+  },
+  {
+   "id": "yale-phys-200",
+   "code": "PHYS 200",
+   "aliases": [
+    "Ramamurti Shankar",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Fundamentals of Physics I",
+   "description": "Newtonian mechanics, special relativity, gravitation, thermodynamics and waves, for students comfortable with mathematics.",
+   "topics": [
+    "physics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://oyc.yale.edu/physics/phys-200",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-phys-200"
+  },
+  {
+   "id": "yale-phys-201",
+   "code": "PHYS 201",
+   "aliases": [
+    "Ramamurti Shankar",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Fundamentals of Physics II",
+   "description": "Electricity, magnetism, optics and a first look at quantum mechanics. Follows PHYS 200 and uses calculus.",
+   "topics": [
+    "physics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "S",
+     "url": "https://oyc.yale.edu/physics/phys-201",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-phys-201"
+  },
+  {
+   "id": "yale-astr-160",
+   "code": "ASTR 160",
+   "aliases": [
+    "Charles Bailyn",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Frontiers and Controversies in Astrophysics",
+   "description": "Three open questions in astronomy: planets around other stars, black holes, and dark energy with the fate of the universe.",
+   "topics": [
+    "astronomy",
+    "physics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "S",
+     "url": "https://oyc.yale.edu/astronomy/astr-160",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-astr-160"
+  },
+  {
+   "id": "yale-chem-125a",
+   "code": "CHEM 125a",
+   "aliases": [
+    "J. Michael McBride",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Freshman Organic Chemistry I",
+   "description": "How chemists came to know about bonds and molecules: quantum mechanics, molecular structure, stereochemistry and energy.",
+   "topics": [
+    "materials"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "F",
+     "url": "https://oyc.yale.edu/chemistry/chem-125a",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-chem-125a"
+  },
+  {
+   "id": "yale-chem-125b",
+   "code": "CHEM 125b",
+   "aliases": [
+    "J. Michael McBride",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Freshman Organic Chemistry II",
+   "description": "Reaction mechanisms, spectroscopy, aromatic and carbonyl chemistry, and synthesis. Continues CHEM 125a.",
+   "topics": [
+    "materials"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://oyc.yale.edu/chemistry/chem-125b",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-chem-125b"
+  },
+  {
+   "id": "yale-eeb-122",
+   "code": "EEB 122",
+   "aliases": [
+    "Stephen C. Stearns",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Principles of Evolution, Ecology and Behavior",
+   "description": "Natural selection, genetics, speciation, ecological communities and animal behavior, for newcomers to biology.",
+   "topics": [
+    "biology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "S",
+     "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-eeb-122"
+  },
+  {
+   "id": "yale-mcdb-150",
+   "code": "MCDB 150",
+   "aliases": [
+    "Robert Wyman",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Global Problems of Population Growth",
+   "description": "Why populations grow and birth rates fall: fertility, demographic history, population policy and the limits of resources.",
+   "topics": [
+    "biology",
+    "sustainability"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "S",
+     "url": "https://oyc.yale.edu/molecular-cellular-and-developmental-biology/mcdb-150",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-mcdb-150"
+  },
+  {
+   "id": "yale-beng-100",
+   "code": "BENG 100",
+   "aliases": [
+    "W. Mark Saltzman",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Frontiers of Biomedical Engineering",
+   "description": "How engineering serves medicine: cell and tissue engineering, physiology, imaging, cancer treatment and artificial organs.",
+   "topics": [
+    "engineering",
+    "biology",
+    "healthcare"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "S",
+     "url": "https://oyc.yale.edu/biomedical-engineering/beng-100",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-beng-100"
+  },
+  {
+   "id": "yale-econ-159",
+   "code": "ECON 159",
+   "aliases": [
+    "Ben Polak",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Game Theory",
+   "description": "Strategic thinking: dominance, Nash equilibrium, backward induction, repeated games and signaling. Needs basic microeconomics.",
+   "topics": [
+    "economics",
+    "mathematics"
+   ],
+   "area": "optimization",
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "F",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-econ-159"
+  },
+  {
+   "id": "yale-econ-251",
+   "code": "ECON 251",
+   "aliases": [
+    "John Geanakoplos",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Financial Theory",
+   "description": "The mathematics behind finance: equilibrium, present value, bonds, mortgages, hedging, risk and the leverage cycle.",
+   "topics": [
+    "economics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "F",
+     "url": "https://oyc.yale.edu/economics/econ-251",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-econ-251"
+  },
+  {
+   "id": "yale-econ-252",
+   "code": "ECON 252",
+   "aliases": [
+    "Robert J. Shiller",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Financial Markets",
+   "description": "How banks, insurance, stocks, debt and derivatives work, with behavioral finance, regulation and financial crises.",
+   "topics": [
+    "economics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://oyc.yale.edu/economics/econ-252",
+     "video": true,
+     "added": "2026-12-27"
+    },
+    {
+     "year": 2008,
+     "term": "S",
+     "url": "https://oyc.yale.edu/economics/econ-252-08",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-econ-252"
+  },
+  {
+   "id": "yale-phil-176",
+   "code": "PHIL 176",
+   "aliases": [
+    "Shelly Kagan",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Death",
+   "description": "Is there a soul, what makes you the same person over time, is death bad for you, and how should mortality shape a life?",
+   "topics": [
+    "philosophy"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "S",
+     "url": "https://oyc.yale.edu/death/phil-176",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-phil-176"
+  },
+  {
+   "id": "yale-phil-181",
+   "code": "PHIL 181",
+   "aliases": [
+    "Tamar Gendler",
+    "Open Yale Courses",
+    "OYC"
+   ],
+   "title": "Philosophy and the Science of Human Nature",
+   "description": "Classic philosophy read beside modern cognitive science, on happiness, morality, justice and political legitimacy.",
+   "topics": [
+    "philosophy",
+    "cognitive-science"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://oyc.yale.edu/philosophy/phil-181",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "yale",
+   "url": "https://askraja.github.io/askraja-aicourses/#yale-phil-181"
   }
  ],
  "paths": [
