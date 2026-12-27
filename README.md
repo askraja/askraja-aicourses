@@ -1,7 +1,7 @@
 # Open Lecture Hall
 
 Free university courses and open learning material in AI, machine learning, Python, Jupyter, computer science and algorithms.
-Live site: https://askraja.github.io/askraja-aicourses/
+Live site: https://courses.askraja.com/
 
 ## Library: content from the web
 
@@ -22,7 +22,7 @@ The full list, including linked-only collections, is in [`src/data/archive.yaml`
 
 ## Credits
 
-> The course catalogue and site code are based on [kabartay/openunivcourses](https://github.com/kabartay/openunivcourses) by Mukharbek Organokov (MIT License, see [LICENSE](LICENSE)), taken from commit `dedc029` on 2026-12-08. It is published at https://askraja.github.io/askraja-aicourses/. The original site is https://kabartay.github.io/openunivcourses/.
+> The course catalogue and site code are based on [kabartay/openunivcourses](https://github.com/kabartay/openunivcourses) by Mukharbek Organokov (MIT License, see [LICENSE](LICENSE)), taken from commit `dedc029` on 2026-12-08. It is published at https://courses.askraja.com/. The original site is https://kabartay.github.io/openunivcourses/.
 
 <p align="center">
   <img src="public/images/logo.svg" width="96" alt="openunivcourses logo">
@@ -36,7 +36,7 @@ The full list, including linked-only collections, is in [`src/data/archive.yaml`
 </p>
 
 <p align="center">
-  <a href="https://askraja.github.io/askraja-aicourses/"><img src="https://img.shields.io/badge/website-browse%20courses-8957e5.svg" alt="Website"></a>
+  <a href="https://courses.askraja.com/"><img src="https://img.shields.io/badge/website-browse%20courses-8957e5.svg" alt="Website"></a>
   <a href="https://github.com/askraja/askraja-aicourses/actions/workflows/deploy.yml"><img src="https://github.com/askraja/askraja-aicourses/actions/workflows/deploy.yml/badge.svg" alt="Build and deploy"></a>
   <a href="https://github.com/askraja/askraja-aicourses/stargazers"><img src="https://img.shields.io/github/stars/askraja/askraja-aicourses?style=flat&color=yellow" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
@@ -45,7 +45,7 @@ The full list, including linked-only collections, is in [`src/data/archive.yaml`
 </p>
 
 <p align="center">
-  <a href="https://askraja.github.io/askraja-aicourses/"><strong>Browse the courses →</strong></a>
+  <a href="https://courses.askraja.com/"><strong>Browse the courses →</strong></a>
 </p>
 
 ## What it is
@@ -60,10 +60,10 @@ recent edition or the one whose lectures were recorded.
   topic and courses with lecture videos. Press `/` to jump to the search box. The search and
   filters stay in the address, so a filtered view can be shared.
 - **Start here**: a few short learning paths through the list, for when you are not sure where to begin.
-- **Recently added**, a **New** badge on new courses, and an [Atom feed](https://askraja.github.io/askraja-aicourses/feed.xml) of additions.
+- **Recently added**, a **New** badge on new courses, and an [Atom feed](https://courses.askraja.com/feed.xml) of additions.
 - **Three color themes**, Paper, Slate and Dark, picked at the top right. Dark follows the
   device setting until you choose.
-- **The data as JSON**: [`courses.json`](https://askraja.github.io/askraja-aicourses/courses.json), for anyone who wants to reuse the list.
+- **The data as JSON**: [`courses.json`](https://courses.askraja.com/courses.json), for anyone who wants to reuse the list.
 
 ## What's in it
 
@@ -156,28 +156,29 @@ To run it locally (Node 22.12 or newer; `.nvmrc` pins it):
 
 ```bash
 git clone https://github.com/askraja/askraja-aicourses.git
-cd openunivcourses
+cd askraja-aicourses
 npm ci
-npm run dev        # http://localhost:4321/openunivcourses/
+npm run dev        # http://localhost:4321/
 npm run validate   # check the data only
 npm run build      # validate, then build into dist/
 npm run check:youtube   # check every YouTube link
 npm run check:fresh     # freshness report into freshness-report.md
 ```
 
-The site is built for the `/openunivcourses` path. To serve it from another address, set both
-at build time, for example `SITE=https://www.example.com BASE_PATH=/courses npm run build`.
+The site is built for the root of `courses.askraja.com`. To serve it from another address, change
+`public/CNAME` and set both of these at build time, for example `SITE=https://www.example.com BASE_PATH=/courses npm run build`.
 When the same site is served from two addresses, set `CANONICAL_URL` to the primary one so
 search engines treat the other as a copy.
 
 ### Where it is served
 
-A ready-built copy of the site is kept in [`docs/`](docs/) (open `docs/index.html`). To publish it,
-make the repository public, then go to Settings → Pages and choose **Deploy from a branch**,
-branch `main`, folder `/docs`. It will be served at **https://askraja.github.io/askraja-aicourses/**.
+The deploy workflow publishes each push to `main` to the `gh-pages` branch, which GitHub Pages serves at
+**https://courses.askraja.com/**. [`public/CNAME`](public/CNAME) holds that domain; without it, a deploy
+would remove the custom domain. GitHub forwards the site's first address,
+`askraja.github.io/askraja-aicourses`, to it.
 
-The deploy workflow also publishes each build to the `gh-pages` branch; you can pick that branch
-in Settings → Pages instead. After editing `src/data/*.yaml`, run `npm run build` and copy `dist/` to `docs/`.
+A ready-built copy of the site is also kept in [`docs/`](docs/). After editing `src/data/*.yaml`, run
+`npm run build` and copy `dist/` to `docs/`.
 
 ## More from the original author
 

@@ -2,6 +2,9 @@
 import type { APIRoute } from 'astro';
 import { additions, homeUrl } from '../lib/site';
 
+// Entry ids keep the site's first address: feed readers show an entry again when its id changes.
+const ID_BASE = 'https://askraja.github.io/askraja-aicourses/';
+
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const GET: APIRoute = async ({ site }) => {
@@ -11,7 +14,7 @@ export const GET: APIRoute = async ({ site }) => {
   const entries = items.map((a) => `  <entry>
     <title>${esc(a.title)}</title>
     <link rel="alternate" href="${esc(`${home}#${a.course}`)}"/>
-    <id>${esc(`${home}#${a.key}`)}</id>
+    <id>${esc(`${ID_BASE}#${a.key}`)}</id>
     <updated>${a.date}T00:00:00Z</updated>
     <summary>${esc(a.summary)}</summary>
   </entry>`).join('\n');
@@ -21,7 +24,7 @@ export const GET: APIRoute = async ({ site }) => {
   <subtitle>New free machine-learning courses and new editions of listed ones.</subtitle>
   <link rel="alternate" href="${esc(home)}"/>
   <link rel="self" href="${esc(`${home}feed.xml`)}"/>
-  <id>${esc(`${home}feed.xml`)}</id>
+  <id>${esc(`${ID_BASE}feed.xml`)}</id>
   <updated>${updated}</updated>
   <author><name>Open Lecture Hall</name></author>
 ${entries}
