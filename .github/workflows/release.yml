@@ -26,11 +26,11 @@ jobs:
         run: npm ci && npm run build
 
       - name: Bundle the site
-        run: cd dist && zip -r ../askraja-aicourses-${{ github.ref_name }}.zip .
+        run: cd dist && zip -r ../askraja-courses-${{ github.ref_name }}.zip .
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
         with:
           name: Release ${{ github.ref_name }}
           tag_name: ${{ github.ref_name }}
-          files: askraja-aicourses-${{ github.ref_name }}.zip
+          files: askraja-courses-${{ github.ref_name }}.zip
