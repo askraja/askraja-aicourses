@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:37:06.550Z",
+ "generated": "2026-12-27T15:39:59.244Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -79,6 +79,13 @@
    "short": "UNESCO",
    "logo": "https://askraja.github.io/askraja-aicourses/images/logos/unesco.svg",
    "website": "https://www.unesco.org"
+  },
+  {
+   "id": "oxford",
+   "name": "University of Oxford",
+   "short": "Oxford",
+   "logo": "https://askraja.github.io/askraja-aicourses/images/logos/oxford.svg",
+   "website": "https://www.ox.ac.uk"
   }
  ],
  "courses": [
@@ -169,6 +176,110 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-res-ll-005"
+  },
+  {
+   "id": "mit-res-6-013",
+   "code": "RES.6-013",
+   "aliases": [
+    "AI 101",
+    "MIT OpenCourseWare"
+   ],
+   "title": "AI 101",
+   "description": "A short, non-technical MIT introduction to artificial intelligence and machine learning for people with no background in the field.",
+   "topics": [
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-res-6-013"
+  },
+  {
+   "id": "mit-6-006",
+   "code": "6.006",
+   "aliases": [
+    "Introduction to Algorithms",
+    "MIT OpenCourseWare",
+    "data structures"
+   ],
+   "title": "Introduction to Algorithms",
+   "description": "MIT's core algorithms course: data structures, sorting, graph search, shortest paths and dynamic programming, with full lecture videos.",
+   "topics": [
+    "algorithms",
+    "programming"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-006"
+  },
+  {
+   "id": "mit-6-801",
+   "code": "6.801",
+   "aliases": [
+    "Machine Vision",
+    "Berthold Horn",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Machine Vision",
+   "description": "Recovering information about the world from images: image formation, photometry, motion, shape from shading and 3D vision.",
+   "topics": [
+    "computer-vision"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-801"
+  },
+  {
+   "id": "mit-6-s062",
+   "code": "6.S062",
+   "aliases": [
+    "Generative AI in K-12 Education",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Generative Artificial Intelligence in K-12 Education",
+   "description": "How generative AI works and how it is changing teaching and learning in schools, with practical and ethical considerations.",
+   "topics": [
+    "generative-models",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-s062"
   },
   {
    "id": "mit-6-s191",
@@ -3272,6 +3383,30 @@
    ],
    "university": "unesco",
    "url": "https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai"
+  },
+  {
+   "id": "oxford-ethics-in-ai-podcast",
+   "aliases": [
+    "Institute for Ethics in AI",
+    "Oxford podcasts"
+   ],
+   "title": "Ethics in AI (podcast series)",
+   "description": "University of Oxford podcast series of talks and seminars on the ethics of artificial intelligence by researchers and guest speakers.",
+   "topics": [
+    "ai-ethics"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://podcasts.ox.ac.uk/series/ethics-ai",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "oxford",
+   "url": "https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast"
   }
  ],
  "paths": [
