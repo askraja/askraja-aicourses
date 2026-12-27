@@ -1,0 +1,420 @@
+# Topics inside an institution's long subject subtabs (see UNI_GROUPS in src/pages/index.astro).
+# institution, then subtab, then the topics in display order. A course that belongs to one of these
+# subtabs but is not listed here shows under "Other". Mathematics is split by `area` in courses.yaml.
+mit:
+  engineering:
+    - id: eng-systems
+      label: "Systems, design and product development"
+      courses:
+        - mit-esd-33
+        - mit-16-842
+        - mit-16-a47
+        - mit-3-003
+        - mit-esd-86
+        - mit-16-881
+        - mit-6-055j
+        - mit-res-6-011
+        - mit-1-022
+        - mit-2-007
+        - mit-2-00aj
+        - mit-2-72
+        - mit-2-875
+        - mit-2-882
+        - mit-16-810
+        - mit-esd-00
+        - mit-esd-04j
+        - mit-esd-051j
+        - mit-esd-342
+        - mit-esd-342-2010
+        - mit-esd-36
+        - mit-ids-338j
+        - mit-ids-900-2011
+        - mit-res-ll-004
+        - mit-2-000
+        - mit-esd-172j
+    - id: eng-decisions
+      label: "Risk, decisions and manufacturing"
+      courses:
+        - mit-1-010
+        - mit-1-151
+        - mit-22-38
+        - mit-15-066j
+        - mit-15-094j
+        - mit-2-830j
+        - mit-2-852
+        - mit-2-854
+        - mit-6-079
+        - mit-esd-70j
+        - mit-esd-72
+        - mit-15-763j
+        - mit-16-660j
+        - mit-esd-60
+        - mit-ids-333
+        - mit-2-997-2004
+        - mit-6-254
+        - mit-6-780
+    - id: eng-mechanics
+      label: "Mechanics, materials and fluids"
+      courses:
+        - mit-2-034j
+        - mit-2-062j
+        - mit-2-087
+        - mit-2-035
+        - mit-1-050
+        - mit-1-050-2004
+        - mit-1-561
+        - mit-2-002
+        - mit-2-003sc
+        - mit-2-003j
+        - mit-2-25
+        - mit-3-185
+        - mit-4-491
+        - mit-2-57
+    - id: eng-methods
+      label: "Numerical and mathematical methods"
+      courses:
+        - mit-18-031
+        - mit-18-085
+        - mit-18-086
+        - mit-10-34
+        - mit-16-920j
+        - mit-2-092
+        - mit-2-094
+        - mit-2-29
+        - mit-2-993j
+        - mit-22-15
+        - mit-res-2-002
+        - mit-1-017
+    - id: eng-control
+      label: "Dynamics, control and robotics"
+      courses:
+        - mit-16-322
+        - mit-2-003
+        - mit-2-004
+        - mit-2-017j
+        - mit-6-241j
+        - mit-6-435
+        - mit-6-302
+        - mit-2-141
+        - mit-16-s498
+    - id: eng-electrical
+      label: "Electronics, power and optics"
+      courses:
+        - mit-2-717j
+        - mit-6-007
+        - mit-6-071j
+        - mit-6-884
+        - mit-6-002
+        - mit-6-012
+        - mit-6-013
+        - mit-6-061
+        - mit-6-101
+        - mit-6-163
+        - mit-6-331
+        - mit-6-641
+        - mit-6-685
+        - mit-6-720j
+        - mit-6-977
+        - mit-res-2-006
+        - mit-res-6-001
+        - mit-res-6-005
+    - id: eng-signals
+      label: "Signals and communications"
+      courses:
+        - mit-6-432
+        - mit-18-327
+        - mit-2-161
+        - mit-6-341
+        - mit-6-003
+        - mit-6-011
+        - mit-6-450
+        - mit-6-452
+        - mit-6-453
+        - mit-6-973
+        - mit-mas-160
+        - mit-res-6-007
+        - mit-6-542j
+        - mit-hst-750
+    - id: eng-aero
+      label: "Aerospace"
+      courses:
+        - mit-16-622
+        - mit-16-00
+        - mit-16-01
+        - mit-16-07
+        - mit-16-121
+        - mit-16-20
+        - mit-16-333
+        - mit-16-346
+        - mit-16-422
+        - mit-16-423j
+        - mit-16-50
+        - mit-16-522
+        - mit-16-61
+        - mit-16-83x
+        - mit-16-851
+        - mit-16-885j
+        - mit-16-886
+    - id: eng-civil
+      label: "Civil, transport and environmental"
+      courses:
+        - mit-1-203j
+        - mit-1-011
+        - mit-1-061
+        - mit-1-225j
+        - mit-1-259j
+        - mit-1-34
+        - mit-1-63
+        - mit-1-77
+        - mit-1-782
+        - mit-ec-715
+    - id: eng-ocean
+      label: "Ocean engineering and navigation"
+      courses:
+        - mit-2-29-2003
+        - mit-2-068
+        - mit-2-23
+        - mit-2-24
+        - mit-2-611
+        - mit-2-682
+        - mit-2-693
+        - mit-12-s56
+        - mit-12-540
+    - id: eng-energy
+      label: "Chemical, nuclear and energy"
+      courses:
+        - mit-22-312
+        - mit-2-997
+        - mit-10-40
+        - mit-10-442
+        - mit-10-445
+        - mit-10-450
+        - mit-10-491
+        - mit-10-492-1
+        - mit-10-626
+        - mit-22-02
+        - mit-22-033
+        - mit-22-314j
+        - mit-22-921
+        - mit-22-tht
+    - id: eng-bio
+      label: "Biomedical and biological"
+      courses:
+        - mit-20-309
+        - mit-20-310j
+        - mit-20-330j
+        - mit-20-400j
+        - mit-20-410j
+        - mit-20-430j
+        - mit-6-021j
+        - mit-ec-710
+        - mit-hst-542j
+        - mit-hst-582j
+        - mit-hst-590
+  cs:
+    - id: cs-programming
+      label: "Programming and software"
+      courses:
+        - mit-18-s997-2011
+        - mit-res-18-002
+        - mit-2-086
+        - mit-18-s191
+        - mit-18-s190-2020
+        - mit-6-0002
+        - mit-6-001
+        - mit-1-00
+        - mit-1-264j
+        - mit-12-010
+        - mit-16-355j
+        - mit-6-005
+        - mit-6-057
+        - mit-6-092-2010
+        - mit-6-096-2011
+        - mit-6-172
+        - mit-6-189
+        - mit-6-189-2007
+        - mit-6-01sc
+        - mit-6-821
+        - mit-res-6-009
+        - mit-20-180
+    - id: cs-algorithms
+      label: "Algorithms and data structures"
+      courses:
+        - mit-6-006
+        - mit-15-082j
+        - mit-18-409
+        - mit-18-409-2002
+        - mit-18-409-2009
+        - mit-6-046j
+        - mit-6-849
+        - mit-6-852j
+        - mit-6-854j
+        - mit-6-856j
+        - mit-6-890
+        - mit-6-851
+        - mit-18-417
+        - mit-6-096
+    - id: cs-theory
+      label: "Theory of computing and cryptography"
+      courses:
+        - mit-6-1200j
+        - mit-18-404j
+        - mit-18-405j
+        - mit-18-408
+        - mit-6-045j
+        - mit-6-080
+        - mit-6-844
+        - mit-6-876j
+        - mit-6-857
+        - mit-6-875
+        - mit-6-897
+        - mit-6-895
+        - mit-6-896
+    - id: cs-systems
+      label: "Computer systems and networks"
+      courses:
+        - mit-6-828
+        - mit-6-033
+        - mit-18-337j
+        - mit-18-996-2002
+        - mit-6-004
+        - mit-6-111
+        - mit-6-263j
+        - mit-6-823
+        - mit-6-826
+        - mit-6-829
+        - mit-14-15j
+        - mit-mas-963
+    - id: cs-information
+      label: "Information and quantum computing"
+      courses:
+        - mit-18-413
+        - mit-18-435j
+        - mit-6-050j
+        - mit-6-441
+        - mit-6-845
+        - mit-8-370x
+        - mit-8-371x
+        - mit-mas-865j
+    - id: cs-applied
+      label: "Graphics, science and design"
+      courses:
+        - mit-2-158j
+        - mit-4-540
+        - mit-12-620j
+        - mit-20-181
+        - mit-21m-269
+        - mit-4-580
+        - mit-6-092
+        - mit-6-336j
+        - mit-6-837
+        - mit-6-838
+        - mit-cms-611j
+        - mit-hst-950j
+        - mit-mas-632
+    - id: cs-society
+      label: "Computing and society"
+      courses:
+        - mit-21a-350j
+        - mit-21a-850j
+        - mit-6-4590
+        - mit-6-805
+        - mit-sts-035
+        - mit-sts-460
+  sts:
+    - id: sts-history-science
+      label: "History of science"
+      courses:
+        - mit-21h-433
+        - mit-21h-968j
+        - mit-sts-002-2003
+        - mit-sts-003
+        - mit-sts-009
+        - mit-sts-042j
+        - mit-sts-310
+        - mit-sts-436
+        - mit-wgs-s10
+        - mit-sts-467
+    - id: sts-history-tech
+      label: "History of technology"
+      courses:
+        - mit-21h-116j
+        - mit-21h-952j
+        - mit-6-933j
+        - mit-sts-001
+        - mit-sts-007
+        - mit-sts-025j
+        - mit-sts-035
+        - mit-sts-036
+        - mit-sts-038
+        - mit-sts-049j
+        - mit-sts-050
+        - mit-sts-340j
+        - mit-sts-427
+        - mit-sts-428
+        - mit-sts-429
+        - mit-sts-460
+        - mit-sts-464
+        - mit-sts-471j
+        - mit-sts-s28
+        - mit-sts-089
+    - id: sts-culture
+      label: "Anthropology and culture"
+      courses:
+        - mit-es-272
+        - mit-21a-350j
+        - mit-21a-505j
+        - mit-21a-500j
+        - mit-21a-501j
+        - mit-21a-801j
+        - mit-21a-850j
+        - mit-21a-859j
+        - mit-sts-004
+        - mit-sts-062j
+        - mit-sts-350
+        - mit-sts-360
+        - mit-sts-464-2008
+        - mit-sts-002
+    - id: sts-policy
+      label: "Policy, energy and environment"
+      courses:
+        - mit-esd-68j
+        - mit-ids-410j
+        - mit-res-stp-001
+        - mit-21a-429j
+        - mit-22-04j
+        - mit-6-4590
+        - mit-6-805
+        - mit-ids-900
+        - mit-sts-032
+        - mit-sts-069
+        - mit-sts-080
+        - mit-sts-081
+        - mit-sts-462
+    - id: sts-medicine
+      label: "Medicine, biology and ethics"
+      courses:
+        - mit-21a-303j
+        - mit-24-06j
+        - mit-hst-930j
+        - mit-hst-934j
+        - mit-sts-005
+        - mit-sts-010
+        - mit-sts-011
+        - mit-sts-330
+    - id: sts-equity
+      label: "Gender, race and power"
+      courses:
+        - mit-es-242
+        - mit-21a-240
+        - mit-wgs-160j
+        - mit-wgs-225j
+    - id: sts-communication
+      label: "Communicating and teaching science"
+      courses:
+        - mit-21a-550j
+        - mit-mas-714j
+        - mit-res-sts-001
+        - mit-sts-014
+        - mit-sts-034
+        - mit-sts-067
