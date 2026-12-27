@@ -49,6 +49,8 @@ const sections = universities
   .map((uni) => ({ uni, courses: all.filter((c) => c.university.id === uni.id) }))
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
+// Institutions whose file in public/images/logos/ is their real logo; the rest are simple monograms, shown by name in the header row.
+const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford']);
 // Subject subtabs inside an institution's section, for institutions with many courses. A course goes
 // in the first group (in GROUP_MATCH order) that shares one of its topics, and also in any other
 // ALSO_IN group it matches; `more` takes the rest.
@@ -187,10 +189,6 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     <div class="hero-inner">
       <div class="hero-copy">
         <p class="hero-thanks">Thank you, <a href="https://ocw.mit.edu/" target="_blank" rel="noopener">MIT OpenCourseWare</a>, for opening your classrooms to the world and showing me that knowledge grows when it is shared. You inspired me to build this hall and pay it forward, so that anyone with curiosity can find a door that is open.</p>
-        <p class="hero-lede">What are you curious about today? From basic mathematics to sustainability in engineering, from sub-atomic particles to neuroscience, from a first line of code
-          to the ethics of the machines we build, Open Lecture Hall is a compilation of free courses from across the web, each linked to its original source.
-          Pick a subject, follow a question, and see how far it takes you.</p>
-        <p class="hero-note">Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
       </div>
       <div class="hero-side">
         <ul class="hero-stats" aria-label="At a glance">
@@ -219,6 +217,27 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           </div>
         </nav>
       </div>
+      <!-- Full-width part of the banner: the introduction and a row of institution logos (Raja, 2026-12-27). -->
+      <div class="hero-wide">
+        <p class="hero-lede">What are you curious about today? From basic mathematics to sustainability in engineering, from sub-atomic particles to neuroscience, from a first line of code
+          to the ethics of the machines we build, Open Lecture Hall is a compilation of free courses from across the web, each linked to its original source.
+          Pick a subject, follow a question, and see how far it takes you.</p>
+        <p class="hero-note">Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
+        <nav class="hero-logos" aria-label="Courses by institution">
+          <ul>
+            {[...sections].sort((a, b) => b.courses.length - a.courses.length).map(({ uni, courses }) => (
+              <li><a href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} title={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
+                {OFFICIAL_LOGOS.has(uni.id)
+                  ? <img src={`${base}images/logos/${uni.logo}`} alt={uni.name} height="28" loading="lazy" />
+                  : <span class="hero-logo-name">{uni.short}</span>}
+                <span class="hero-logo-n" aria-label={`${courses.length} courses`}>{courses.length}</span>
+              </a></li>
+            ))}
+            <li><a class="hero-logos-all" href={`${base}?tab=unis`} data-goto-uni="">All {sections.length} →</a></li>
+          </ul>
+        </nav>
+        <p class="hero-logos-note">Logos belong to their institutions. Open Lecture Hall is independent and not affiliated with or endorsed by them.</p>
+      </div>
     </div>
   </section>
 
@@ -227,13 +246,13 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     <!-- Left sidebar on computers and tablets (Raja, 2026-12-27): a tree built from the tab buttons. -->
     <aside class="sidenav" id="sidenav" aria-label="Browse courses">
       <div class="sidenav-head">
-        <span class="sidenav-title" id="sidenav-title">Browse</span>
-        <button type="button" class="sidenav-hide" id="sidenav-hide" aria-controls="sidenav">Hide</button>
+        <span class="sidenav-title" id="sidenav-title"><span aria-hidden="true">☰</span> Course menu</span>
+        <button type="button" class="sidenav-hide" id="sidenav-hide" aria-controls="sidenav">Hide course menu</button>
       </div>
       <nav aria-labelledby="sidenav-title"><ul class="tree" id="tree"></ul></nav>
     </aside>
     <div class="page-main">
-    <button type="button" class="sidenav-show" id="sidenav-show" aria-controls="sidenav" hidden><span aria-hidden="true">☰</span> Browse</button>
+    <button type="button" class="sidenav-show" id="sidenav-show" aria-controls="sidenav" hidden><span aria-hidden="true">☰</span> Show course menu</button>
     <div class="results-head" id="results-head" hidden>
       <h2>Search results</h2>
       <p class="search-status"><span id="search-status" role="status" aria-live="polite">{all.length} courses</span>
@@ -681,9 +700,17 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     $('#sidenav-show').addEventListener('click', () => { setNav(true); tree.querySelector('[aria-current], .tree-item')?.focus(); });
     {
       let saved = null; try { saved = localStorage.getItem(NAV_KEY); } catch {}
-      const open = saved ? saved === 'open' : innerWidth >= 1100;
+      const open = saved ? saved === 'open' : innerWidth >= 1024;
       document.body.classList.toggle('nav-closed', !open); $('#sidenav-show').hidden = open;
     }
+
+    // Institution names in the header open that institution's section.
+    for (const a of $$('[data-goto-uni]')) a.addEventListener('click', (event) => {
+      event.preventDefault();
+      const id = a.dataset.gotoUni || subtabs[0]?.dataset.uni;
+      subtabs.find((s) => s.dataset.uni === id)?.click();
+      document.querySelector('.page')?.scrollIntoView({ block: 'start' });
+    });
 
     function reset() {
       input.value = '';

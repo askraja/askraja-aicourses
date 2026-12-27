@@ -1193,3 +1193,32 @@ body:not([data-view="unis"]) .university-count { display: none; }
 @media (max-width: 700px) {
     .hero--compact .hero-copy .hero-thanks, .hero--compact .hero-copy .hero-lede, .hero--compact .hero-copy .hero-note { text-align: left; hyphens: manual; }
 }
+
+.sidenav-title span { color: #4338ca; }
+.sidenav-head { gap: 6px; }
+.sidenav-title { font-size: 0.95rem; white-space: nowrap; }
+.sidenav-hide { white-space: nowrap; font-size: 0.74rem; padding: 3px 9px; }
+
+/* Full-width introduction and the logo row under it. */
+.hero-wide { grid-column: 1 / -1; min-width: 0; }
+.hero--compact .hero-wide .hero-lede, .hero--compact .hero-wide .hero-note { max-width: none; text-align: justify; hyphens: auto; }
+.hero--compact .hero-wide .hero-lede { margin-top: 0; }
+.hero-logos ul { display: flex; gap: 8px; margin: 12px 0 0; padding: 0 0 4px; list-style: none; overflow-x: auto; scrollbar-width: thin; }
+.hero-logos li { flex: 0 0 auto; }
+.hero-logos a {
+    display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; text-decoration: none; white-space: nowrap;
+    background: #fff; border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 10px; color: #1e1b4b; font-weight: 700; font-size: 0.86rem;
+}
+.hero-logos img { height: 28px; width: auto; max-width: 120px; object-fit: contain; display: block; }
+.hero-logo-n { font-size: 0.72rem; font-weight: 700; color: #4338ca; background: #eef2ff; border-radius: 999px; padding: 1px 7px; }
+.hero-logos a:hover { box-shadow: 0 0 0 2px #fde68a; }
+.hero-logos a:focus-visible { outline: 2px solid #fde68a; outline-offset: 2px; }
+.hero-logos .hero-logos-all { background: #fde68a; border-color: #fde68a; }
+.hero-logos-note { margin-top: 6px; font-size: 0.74rem; color: rgba(255, 255, 255, 0.85); }
+@media (max-width: 700px) {
+    .hero-wide { order: 4; }
+    .hero--compact .hero-wide .hero-lede, .hero--compact .hero-wide .hero-note { text-align: left; hyphens: manual; }
+    .hero-logos ul { scrollbar-width: none; }
+}
+.hero--compact .hero-inner { row-gap: 10px; }
+.hero--compact .hero-copy .hero-thanks { margin-bottom: 0; }

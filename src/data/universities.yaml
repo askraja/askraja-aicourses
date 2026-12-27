@@ -76,7 +76,7 @@
 - id: oxford
   name: University of Oxford
   short: Oxford
-  logo: oxford.svg
+  logo: oxford.png
   website: https://www.ox.ac.uk
 
 - id: open-university
