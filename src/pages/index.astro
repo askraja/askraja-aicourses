@@ -90,7 +90,7 @@ const stats = [
 ];
 const shorts = sections.map((s) => s.uni.short);
 const uniList = `${shorts.slice(0, -1).join(', ')} and ${shorts.at(-1)}`;
-const description = `${all.length} free courses in AI, machine learning, computer science, mathematics and technology from ${uniList}: lectures, notes and assignments, with every yearly edition linked.`;
+const description = `${all.length} free university courses, from AI and computer science to physics, engineering, biology, mathematics and ethics, from ${uniList}: lectures, notes and assignments, each linked to its original source.`;
 
 // Filter buttons with course counts. Topics used by at least four courses show first; the rest
 // sit behind "More topics".
@@ -130,7 +130,7 @@ const structured = {
 const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
 ---
 
-<Base title="Open Lecture Hall: free university courses in AI, Python and computer science" description={description}>
+<Base title="Open Lecture Hall: free university courses in AI, science, engineering and more" description={description}>
   <script type="application/ld+json" slot="head" set:html={structuredJson} />
   <header class="topbar" id="top">
     <div class="topbar-inner">
@@ -147,9 +147,10 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       <div class="hero-copy">
         <h1 id="hero-title">Open Lecture Hall</h1>
         <p class="hero-thanks">Thank you, <a href="https://ocw.mit.edu/" target="_blank" rel="noopener">MIT OpenCourseWare</a>, for opening your classrooms to the world and showing me that knowledge grows when it is shared. You inspired me to build this hall and pay it forward, so that anyone with curiosity can find a door that is open.</p>
-        <p class="hero-lede">Free courses and open learning material in artificial intelligence, machine learning, Python, Jupyter,
-          computer science, mathematics, technology and algorithms, from leading universities and well-loved open projects. All in one place.
-          Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
+        <p class="hero-lede">What are you curious about today? From the smallest particles to the workings of the mind, from a first line of code
+          to the ethics of the machines we build, the world's great classrooms are open to you here, free of charge. Pick a subject, follow a question,
+          and see how far it takes you.</p>
+        <p class="hero-note">Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
       </div>
       <ul class="hero-stats" aria-label="At a glance">
         {stats.map((s) => (

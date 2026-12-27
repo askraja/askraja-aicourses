@@ -1004,3 +1004,5 @@ body:not([data-view="unis"]) .university-count { display: none; }
 /* Personal thank-you under the site title */
 .hero-thanks { margin: 4px 0 12px; max-width: 62ch; font-family: var(--heading-font); font-style: italic; font-size: 1.02rem; line-height: 1.5; color: #fde68a; }
 .hero-thanks a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+.hero-note { margin-top: 8px; font-size: 0.88rem; opacity: 0.8; }
