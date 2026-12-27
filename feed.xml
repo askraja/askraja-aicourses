@@ -99,6 +99,230 @@
     <summary>University of Oxford podcast series of talks and seminars on the ethics of artificial intelligence by researchers and guest speakers.</summary>
   </entry>
   <entry>
+    <title>Open University An Introduction to Artificial Intelligence</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-artificial-intelligence"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-artificial-intelligence</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>What AI is and where it came from, with its benefits, risks and ethical, social and political questions. About 6 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University AI Fluency</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-ai-fluency"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-ai-fluency</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>AI and generative AI basics, a look at Microsoft Copilot, and responsible use: bias, privacy, misinformation and deepfakes. About 5 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introducing Ethics in Information and Computer Sciences</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introducing-ethics-in-information-and-computer-sciences"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introducing-ethics-in-information-and-computer-sciences</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Ethical questions in computing and professional practice, and how to reason, negotiate and argue about them. About 40 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Ethics in Science?</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-ethics-in-science"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-ethics-in-science</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Research integrity and moral dilemmas in science, starting from the early scurvy and smallpox trials. About 3 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University An Introduction to Computers and Computer Systems</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computers-and-computer-systems"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computers-and-computer-systems</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Hardware, operating systems, applications, software design and networks, for people new to computing. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Computational Thinking</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Abstraction and algorithms, and how computational thinking is used in biology, physics, economics and sport. About 12 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Data and Processes in Computing</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How numbers, characters, sets and sequences are represented, and the processes that work on them. About 14 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University An Introduction to Web Applications Architecture</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-web-applications-architecture"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-web-applications-architecture</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Client-server and multi-tier designs, service-oriented architecture and cloud service models. About 8 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University The Database Development Life Cycle</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-database-development-life-cycle"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-database-development-life-cycle</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The stages of building a database, from data analysis onward, compared with ordinary software development. About 4 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Machines, Minds and Computers</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-machines-minds-and-computers"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-machines-minds-and-computers</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Quantum Computing</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-quantum-computing"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-quantum-computing</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Qubits, one- and two-qubit gates, entanglement, quantum circuits and how real devices are built. About 8 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Learn to Code for Data Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-learn-to-code-for-data-analysis"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-learn-to-code-for-data-analysis</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Write Python in Jupyter notebooks to clean, analyse and chart open data from the WHO and World Bank. About 24 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Algorithmic Design</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-algorithmic-design"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-algorithmic-design</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Learn algorithmic thinking by coding repeating patterns in JavaScript with the p5.js library. About 12 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Approaches to Software Development</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-approaches-to-software-development"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-approaches-to-software-development</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Software engineering practice: quality, development life cycles, agile methods and modelling with UML. About 9 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Cyber Security: Stay Safe Online</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-cyber-security"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-cyber-security</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Malware, phishing, authentication, cryptography, network security and identity theft for beginners. About 24 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Internet of Everything</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-internet-of-everything"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-internet-of-everything</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How people, processes, data and things connect, with network device setup, benefits and risks. About 15 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Learning from Major Cyber Security Incidents</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-learning-from-major-cyber-security-incidents"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-learning-from-major-cyber-security-incidents</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Case studies of the WannaCry, TalkTalk and Mirai botnet attacks and the lessons they left. About 8 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University An Introduction to Interaction Design</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-interaction-design"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-interaction-design</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>User-centred design principles, understanding users in context, prototyping and evaluation. About 10 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University An Introduction to Electronics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-electronics"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-electronics</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Basic circuit theory, common building-block circuits, signals and signal processing. About 10 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Network Security</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-network-security"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-network-security</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Attacks and weaknesses, symmetric and asymmetric encryption, integrity, authentication and firewalls. About 25 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Digital Forensics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-digital-forensics"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-digital-forensics</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Gathering, analysing and presenting digital evidence, with the tools and laws involved. About 8 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Algebra</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-algebra"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-algebra</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Using letters for numbers, simplifying expressions, index notation, brackets and simple linear equations. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Differentiation</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differentiation"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differentiation</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Gradients, derivatives from first principles, basic rules, rates of change and stationary points. About 18 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Differential Equations</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differential-equations"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-differential-equations</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>First-order equations by integration, separation of variables and integrating factors, with growth and decay. About 18 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Number Theory</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-number-theory"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-number-theory</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Integer division, Euclid's algorithm, modular arithmetic and solving linear congruences. About 18 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Data Analysis: Hypothesis Testing</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-data-analysis-hypothesis-testing"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-data-analysis-hypothesis-testing</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>One- and two-tailed tests, significance levels, and testing means and proportions in a spreadsheet. About 9 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Linear Equations and Matrices</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Bayesian Statistics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Linear Programming: The Basic Ideas</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-linear-programming"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-linear-programming</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Group Theory</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours.</summary>
+  </entry>
+  <entry>
+    <title>Open University Introduction to Complex Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis"/>
+    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours.</summary>
+  </entry>
+  <entry>
     <title>MIT HST.947: AI in Healthcare</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-hst-947"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-hst-947</id>
@@ -132,117 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>NCATS' free training hub for health AI, machine learning and real-world data, for clinicians, researchers and data scientists at every level.</summary>
-  </entry>
-  <entry>
-    <title>UC Berkeley CS 61A: Structure &amp; Interpretation of Computer Programs: lecture videos, Fall 2021</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#berkeley-cs-61a"/>
-    <id>https://askraja.github.io/askraja-aicourses/#berkeley-cs-61a-videos-2021F</id>
-    <updated>2026-10-19T00:00:00Z</updated>
-    <summary>New lecture videos for Fall 2021.</summary>
-  </entry>
-  <entry>
-    <title>Caltech CS 155: Machine Learning and Data Mining</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#caltech-cs-155"/>
-    <id>https://askraja.github.io/askraja-aicourses/#caltech-cs-155</id>
-    <updated>2026-10-19T00:00:00Z</updated>
-    <summary>Covers popular machine learning and data mining methods, practical applications, foundational concepts and recent research developments.</summary>
-  </entry>
-  <entry>
-    <title>Caltech CS 156: Learning from Data</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#caltech-cs-156"/>
-    <id>https://askraja.github.io/askraja-aicourses/#caltech-cs-156</id>
-    <updated>2026-10-19T00:00:00Z</updated>
-    <summary>Machine learning theory, algorithms and applications, balancing mathematical foundations and heuristic approaches with practical implementation.</summary>
-  </entry>
-  <entry>
-    <title>Caltech AI Tools for Everyone: A Hands-On Learning Lab</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"/>
-    <id>https://askraja.github.io/askraja-aicourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab</id>
-    <updated>2026-10-19T00:00:00Z</updated>
-    <summary>Hands-on with ChatGPT, Claude, Gemini, NotebookLM and Perplexity for writing, research and design: prompting, assistants and integrations.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.7960: Deep Learning</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-7960"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-7960</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Deep learning theory and applications: architectures, geometry, invariances, backpropagation, generalization, vision, NLP and robotics.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.8300: Advances in Computer Vision</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-8300"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-8300</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Fundamental and advanced computer vision, from early to high-level vision, including machine learning and convolutional networks for vision.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.864: Advanced Natural Language Processing</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-864"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-864</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Syntactic, semantic and discourse processing, with traditional and deep learning methods for extraction, translation, dialogue and summarization.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.7920: Reinforcement Learning</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-7920"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-7920</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Mathematical foundations of reinforcement learning: MDPs, dynamic programming, Q-learning, bandits and stochastic approximation.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.S980: Machine Learning for Inverse Graphics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-s980"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-s980</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning.</summary>
-  </entry>
-  <entry>
-    <title>MIT 6.7810: Algorithms for Inference</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-7810"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-7810</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Statistical inference with probabilistic graphical models, a foundation for machine learning, signal processing, AI, computer vision and control.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS324: Large Language Models</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs324"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs324</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Presents fundamentals about the modeling, theory, ethics, systems aspects and advances of LLMs.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS25: Transformers United</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs25"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs25</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Presents latest breakthroughs in AI, from large language models like GPT to applications in art, biology, and robotics.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS329S: Machine Learning Systems Design</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs329s"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs329s</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Provides an iterative framework for developing real-world machine learning systems that are deployable, reliable, and scalable.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS224G: Building Generative AI Applications</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs224g"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs224g</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Project-based course on building production-ready AI applications: reasoning models, agentic workflows and responsible AI development.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS149: Parallel Computing</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs149"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs149</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Provides a deep understanding of the fundamental principles and engineering trade-offs involved in designing modern parallel computing systems.</summary>
-  </entry>
-  <entry>
-    <title>Stanford CS107: Computer Organization and Systems</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-cs107"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-cs107</id>
-    <updated>2026-10-18T00:00:00Z</updated>
-    <summary>Programming in C and machine-level code: data representation, compilation, optimization, computer arithmetic, memory, debugging and performance.</summary>
   </entry>
 </feed>
