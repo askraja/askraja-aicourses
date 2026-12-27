@@ -1077,3 +1077,12 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .hero--compact .hero-stats li { background: rgba(15, 12, 50, 0.35); }
 .hero .tab { color: rgba(255, 255, 255, 0.93); }
 .hero--compact .hero-stats .stat-label { color: rgba(255, 255, 255, 0.93); }
+
+/* The site name in the top bar is the page's h1; the big hero title is gone (Raja, 2026-12-27). */
+.brand-title { margin: 0; font: inherit; line-height: 1; }
+.hero--compact .hero-inner { padding-top: 20px; }
+.hero--compact .hero-thanks { margin-top: 0; }
+@media (max-width: 700px) {
+    .brand-name { display: inline !important; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .hero--compact .hero-inner { padding-top: 12px; }
+}

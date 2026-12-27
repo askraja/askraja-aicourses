@@ -175,7 +175,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   <script type="application/ld+json" slot="head" set:html={structuredJson} />
   <header class="topbar" id="top">
     <div class="topbar-inner">
-      <a class="brand" href={base}><span class="brand-mark" aria-hidden="true">OLH</span><span class="brand-name">Open Lecture Hall</span></a>
+      <h1 class="brand-title"><a class="brand" href={base}><span class="brand-mark" aria-hidden="true">OLH</span><span class="brand-name">Open Lecture Hall</span></a></h1>
       <div class="top-search" role="search">
         <label for="search" class="visually-hidden">Search all courses</label>
         <input type="search" id="search" placeholder="Search all courses and topics" autocomplete="off" />
@@ -183,10 +183,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     </div>
   </header>
 
-  <section class="hero hero--compact" aria-labelledby="hero-title">
+  <section class="hero hero--compact" aria-label="Introduction">
     <div class="hero-inner">
       <div class="hero-copy">
-        <h1 id="hero-title">Open Lecture Hall</h1>
         <p class="hero-thanks">Thank you, <a href="https://ocw.mit.edu/" target="_blank" rel="noopener">MIT OpenCourseWare</a>, for opening your classrooms to the world and showing me that knowledge grows when it is shared. You inspired me to build this hall and pay it forward, so that anyone with curiosity can find a door that is open.</p>
         <p class="hero-lede">What are you curious about today? From basic mathematics to sustainability in engineering, from sub-atomic particles to neuroscience, from a first line of code
           to the ethics of the machines we build, Open Lecture Hall is a compilation of free courses from across the web, each linked to its original source.
