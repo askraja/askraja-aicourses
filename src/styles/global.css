@@ -1008,3 +1008,10 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .hero-note { margin-top: 8px; font-size: 0.88rem; opacity: 0.8; }
 
 .tab--orange { --tone: #c2410c; } .panel-title--orange { --tone: #c2410c; }
+
+/* Areas of mathematics, under the Mathematics tab and MIT's mathematics subtab */
+.subtabs--areas { margin: 10px 0 14px; }
+.subtabs--areas[hidden], .subtab--area[hidden] { display: none; }
+.subtab--area { padding: 4px 11px; font-size: 0.82rem; border-radius: 999px; }
+.subtab--area:hover { border-color: #155e75; }
+.subtab--area[aria-selected="true"] { background: #155e75; border-color: #155e75; }

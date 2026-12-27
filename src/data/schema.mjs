@@ -10,7 +10,7 @@ export const TOPICS = [
   'multimodal', 'mlops', 'ai-ethics', 'algorithms',
   'computer-science', 'mathematics', 'technology', 'ethics',
   'leadership', 'cognitive-science', 'sustainability',
-  'physics', 'engineering', 'materials', 'neuroscience',
+  'physics', 'engineering', 'materials', 'neuroscience', 'sts',
 ];
 export const LEVELS = ['intro', 'intermediate', 'advanced'];
 export const TERMS = ['S', 'F', 'W', 'U']; // Spring, Fall, Winter, Summer
@@ -26,6 +26,15 @@ export const TOPIC_LABELS = {
   'computer-science': 'Computer science', mathematics: 'Mathematics', technology: 'Technology', ethics: 'Ethics',
   leadership: 'Leadership', 'cognitive-science': 'Cognitive science', sustainability: 'Sustainability',
   physics: 'Physics', engineering: 'Engineering', materials: 'Materials and chemistry', neuroscience: 'Neuroscience',
+  sts: 'Science and society',
+};
+// Areas of mathematics: the buttons that split the long mathematics lists. Every course with a
+// mathematics topic has one (checked by scripts/validate-data.mjs).
+export const MATH_AREAS = {
+  calculus: 'Calculus', diffeq: 'Differential equations', linalg: 'Linear algebra', algebra: 'Algebra and number theory',
+  analysis: 'Analysis', geometry: 'Geometry and topology', discrete: 'Discrete mathematics and logic',
+  probability: 'Probability and statistics', optimization: 'Optimization and operations', computing: 'Numerical methods and computing',
+  algorithms: 'Algorithms and theory of computing', applied: 'Physics, signals and systems', explore: 'Puzzles, teaching and culture',
 };
 export const LEVEL_LABELS = { intro: 'Intro', intermediate: 'Intermediate', advanced: 'Advanced' };
 
@@ -58,6 +67,7 @@ export const courseFields = {
   title: text(3),
   description: text(20).max(150, 'at most 150 characters, so the card keeps its four-line layout'),
   topics: z.array(z.enum(TOPICS)).min(1).max(3).refine((t) => new Set(t).size === t.length, 'topics must not repeat'),
+  area: z.enum(Object.keys(MATH_AREAS)).optional(), // required for mathematics courses, see MATH_AREAS
   level: z.enum(LEVELS),
   added: date.optional(),              // when the course was added; shows a New badge for 60 days
   icon: z.string().regex(/^[\w.-]+\.(svg|png|jpg|webp)$/, 'a file name in public/images/logos/').optional(), // shown beside the title

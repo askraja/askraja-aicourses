@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { TOPIC_LABELS, LEVEL_LABELS } from '../data/schema.mjs';
+import { TOPIC_LABELS, LEVEL_LABELS, MATH_AREAS } from '../data/schema.mjs';
 
 interface Props {
   course: CollectionEntry<'courses'>['data'];
@@ -27,6 +27,7 @@ const TOPIC_WORDS: Record<string, string> = {
   leadership: 'leadership management innovation sustainability', 'cognitive-science': 'cognitive science psychology linguistics brain',
   sustainability: 'sustainability climate green real estate',
   physics: 'physics', engineering: 'engineering', materials: 'materials science chemistry', neuroscience: 'neuroscience brain',
+  sts: 'sts science technology and society history anthropology',
 };
 
 // Buttons show the year ("2025", or "YT25" for lecture videos) and a season symbol for the term.
@@ -56,12 +57,12 @@ const hidden = all - Math.min(videos.length, keepVideos) - Math.min(sites.length
 const codes = [course.code, ...(course.aliases ?? [])].filter(Boolean) as string[];
 const searchText = [
   heading, ...codes, ...codes.map((c) => c.replace(/[\s-]/g, '')), // "CS 285" also matches "cs285"
-  course.description, universityName, ...course.topics.map((t) => TOPIC_WORDS[t] ?? t),
+  course.description, universityName, ...course.topics.map((t) => TOPIC_WORDS[t] ?? t), course.area ? MATH_AREAS[course.area as keyof typeof MATH_AREAS] : '',
 ].join(' ').toLowerCase();
 ---
 
 <article class="course-card" id={course.id} data-search={searchText} data-level={course.level}
-         data-topics={course.topics.join(' ')} data-video={videos.length ? '1' : '0'} data-added={course.added}>
+         data-topics={course.topics.join(' ')} data-area={course.area} data-video={videos.length ? '1' : '0'} data-added={course.added}>
   <p class="course-meta">
     <span class="course-new">New</span>
     <span class="course-level">{LEVEL_LABELS[course.level]}</span>

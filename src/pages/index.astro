@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import CourseCard from '../components/CourseCard.astro';
-import { LEVELS, LEVEL_LABELS, TOPIC_LABELS } from '../data/schema.mjs';
+import { LEVELS, LEVEL_LABELS, MATH_AREAS, TOPIC_LABELS } from '../data/schema.mjs';
 import { additions, base, heading, homeUrl, loadData } from '../lib/site';
 import { readFileSync } from 'node:fs';
 import yaml from 'js-yaml';
@@ -49,7 +49,8 @@ const sections = universities
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
 // Subject subtabs inside an institution's section, for institutions with many courses. A course goes
-// in the first group (in GROUP_MATCH order) that shares one of its topics; `more` takes the rest.
+// in the first group (in GROUP_MATCH order) that shares one of its topics, and also in any other
+// ALSO_IN group it matches; `more` takes the rest.
 const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }[]> = {
   mit: [
     { id: 'ai', label: 'AI and machine learning', topics: ['machine-learning', 'deep-learning', 'nlp', 'computer-vision', 'reinforcement-learning', 'generative-models', 'llms', 'learning-theory', 'probabilistic-models', 'ai-foundations', 'creative-ai', 'multimodal', 'mlops'] },
@@ -60,21 +61,23 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'physics', label: 'Physics', topics: ['physics'] },
     { id: 'materials', label: 'Materials and chemistry', topics: ['materials'] },
     { id: 'bio', label: 'Biology and neuroscience', topics: ['biology', 'neuroscience', 'healthcare'] },
+    { id: 'sts', label: 'Science, technology and society', topics: ['sts'] },
     { id: 'more', label: 'Leadership and more', topics: [] },
   ],
 };
-const GROUP_MATCH = ['ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio'];
-const groupOf: Record<string, string> = {};
+const ALSO_IN = ['maths', 'ethics', 'cs'];
+const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio'];
+const groupOf: Record<string, string[]> = {};
 for (const c of all) {
   const groups = UNI_GROUPS[c.university.id];
   if (!groups) continue;
-  const hit = GROUP_MATCH.map((id) => groups.find((g) => g.id === id)).find((g) => g && g.topics.some((t) => c.topics.includes(t as never)));
-  groupOf[c.id] = hit?.id ?? 'more';
+  const hits = GROUP_MATCH.filter((id) => groups.find((g) => g.id === id)?.topics.some((t) => c.topics.includes(t as never)));
+  groupOf[c.id] = hits.length ? hits.filter((id, i) => i === 0 || ALSO_IN.includes(id)) : ['more'];
 }
 const groupRows = Object.entries(UNI_GROUPS).map(([uniId, groups]) => ({
   uniId,
   groups: groups
-    .map((g) => ({ ...g, n: all.filter((c) => c.university.id === uniId && groupOf[c.id] === g.id).length }))
+    .map((g) => ({ ...g, n: all.filter((c) => c.university.id === uniId && groupOf[c.id].includes(g.id)).length }))
     .filter((g) => g.n > 0),
   total: all.filter((c) => c.university.id === uniId).length,
 }));
@@ -206,6 +209,14 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <p class="panel-blurb">{t.blurb}</p>
       </div>
     ))}
+
+    <!-- Areas of mathematics: shown in the Mathematics tab and in an institution's mathematics subtab. Counts are filled in below. -->
+    <div class="subtabs subtabs--areas" id="areas" role="tablist" aria-label="Areas of mathematics" hidden>
+      {Object.entries(MATH_AREAS).map(([id, label]) => (
+        <button type="button" role="tab" class="subtab subtab--area" data-area-tab={id} aria-selected="false">{label}<span class="chip-count"></span></button>
+      ))}
+      <button type="button" role="tab" class="subtab subtab--area" data-area-tab="all" aria-selected="false">All<span class="chip-count"></span></button>
+    </div>
 
     <div class="filters-row" id="filters-row">
       <div class="filters" id="filters" hidden>
@@ -378,6 +389,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const rowFor = (u) => groupRows.find((r) => r.dataset.groupsFor === u);
     const firstGroup = (u) => rowFor(u)?.querySelector('[data-grp]')?.dataset.grp ?? '';
     let grp = firstGroup(uni);
+    // Areas of mathematics split the two long mathematics lists; the first area shows by default.
+    const areasRow = $('#areas');
+    const areaTabs = $$('[data-area-tab]');
+    const firstArea = areaTabs[0].dataset.areaTab;
+    let area = firstArea;
 
     const NEW_FOR = 60 * 24 * 3600 * 1000;
     for (const card of cards) {
@@ -395,6 +411,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const tests = input.value.toLowerCase().split(/\s+/).filter(Boolean).map(matcher);
       const searching = tests.length > 0 || !!filters.topic;
       const topicsForTab = TAB_TOPICS[tab] ?? [];
+      const byArea = !searching && (tab === 'maths' || (tab === 'unis' && grp === 'maths' && !!rowFor(uni)));
+      const areaCounts = { all: 0 };
       const showCatalogue = searching || tab === 'unis' || topicsForTab.length > 0;
       let shown = 0;
       for (const section of sections) {
@@ -403,11 +421,13 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         const grouped = !searching && tab === 'unis' && !!rowFor(section.id) && grp && grp !== 'all';
         for (const card of section.querySelectorAll('.course-card')) {
           const cardTopics = (card.dataset.topics ?? '').split(' ');
-          const match = uniOk && showCatalogue && (!grouped || GROUP_OF[card.id] === grp) &&
+          const inList = uniOk && showCatalogue && (!grouped || GROUP_OF[card.id]?.includes(grp)) &&
             (!filters.level || card.dataset.level === filters.level) &&
             (!filters.video || card.dataset.video === '1') &&
             (filters.topic ? cardTopics.includes(filters.topic) : searching || tab === 'unis' || topicsForTab.some((t) => cardTopics.includes(t))) &&
             tests.every((test) => test(card.dataset.search ?? ''));
+          if (byArea && inList) { areaCounts.all++; areaCounts[card.dataset.area] = (areaCounts[card.dataset.area] ?? 0) + 1; }
+          const match = inList && (!byArea || area === 'all' || card.dataset.area === area);
           card.hidden = !match;
           if (match) visible++;
         }
@@ -429,6 +449,13 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         r.hidden = searching || tab !== 'unis' || r.dataset.groupsFor !== uni;
         for (const b of r.querySelectorAll('[data-grp]')) b.setAttribute('aria-selected', String(b.dataset.grp === grp));
       }
+      areasRow.hidden = !byArea;
+      for (const b of areaTabs) {
+        const n = areaCounts[b.dataset.areaTab] ?? 0;
+        b.querySelector('.chip-count').textContent = n;
+        b.hidden = !n && b.dataset.areaTab !== area;
+        b.setAttribute('aria-selected', String(b.dataset.areaTab === area));
+      }
       for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter] === chip.dataset.value));
       const url = new URL(location.href);
       url.hash = '';
@@ -437,6 +464,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       set('tab', tab === 'unis' ? '' : tab);
       set('uni', tab === 'unis' && uni !== subtabs[0]?.dataset.uni ? uni : '');
       set('grp', tab === 'unis' && rowFor(uni) && grp !== firstGroup(uni) ? grp : '');
+      set('area', byArea && area !== firstArea ? area : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
     }
@@ -452,6 +480,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     for (const t of tabs) t.addEventListener('click', () => { tab = t.dataset.tab; input.value = ''; delete filters.topic; apply(); toTopOfContent(); });
     for (const s of subtabs) s.addEventListener('click', () => { tab = 'unis'; if (uni !== s.dataset.uni) grp = firstGroup(s.dataset.uni); uni = s.dataset.uni; input.value = ''; delete filters.topic; apply(); });
     for (const b of $$('[data-grp]')) b.addEventListener('click', () => { tab = 'unis'; uni = b.closest('[data-groups-for]').dataset.groupsFor; grp = b.dataset.grp; input.value = ''; delete filters.topic; apply(); });
+    for (const b of areaTabs) b.addEventListener('click', () => { area = b.dataset.areaTab; apply(); });
     filtersBox.addEventListener('click', (event) => {
       const chip = event.target.closest('.chip[data-filter]');
       if (!chip) return;
@@ -468,7 +497,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     function goTo(id) {
       const card = document.getElementById(id);
       if (!card || !card.classList.contains('course-card')) return false;
-      tab = 'unis'; uni = card.closest('.university-section').id; grp = GROUP_OF[id] ?? firstGroup(uni); input.value = '';
+      tab = 'unis'; uni = card.closest('.university-section').id; grp = GROUP_OF[id]?.[0] ?? firstGroup(uni); area = card.dataset.area ?? firstArea; input.value = '';
       for (const key of Object.keys(filters)) delete filters[key];
       apply();
       card.scrollIntoView({ block: 'center' });
@@ -518,6 +547,8 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const match = Object.entries(TAB_TOPICS).find(([, ts]) => ts.includes(topicParam));
       if (match) tab = match[0]; else if (chips.some((c) => c.dataset.value === topicParam)) filters.topic = topicParam;
     }
+    const areaParam = params.get('area');
+    if (areaParam && areaTabs.some((b) => b.dataset.areaTab === areaParam)) area = areaParam;
     for (const key of ['level', 'video']) {
       const value = params.get(key);
       if (value && chips.some((c) => c.dataset.filter === key && c.dataset.value === value)) filters[key] = value;

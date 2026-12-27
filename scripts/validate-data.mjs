@@ -43,6 +43,8 @@ courses.forEach((c, i) => {
   if (uniIds.has(c?.id)) report(where, `id "${c.id}" is also a university id (they share the page's anchors)`);
   courseIds.add(c?.id);
   if (c?.university && !uniIds.has(c.university)) report(where, `unknown university "${c.university}"`);
+  const maths = (c?.topics ?? []).some((t) => t === 'mathematics' || t === 'math-for-ml');
+  if (maths !== Boolean(c?.area)) report(where, maths ? 'a mathematics course needs an `area` (see MATH_AREAS in schema.mjs)' : '`area` is only for mathematics courses');
   const seen = new Set();
   (c?.editions ?? []).forEach((e, j) => {
     // Two editions with the same year, term and kind would show two identical buttons.

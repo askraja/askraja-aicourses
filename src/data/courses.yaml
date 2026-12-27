@@ -6,7 +6,8 @@
 # topics (1-3): machine-learning, deep-learning, nlp, computer-vision, reinforcement-learning,
 #   generative-models, llms, learning-theory, math-for-ml, probabilistic-models, healthcare, biology,
 #   creative-ai, ai-foundations, data-science, programming, multimodal, mlops,
-#   ai-ethics, algorithms, computer-science, mathematics, technology, ethics
+#   ai-ethics, algorithms, computer-science, mathematics, technology, ethics, sts (full list: schema.mjs)
+# area: required for mathematics courses; one of MATH_AREAS in schema.mjs, such as calculus or probability
 # level: intro | intermediate | advanced
 # added: "YYYY-MM-DD" on a new course or edition; shows a New badge and goes into the feed.
 
@@ -29,7 +30,8 @@
   aliases: ["pattern recognition", "1.126J", "Media Lab", "MIT OpenCourseWare"]
   title: "Pattern Recognition and Analysis"
   description: "Core tools and theory for finding patterns in numerical data, applied to speech, affect recognition, user modeling and other signals."
-  topics: [machine-learning, probabilistic-models]
+  topics: [machine-learning, probabilistic-models, mathematics]
+  area: probability
   level: advanced
   added: "2026-12-27"
   editions:
@@ -75,6 +77,7 @@
   title: Mathematics of Big Data and Machine Learning
   description: "MIT Lincoln Laboratory IAP short course on the mathematics behind big data, AI and machine learning: associative arrays and graphs."
   topics: [math-for-ml, machine-learning]
+  area: probability
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -132,11 +135,13 @@
   aliases: ["Introduction to Algorithms", "MIT OpenCourseWare", "data structures"]
   title: Introduction to Algorithms
   description: "MIT's core algorithms course: data structures, sorting, graph search, shortest paths and dynamic programming, with full lecture videos."
-  topics: [algorithms, programming]
+  topics: [algorithms, programming, mathematics]
+  area: algorithms
   level: intro
   added: "2026-12-27"
   editions:
     - { year: 2020, term: S, url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/", added: "2026-12-27" }
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2008/", added: "2026-12-27" }
 
 - id: mit-6-801
   university: mit
@@ -274,6 +279,7 @@
   title: Uncertainty in Engineering
   description: "Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation."
   topics: [engineering, mathematics]
+  area: probability
   level: intro
   added: "2026-12-27"
   editions:
@@ -286,6 +292,7 @@
   title: "Statistics for Brain and Cognitive Science"
   description: "Probability and statistics for analysing data from brain and cognitive science experiments."
   topics: [mathematics, cognitive-science]
+  area: probability
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -356,7 +363,8 @@
   aliases: ["8.592J", "physics", "soft matter", "MIT OpenCourseWare"]
   title: "Statistical Thermodynamics of Complex Liquids"
   description: "Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids."
-  topics: [physics]
+  topics: [physics, mathematics]
+  area: applied
   level: advanced
   added: "2026-12-27"
   editions:
@@ -426,7 +434,8 @@
   aliases: ["physics", "quantum mechanics", "statistical physics", "MIT OpenCourseWare"]
   title: "Applied Quantum and Statistical Physics"
   description: "Elementary quantum mechanics and statistical physics with an experimental slant, applied to electronic devices and circuits."
-  topics: [physics]
+  topics: [physics, mathematics]
+  area: applied
   level: advanced
   added: "2026-12-27"
   editions:
@@ -471,7 +480,8 @@
   aliases: ["physics", "thermodynamics", "statistical mechanics", "MIT OpenCourseWare"]
   title: "Statistical Physics I"
   description: "Probability, statistical mechanics and thermodynamics, illustrated with magnetism, gases, thermal radiation and more."
-  topics: [physics]
+  topics: [physics, mathematics]
+  area: applied
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -841,6 +851,7 @@
   title: Statistical Learning Theory and Applications
   description: "Graduate statistical learning theory: regularization and kernel methods through the theory of deep networks, approximation and optimization."
   topics: [learning-theory, math-for-ml, machine-learning]
+  area: algorithms
   level: advanced
   editions:
     - { year: 2019, term: F, url: "https://www.youtube.com/playlist?list=PLyGKBDfnk-iB4Xz_EAJNEgGF5I-6OzRNI", video: true }
@@ -852,6 +863,7 @@
     - { year: 2017, term: F, url: "https://www.mit.edu/~9.520/fall17/" }
     - { year: 2016, term: F, url: "https://www.mit.edu/~9.520/fall16/" }
     - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/9-520-statistical-learning-theory-and-applications-spring-2003/", added: "2026-12-27" }
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/9-520-statistical-learning-theory-and-applications-spring-2006/", added: "2026-12-27" }
 
 - id: mit-6-8701
   university: mit
@@ -941,6 +953,7 @@
   title: Reinforcement Learning
   description: "Mathematical foundations of reinforcement learning: MDPs, dynamic programming, Q-learning, bandits and stochastic approximation."
   topics: [reinforcement-learning, math-for-ml]
+  area: optimization
   level: advanced
   added: "2026-10-18"
   editions:
@@ -966,10 +979,4278 @@
   title: Algorithms for Inference
   description: Statistical inference with probabilistic graphical models, a foundation for machine learning, signal processing, AI, computer vision and control.
   topics: [probabilistic-models, math-for-ml]
+  area: probability
   level: advanced
   added: "2026-10-18"
   editions:
     - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/pages/syllabus/" }
+
+# MIT mathematics: every course MIT OpenCourseWare classes as mathematics, by area.
+- id: mit-18-01
+  university: mit
+  code: "18.01"
+  aliases: ["18.01SC", "MIT OpenCourseWare"]
+  title: "Single Variable Calculus"
+  description: "Derivatives, integrals and infinite series for functions of one variable, including a complete self-study version with lecture videos."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/", video: true, added: "2026-12-27" }
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/", video: true, added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2005/", added: "2026-12-27" }
+- id: mit-18-013a
+  university: mit
+  code: "18.013A"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus with Applications"
+  description: "A calculus course for students who met the subject in high school, moving quickly from one variable to several."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/18-013a-calculus-with-applications-spring-2005/", added: "2026-12-27" }
+- id: mit-18-014
+  university: mit
+  code: "18.014"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus with Theory"
+  description: "Single-variable calculus done rigorously, with careful reasoning and proofs behind every familiar rule."
+  topics: [mathematics]
+  area: calculus
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-014-calculus-with-theory-fall-2010/", added: "2026-12-27" }
+- id: mit-18-02
+  university: mit
+  code: "18.02"
+  aliases: ["18.02SC", "MIT OpenCourseWare"]
+  title: "Multivariable Calculus"
+  description: "Vectors, partial derivatives, multiple integrals and vector calculus in two and three dimensions, with a self-study version."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/", video: true, added: "2026-12-27" }
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/", video: true, added: "2026-12-27" }
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-02-multivariable-calculus-spring-2006/", added: "2026-12-27" }
+- id: mit-18-022
+  university: mit
+  code: "18.022"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus of Several Variables"
+  description: "The multivariable calculus syllabus taught with extra attention to the ideas and concepts behind the methods."
+  topics: [mathematics]
+  area: calculus
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-022-calculus-of-several-variables-fall-2010/", added: "2026-12-27" }
+- id: mit-18-024
+  university: mit
+  code: "18.024"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Multivariable Calculus with Theory"
+  description: "Multivariable calculus with full proofs, continuing the theory-based first course 18.014."
+  topics: [mathematics]
+  area: calculus
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/", added: "2026-12-27" }
+- id: mit-18-075
+  university: mit
+  code: "18.075"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Calculus for Engineers"
+  description: "Complex-variable methods, residues, differential equations and special functions for engineers."
+  topics: [mathematics]
+  area: calculus
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-075-advanced-calculus-for-engineers-fall-2004/", added: "2026-12-27" }
+- id: mit-res-18-001
+  university: mit
+  code: "RES.18-001"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus Open Textbook"
+  description: "Gilbert Strang's complete calculus textbook, free online, for teachers and independent learners."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: F, url: "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/", added: "2026-12-27" }
+- id: mit-res-18-003
+  university: mit
+  code: "RES.18-003"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus for Beginners and Artists"
+  description: "An online book that explains calculus in plain language for people who do not think of themselves as mathematicians."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/", added: "2026-12-27" }
+- id: mit-res-18-005
+  university: mit
+  code: "RES.18-005"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Highlights of Calculus"
+  description: "Short videos in which Gilbert Strang shows what calculus is about and why it matters."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/", video: true, added: "2026-12-27" }
+- id: mit-res-18-006
+  university: mit
+  code: "RES.18-006"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus Revisited: Single Variable Calculus"
+  description: "A classic 1970 video series that rebuilds first-year calculus step by step for returning learners."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/", added: "2026-12-27" }
+- id: mit-res-18-007
+  university: mit
+  code: "RES.18-007"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus Revisited: Multivariable Calculus"
+  description: "The second part of the classic video series: vectors, partial derivatives and multiple integrals."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/", video: true, added: "2026-12-27" }
+- id: mit-res-18-008
+  university: mit
+  code: "RES.18-008"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra"
+  description: "The third part of the classic video series, on complex variables, differential equations and linear algebra."
+  topics: [mathematics]
+  area: calculus
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/", video: true, added: "2026-12-27" }
+- id: mit-res-18-016
+  university: mit
+  code: "RES.18-016"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Multivariable Calculus Recitation Notes"
+  description: "Recitation notes and solved exercises to work through alongside a multivariable calculus course."
+  topics: [mathematics]
+  area: calculus
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: F, url: "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/", added: "2026-12-27" }
+- id: mit-18-03
+  university: mit
+  code: "18.03"
+  aliases: ["18.03SC", "MIT OpenCourseWare"]
+  title: "Differential Equations"
+  description: "How to set up, solve and interpret ordinary differential equations, with a self-study version and lecture videos."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/", video: true, added: "2026-12-27" }
+- id: mit-18-031
+  university: mit
+  code: "18.031"
+  aliases: ["MIT OpenCourseWare"]
+  title: "System Functions and the Laplace Transform"
+  description: "A half-term course on the Laplace transform, impulse response, convolution and the basics of control."
+  topics: [mathematics, engineering]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: S, url: "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/", added: "2026-12-27" }
+- id: mit-18-034
+  university: mit
+  code: "18.034"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Honors Differential Equations"
+  description: "Ordinary differential equations with more theory, including why solutions exist and when they are unique."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-034-honors-differential-equations-spring-2009/", added: "2026-12-27" }
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-034-honors-differential-equations-spring-2004/", added: "2026-12-27" }
+- id: mit-es-1803
+  university: mit
+  code: "ES.1803"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Differential Equations"
+  description: "Differential equations as taught to small groups in MIT's Experimental Study Group, matching 18.03."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: S, url: "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/", added: "2026-12-27" }
+- id: mit-res-18-009
+  university: mit
+  code: "RES.18-009"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler"
+  description: "Videos pairing the ideas of differential equations with hands-on solving in MATLAB."
+  topics: [mathematics]
+  area: diffeq
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/", video: true, added: "2026-12-27" }
+- id: mit-18-152
+  university: mit
+  code: "18.152"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Partial Differential Equations"
+  description: "A first course in partial differential equations: diffusion, elliptic and wave-type equations with applications."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2011/", added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/", added: "2026-12-27" }
+- id: mit-18-155
+  university: mit
+  code: "18.155"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Differential Analysis"
+  description: "First half of a graduate sequence on the theory of linear partial differential equations."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-155-differential-analysis-fall-2004/", added: "2026-12-27" }
+- id: mit-18-156
+  university: mit
+  code: "18.156"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Differential Analysis II"
+  description: "Second half of a graduate sequence, on the theory of elliptic and parabolic linear equations."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-156-differential-analysis-spring-2004/", added: "2026-12-27" }
+- id: mit-18-156-2016
+  university: mit
+  code: "18.156"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Differential Analysis II: Partial Differential Equations and Fourier Analysis"
+  description: "Elliptic equations with variable coefficients, leading to minimal surfaces and tools from Fourier analysis."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/", added: "2026-12-27" }
+- id: mit-18-303
+  university: mit
+  code: "18.303"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Linear Partial Differential Equations"
+  description: "Heat, wave and Laplace equations, solved by hand and by computer, for science and engineering problems."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/", added: "2026-12-27" }
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/", added: "2026-12-27" }
+- id: mit-18-305
+  university: mit
+  code: "18.305"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Analytic Methods in Science and Engineering"
+  description: "Advanced analytic techniques of applied mathematics for graduate scientists and engineers."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-305-advanced-analytic-methods-in-science-and-engineering-fall-2004/", added: "2026-12-27" }
+- id: mit-18-306
+  university: mit
+  code: "18.306"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Partial Differential Equations with Applications"
+  description: "Methods for the partial differential equations of science, with an emphasis on nonlinear problems."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/18-306-advanced-partial-differential-equations-with-applications-fall-2009/", added: "2026-12-27" }
+- id: mit-18-307
+  university: mit
+  code: "18.307"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Integral Equations"
+  description: "Techniques for solving integral equations, including Volterra and Fredholm types, from an applied viewpoint."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-307-integral-equations-spring-2006/", added: "2026-12-27" }
+- id: mit-18-311
+  university: mit
+  code: "18.311"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Principles of Applied Mathematics"
+  description: "Continuum models in applied mathematics, from traffic flow to fluids and elasticity."
+  topics: [mathematics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/18-311-principles-of-applied-mathematics-spring-2014/", added: "2026-12-27" }
+- id: mit-18-353j
+  university: mit
+  code: "18.353J"
+  aliases: ["12.006J", "MIT OpenCourseWare"]
+  title: "Nonlinear Dynamics: Chaos"
+  description: "Simple models that show how oscillation, instability and chaos arise in the physical world."
+  topics: [mathematics, physics]
+  area: diffeq
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: F, url: "https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/", added: "2026-12-27" }
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/18-353j-nonlinear-dynamics-i-chaos-fall-2012/", added: "2026-12-27" }
+- id: mit-18-354j
+  university: mit
+  code: "18.354J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Dynamics II: Continuum Systems"
+  description: "How continuous systems behave, taught through worked examples from many scientific fields."
+  topics: [mathematics, physics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-354j-nonlinear-dynamics-ii-continuum-systems-spring-2015/", added: "2026-12-27" }
+- id: mit-18-385j
+  university: mit
+  code: "18.385J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Dynamics and Chaos"
+  description: "A geometric, intuitive approach to nonlinear systems, bifurcations and chaos, with computer demonstrations."
+  topics: [mathematics]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/18-385j-nonlinear-dynamics-and-chaos-fall-2014/", added: "2026-12-27" }
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-385j-nonlinear-dynamics-and-chaos-fall-2004/", added: "2026-12-27" }
+- id: mit-2-034j
+  university: mit
+  code: "2.034J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Dynamics and Waves"
+  description: "Nonlinear oscillations and waves in mechanical, optical, fluid and electrical systems."
+  topics: [mathematics, engineering]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/2-034j-nonlinear-dynamics-and-waves-spring-2007/", added: "2026-12-27" }
+- id: mit-2-062j
+  university: mit
+  code: "2.062J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Wave Propagation"
+  description: "Theory and analysis of waves, with examples from acoustics, geophysics, water waves and elasticity."
+  topics: [mathematics, engineering]
+  area: diffeq
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2017, term: S, url: "https://ocw.mit.edu/courses/2-062j-wave-propagation-spring-2017/", added: "2026-12-27" }
+- id: mit-18-06
+  university: mit
+  code: "18.06"
+  aliases: ["18.06SC", "Gilbert Strang", "MIT OpenCourseWare"]
+  title: "Linear Algebra"
+  description: "Gilbert Strang's course on matrices, vector spaces, determinants and eigenvalues, with a self-study version."
+  topics: [mathematics, math-for-ml]
+  area: linalg
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", video: true, added: "2026-12-27" }
+- id: mit-18-06ci
+  university: mit
+  code: "18.06CI"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Linear Algebra - Communications Intensive"
+  description: "A companion to linear algebra that teaches how to write clear, elegant proofs."
+  topics: [mathematics]
+  area: linalg
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-06ci-linear-algebra-communications-intensive-spring-2004/", added: "2026-12-27" }
+- id: mit-18-065
+  university: mit
+  code: "18.065"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning"
+  description: "Linear algebra for data: matrix factorizations, optimization and the mathematics inside neural networks."
+  topics: [mathematics, math-for-ml]
+  area: linalg
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/", video: true, added: "2026-12-27" }
+- id: mit-18-700
+  university: mit
+  code: "18.700"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Linear Algebra"
+  description: "A proof-based treatment of vector spaces, determinants, eigenvalues, quadratic forms and canonical forms."
+  topics: [mathematics]
+  area: linalg
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/18-700-linear-algebra-fall-2013/", added: "2026-12-27" }
+- id: mit-18-s096
+  university: mit
+  code: "18.S096"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Matrix Calculus for Machine Learning and Beyond"
+  description: "Derivatives of functions of matrices and other large objects, for optimization and machine learning."
+  topics: [mathematics, math-for-ml]
+  area: linalg
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: W, url: "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/", video: true, added: "2026-12-27" }
+- id: mit-2-087
+  university: mit
+  code: "2.087"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Engineering Math: Differential Equations and Linear Algebra"
+  description: "Linear algebra and ordinary differential equations as used in core mechanical engineering subjects."
+  topics: [mathematics, engineering]
+  area: linalg
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014/", video: true, added: "2026-12-27" }
+- id: mit-res-18-010
+  university: mit
+  code: "RES.18-010"
+  aliases: ["MIT OpenCourseWare"]
+  title: "A Vision of Linear Algebra"
+  description: "Gilbert Strang's updated, bird's-eye view of how linear algebra can be taught and understood."
+  topics: [mathematics]
+  area: linalg
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: S, url: "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/", video: true, added: "2026-12-27" }
+- id: mit-18-701
+  university: mit
+  code: "18.701"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebra I"
+  description: "Groups, vector spaces, linear transformations, symmetry and bilinear forms, at an undergraduate level."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/", added: "2026-12-27" }
+- id: mit-18-702
+  university: mit
+  code: "18.702"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebra II"
+  description: "Continues Algebra I with representations, rings, ideals, factorization, fields and extensions."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/", added: "2026-12-27" }
+- id: mit-18-703
+  university: mit
+  code: "18.703"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Modern Algebra"
+  description: "The parts of abstract algebra that are used most in science, engineering and mathematics."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/18-703-modern-algebra-spring-2013/", added: "2026-12-27" }
+- id: mit-res-18-011
+  university: mit
+  code: "RES.18-011"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebra I Student Notes"
+  description: "Student-written lecture notes for the first term of an introduction to modern algebra."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: F, url: "https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/", added: "2026-12-27" }
+- id: mit-res-18-012
+  university: mit
+  code: "RES.18-012"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebra II Student Notes"
+  description: "Student-written lecture notes for the second term of modern algebra, from representations to field theory."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: S, url: "https://ocw.mit.edu/courses/res-18-012-algebra-ii-student-notes-spring-2022/", added: "2026-12-27" }
+- id: mit-18-704
+  university: mit
+  code: "18.704"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Seminar in Algebra and Number Theory: Computational Commutative Algebra and Algebraic Geometry"
+  description: "An undergraduate seminar where students present commutative algebra and algebraic geometry with computation."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/18-704-seminar-in-algebra-and-number-theory-computational-commutative-algebra-and-algebraic-geometry-fall-2008/", added: "2026-12-27" }
+- id: mit-18-704-2004
+  university: mit
+  code: "18.704"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Seminar in Algebra and Number Theory: Rational Points on Elliptic Curves"
+  description: "Mathematics students give the lectures in this seminar on the rational points of elliptic curves."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-704-seminar-in-algebra-and-number-theory-rational-points-on-elliptic-curves-fall-2004/", added: "2026-12-27" }
+- id: mit-18-705
+  university: mit
+  code: "18.705"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Commutative Algebra"
+  description: "Noetherian rings and modules, localization, the Nullstellensatz and other foundations of commutative algebra."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/18-705-commutative-algebra-fall-2008/", added: "2026-12-27" }
+- id: mit-18-706
+  university: mit
+  code: "18.706"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Noncommutative Algebra"
+  description: "Algebra where order of multiplication matters, as with matrices, and the structures that follow."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/", added: "2026-12-27" }
+- id: mit-18-712
+  university: mit
+  code: "18.712"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Representation Theory"
+  description: "An undergraduate introduction to representations of groups, Lie algebras and associative algebras."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-712-introduction-to-representation-theory-fall-2010/", added: "2026-12-27" }
+- id: mit-18-725
+  university: mit
+  code: "18.725"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Geometry"
+  description: "First graduate term of algebraic geometry: varieties and the basic techniques of the modern subject."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/", added: "2026-12-27" }
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2003/", added: "2026-12-27" }
+- id: mit-18-726
+  university: mit
+  code: "18.726"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Geometry II"
+  description: "Second graduate term of algebraic geometry: schemes, morphisms and sheaf cohomology."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-726-algebraic-geometry-spring-2009/", added: "2026-12-27" }
+- id: mit-18-727
+  university: mit
+  code: "18.727"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Algebraic Geometry: Algebraic Surfaces"
+  description: "A seminar working through the classification of algebraic surfaces, with many examples."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-algebraic-surfaces-spring-2008/", added: "2026-12-27" }
+- id: mit-18-727-2006
+  university: mit
+  code: "18.727"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Algebraic Geometry: Intersection Theory on Moduli Spaces"
+  description: "Techniques for studying intersection theory on moduli spaces."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-727-topics-in-algebraic-geometry-intersection-theory-on-moduli-spaces-spring-2006/", added: "2026-12-27" }
+- id: mit-18-735
+  university: mit
+  code: "18.735"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Double Affine Hecke Algebras"
+  description: "How Cherednik algebras connect representation theory, geometry, combinatorics and mathematical physics."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/18-735-double-affine-hecke-algebras-in-representation-theory-combinatorics-geometry-and-mathematical-physics-fall-2009/", added: "2026-12-27" }
+- id: mit-18-745
+  university: mit
+  code: "18.745"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Lie Groups and Lie Algebras I"
+  description: "First half of a year-long graduate sequence on the foundations of Lie groups and Lie algebras."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/", added: "2026-12-27" }
+- id: mit-18-755
+  university: mit
+  code: "18.755"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Lie Groups"
+  description: "Lie groups studied with an emphasis on their links to differential geometry."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/", added: "2026-12-27" }
+- id: mit-18-755-2024
+  university: mit
+  code: "18.755"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Lie Groups and Lie Algebras II"
+  description: "Second half of a year-long graduate sequence on Lie groups and Lie algebras."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: S, url: "https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/", added: "2026-12-27" }
+- id: mit-18-757
+  university: mit
+  code: "18.757"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Representations of Lie Groups"
+  description: "Representation theory of compact and non-compact Lie groups at graduate level."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: F, url: "https://ocw.mit.edu/courses/18-757-representations-of-lie-groups-fall-2023/", added: "2026-12-27" }
+- id: mit-18-769
+  university: mit
+  code: "18.769"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Lie Theory: Tensor Categories"
+  description: "A detailed introduction to tensor categories and their use in representation theory."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-769-topics-in-lie-theory-tensor-categories-spring-2009/", added: "2026-12-27" }
+- id: mit-18-781
+  university: mit
+  code: "18.781"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Theory of Numbers"
+  description: "Elementary number theory: primes, congruences, quadratic reciprocity, Diophantine equations and more."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/", added: "2026-12-27" }
+- id: mit-18-782
+  university: mit
+  code: "18.782"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Arithmetic Geometry"
+  description: "Where number theory meets algebraic geometry: rational solutions of equations and the tools to study them."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/18-782-introduction-to-arithmetic-geometry-fall-2013/", added: "2026-12-27" }
+- id: mit-18-783
+  university: mit
+  code: "18.783"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Elliptic Curves"
+  description: "A computational introduction to elliptic curves and their role in number theory and cryptography."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: F, url: "https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/", added: "2026-12-27" }
+    - { year: 2021, term: S, url: "https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/", added: "2026-12-27" }
+- id: mit-18-785
+  university: mit
+  code: "18.785"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Number Theory I"
+  description: "First term of a graduate sequence covering algebraic and analytic number theory."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: F, url: "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/", added: "2026-12-27" }
+- id: mit-18-786
+  university: mit
+  code: "18.786"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Number Theory II: Class Field Theory"
+  description: "Second term of graduate number theory, devoted to class field theory."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/18-786-number-theory-ii-class-field-theory-spring-2016/", added: "2026-12-27" }
+- id: mit-18-786-2010
+  university: mit
+  code: "18.786"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Algebraic Number Theory"
+  description: "A first course in algebraic number theory: number fields, class groups, units and the splitting of primes."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/18-786-topics-in-algebraic-number-theory-spring-2010/", added: "2026-12-27" }
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-786-topics-in-algebraic-number-theory-spring-2006/", added: "2026-12-27" }
+- id: mit-18-s097
+  university: mit
+  code: "18.S097"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Applied Category Theory"
+  description: "How category theory can organize systems and ideas in science and engineering, with recorded lectures."
+  topics: [mathematics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: W, url: "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/", video: true, added: "2026-12-27" }
+- id: mit-18-s996
+  university: mit
+  code: "18.S996"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Category Theory for Scientists"
+  description: "Makes the case for category theory as a common language for building scientific models."
+  topics: [mathematics]
+  area: algebra
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/", added: "2026-12-27" }
+- id: mit-res-8-001
+  university: mit
+  code: "RES.8-001"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Applied Geometric Algebra"
+  description: "A reproduction of a physicist's original lecture notes on geometric algebra and its uses in physics."
+  topics: [mathematics, physics]
+  area: algebra
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/res-8-001-applied-geometric-algebra-spring-2009/", added: "2026-12-27" }
+- id: mit-18-100a
+  university: mit
+  code: "18.100A"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Real Analysis (18.100A)"
+  description: "Limits, continuity, derivatives, integrals and series, proved from the ground up."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/", video: true, added: "2026-12-27" }
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/", added: "2026-12-27" }
+- id: mit-18-100b
+  university: mit
+  code: "18.100B"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Real Analysis (18.100B)"
+  description: "Foundations of analysis set in metric spaces, with attention to learning how to write proofs."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: S, url: "https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-100b-analysis-i-fall-2010/", added: "2026-12-27" }
+- id: mit-18-100c
+  university: mit
+  code: "18.100C"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Real Analysis (18.100C)"
+  description: "Foundations of analysis, covering convergence, continuity, integration and limits of functions."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/18-100c-real-analysis-fall-2012/", added: "2026-12-27" }
+- id: mit-18-101
+  university: mit
+  code: "18.101"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Analysis II"
+  description: "Continues analysis into several variables, manifolds and differential forms."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/", added: "2026-12-27" }
+- id: mit-18-102
+  university: mit
+  code: "18.102"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Functional Analysis"
+  description: "Normed and Hilbert spaces, operators and Lebesgue integration, for problems in infinite dimensions."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: S, url: "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/", video: true, added: "2026-12-27" }
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2009/", added: "2026-12-27" }
+- id: mit-18-103
+  university: mit
+  code: "18.103"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Fourier Analysis"
+  description: "Lebesgue integration with uses in probability, then Fourier series and integrals."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/", added: "2026-12-27" }
+- id: mit-18-104
+  university: mit
+  code: "18.104"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Seminar in Analysis: Applications to Number Theory"
+  description: "A seminar where students present analysis topics connected to number theory."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-104-seminar-in-analysis-applications-to-number-theory-fall-2006/", added: "2026-12-27" }
+- id: mit-18-04
+  university: mit
+  code: "18.04"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Complex Variables with Applications"
+  description: "Functions of a complex variable, contour integrals and residues, applied to practical problems."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/", added: "2026-12-27" }
+    - { year: 1999, term: F, url: "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-fall-1999/", added: "2026-12-27" }
+- id: mit-18-112
+  university: mit
+  code: "18.112"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Functions of a Complex Variable"
+  description: "Calculus in one complex variable at an advanced undergraduate level, with a geometric flavour."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/18-112-functions-of-a-complex-variable-fall-2008/", added: "2026-12-27" }
+- id: mit-18-117
+  university: mit
+  code: "18.117"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Several Complex Variables"
+  description: "Harmonic theory on complex manifolds, including Hodge decomposition and related theorems."
+  topics: [mathematics]
+  area: analysis
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/18-117-topics-in-several-complex-variables-spring-2005/", added: "2026-12-27" }
+- id: mit-18-125
+  university: mit
+  code: "18.125"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Measure and Integration"
+  description: "Graduate-level Lebesgue integration with applications, including convolution and the Fourier transform."
+  topics: [mathematics]
+  area: analysis
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/", added: "2026-12-27" }
+- id: mit-18-156-2025
+  university: mit
+  code: "18.156"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Projection Theory"
+  description: "How sets behave when projected in different directions, from first questions to recent research."
+  topics: [mathematics]
+  area: analysis
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: S, url: "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/", video: true, added: "2026-12-27" }
+- id: mit-18-s190
+  university: mit
+  code: "18.S190"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Metric Spaces"
+  description: "A short introduction to metric spaces: open and closed sets, continuity, completeness and compactness."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: W, url: "https://ocw.mit.edu/courses/18-s190-introduction-to-metric-spaces-january-iap-2023/", video: true, added: "2026-12-27" }
+- id: mit-res-18-015
+  university: mit
+  code: "RES.18-015"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Fourier Analysis"
+  description: "Lecture notes introducing Fourier analysis, beginning with how Fourier series converge."
+  topics: [mathematics]
+  area: analysis
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: S, url: "https://ocw.mit.edu/courses/res-18-015-topics-in-fourier-analysis-spring-2024/", added: "2026-12-27" }
+- id: mit-18-900
+  university: mit
+  code: "18.900"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometry and Topology in the Plane"
+  description: "Hyperbolic geometry, billiards, loops and other ideas in geometry and topology that you can picture."
+  topics: [mathematics]
+  area: geometry
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/", added: "2026-12-27" }
+- id: mit-18-901
+  university: mit
+  code: "18.901"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Topology"
+  description: "Topological spaces, continuity, connectedness and compactness: the base for modern analysis and geometry."
+  topics: [mathematics]
+  area: geometry
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/", added: "2026-12-27" }
+- id: mit-18-904
+  university: mit
+  code: "18.904"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Seminar in Topology"
+  description: "Students learn about the fundamental group, homology and cohomology by giving the talks themselves."
+  topics: [mathematics]
+  area: geometry
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/", added: "2026-12-27" }
+- id: mit-18-905
+  university: mit
+  code: "18.905"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Topology I"
+  description: "Singular homology, CW complexes, cohomology and Poincare duality at graduate level."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/", added: "2026-12-27" }
+- id: mit-18-906
+  university: mit
+  code: "18.906"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Topology II"
+  description: "Homotopy theory, spectral sequences, characteristic classes and other tools of algebraic topology."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: S, url: "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/", added: "2026-12-27" }
+- id: mit-18-915
+  university: mit
+  code: "18.915"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Graduate Topology Seminar: Kan Seminar"
+  description: "A graduate seminar built on reading and presenting classic papers in algebraic topology."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/18-915-graduate-topology-seminar-kan-seminar-fall-2014/", added: "2026-12-27" }
+- id: mit-18-917
+  university: mit
+  code: "18.917"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Algebraic Topology: The Sullivan Conjecture"
+  description: "Develops the tools behind the proof of the Sullivan conjecture in algebraic topology."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/18-917-topics-in-algebraic-topology-the-sullivan-conjecture-fall-2007/", added: "2026-12-27" }
+- id: mit-18-950
+  university: mit
+  code: "18.950"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Differential Geometry"
+  description: "Curves and surfaces treated rigorously but concretely, with curvature as the central idea."
+  topics: [mathematics]
+  area: geometry
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/", added: "2026-12-27" }
+- id: mit-18-965
+  university: mit
+  code: "18.965"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometry of Manifolds I"
+  description: "Differentiable manifolds, vector fields, forms, de Rham theory and an introduction to Riemannian geometry."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/", added: "2026-12-27" }
+- id: mit-18-966
+  university: mit
+  code: "18.966"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometry of Manifolds II"
+  description: "A second graduate term on manifolds, centred on symplectic geometry with excursions into complex geometry."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/", added: "2026-12-27" }
+- id: mit-18-969
+  university: mit
+  code: "18.969"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Geometry: Dirac Geometry"
+  description: "An introduction to generalized geometry with special emphasis on Dirac structures."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-969-topics-in-geometry-dirac-geometry-fall-2006/", added: "2026-12-27" }
+- id: mit-18-969-2009
+  university: mit
+  code: "18.969"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Geometry: Mirror Symmetry"
+  description: "Explores mirror symmetry for students who know some symplectic and complex geometry."
+  topics: [mathematics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/", added: "2026-12-27" }
+- id: mit-18-994
+  university: mit
+  code: "18.994"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Seminar in Geometry"
+  description: "A student-led lecture seminar on minimal surfaces."
+  topics: [mathematics]
+  area: geometry
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/", added: "2026-12-27" }
+- id: mit-18-238
+  university: mit
+  code: "18.238"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometry and Quantum Field Theory"
+  description: "Presents the basic ideas of quantum field theory in a rigorous, mathematical way."
+  topics: [mathematics, physics]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/", added: "2026-12-27" }
+- id: mit-2-158j
+  university: mit
+  code: "2.158J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computational Geometry"
+  description: "Representing curves and surfaces by computer, including splines, offsets and intersections."
+  topics: [mathematics, engineering, computer-science]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/", added: "2026-12-27" }
+- id: mit-2-035
+  university: mit
+  code: "2.035"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Linear Algebra and the Calculus of Variations"
+  description: "Mathematical topics beyond the usual mechanical engineering curriculum, for graduate students."
+  topics: [mathematics, engineering]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/2-035-special-topics-in-mathematics-with-applications-linear-algebra-and-the-calculus-of-variations-spring-2007/", added: "2026-12-27" }
+- id: mit-4-540
+  university: mit
+  code: "4.540"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Shape Grammars I"
+  description: "Visual rules that turn simple shapes into complex patterns, and how designers use them."
+  topics: [mathematics, computer-science]
+  area: geometry
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: F, url: "https://ocw.mit.edu/courses/4-540-introduction-to-shape-grammars-i-fall-2018/", added: "2026-12-27" }
+- id: mit-18-200
+  university: mit
+  code: "18.200"
+  aliases: ["18.310", "MIT OpenCourseWare"]
+  title: "Principles of Discrete Applied Mathematics"
+  description: "Counting, probability, linear programming, number theory and coding, with their practical applications."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: S, url: "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/", video: true, added: "2026-12-27" }
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/18-310-principles-of-discrete-applied-mathematics-fall-2013/", added: "2026-12-27" }
+- id: mit-18-212
+  university: mit
+  code: "18.212"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Combinatorics"
+  description: "Using algebra to count: permutations, partitions, Young tableaux, graphs and trees."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: S, url: "https://ocw.mit.edu/courses/18-212-algebraic-combinatorics-spring-2019/", added: "2026-12-27" }
+- id: mit-18-218
+  university: mit
+  code: "18.218"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Combinatorics: Analysis of Boolean Functions"
+  description: "Fourier methods for Boolean functions, with uses in computer science and combinatorics."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: S, url: "https://ocw.mit.edu/courses/18-218-topics-in-combinatorics-analysis-of-boolean-functions-spring-2021/", added: "2026-12-27" }
+- id: mit-18-225
+  university: mit
+  code: "18.225"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Graph Theory and Additive Combinatorics"
+  description: "Graph theory and additive combinatorics, and the deep ideas that connect them."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: F, url: "https://ocw.mit.edu/courses/18-225-graph-theory-and-additive-combinatorics-fall-2023/", video: true, added: "2026-12-27" }
+- id: mit-18-226
+  university: mit
+  code: "18.226"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Probabilistic Methods in Combinatorics"
+  description: "How randomness can prove that combinatorial objects exist, at graduate level."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: F, url: "https://ocw.mit.edu/courses/18-226-probabilistic-methods-in-combinatorics-fall-2022/", video: true, added: "2026-12-27" }
+- id: mit-18-304
+  university: mit
+  code: "18.304"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Undergraduate Seminar in Discrete Mathematics"
+  description: "Students read and present topics in combinatorics and graph theory while practising communication."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-304-undergraduate-seminar-in-discrete-mathematics-spring-2015/", added: "2026-12-27" }
+- id: mit-18-314
+  university: mit
+  code: "18.314"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Combinatorial Analysis"
+  description: "Methods for counting problems: generating functions, recurrences, bijections and basic graph theory."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/", added: "2026-12-27" }
+- id: mit-18-315
+  university: mit
+  code: "18.315"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Combinatorial Theory: Hyperplane Arrangements"
+  description: "A graduate course on arrangements of hyperplanes and their combinatorics."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-315-combinatorial-theory-hyperplane-arrangements-fall-2004/", added: "2026-12-27" }
+- id: mit-18-315-2005
+  university: mit
+  code: "18.315"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Combinatorial Theory: Graph Theory and Enumeration"
+  description: "Partition identities, Young tableaux, spanning trees and other topics in modern combinatorics."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/18-315-combinatorial-theory-introduction-to-graph-theory-extremal-and-enumerative-combinatorics-spring-2005/", added: "2026-12-27" }
+- id: mit-18-318
+  university: mit
+  code: "18.318"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Algebraic Combinatorics"
+  description: "A sampler of algebraic combinatorics, including the matrix-tree theorem and uses of linear algebra."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-318-topics-in-algebraic-combinatorics-spring-2006/", added: "2026-12-27" }
+- id: mit-18-319
+  university: mit
+  code: "18.319"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometric Combinatorics"
+  description: "Discrete and computational geometry, including recent results and open problems."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/18-319-geometric-combinatorics-fall-2005/", added: "2026-12-27" }
+- id: mit-18-s66
+  university: mit
+  code: "18.S66"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Art of Counting"
+  description: "An approachable tour of enumerative combinatorics, the study of counting finite sets."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/18-s66-the-art-of-counting-spring-2003/", added: "2026-12-27" }
+- id: mit-18-s997
+  university: mit
+  code: "18.S997"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Polynomial Method"
+  description: "How polynomials have solved hard problems in combinatorics, and links to other fields."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/18-s997-the-polynomial-method-fall-2012/", added: "2026-12-27" }
+- id: mit-18-996a
+  university: mit
+  code: "18.996A"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Simplicity Theory"
+  description: "An advanced topics course in model theory, a branch of mathematical logic."
+  topics: [mathematics]
+  area: discrete
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-996a-simplicity-theory-spring-2004/", added: "2026-12-27" }
+- id: mit-24-118
+  university: mit
+  code: "24.118"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Paradox and Infinity"
+  description: "Infinity, paradoxes and Godel's theorem: the technical side of philosophy, made approachable."
+  topics: [mathematics]
+  area: discrete
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: S, url: "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/", added: "2026-12-27" }
+- id: mit-24-242
+  university: mit
+  code: "24.242"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Logic II"
+  description: "Computability theory followed by a close study of Godel's incompleteness theorem."
+  topics: [mathematics]
+  area: discrete
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/24-242-logic-ii-spring-2004/", added: "2026-12-27" }
+- id: mit-6-1200j
+  university: mit
+  code: "6.1200J"
+  aliases: ["6.042J", "MIT OpenCourseWare"]
+  title: "Mathematics for Computer Science"
+  description: "Discrete mathematics and proof techniques for computer science, including graphs, counting and probability."
+  topics: [mathematics, computer-science]
+  area: discrete
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: S, url: "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/", video: true, added: "2026-12-27" }
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/", video: true, added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2005/", added: "2026-12-27" }
+- id: mit-18-05
+  university: mit
+  code: "18.05"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Probability and Statistics"
+  description: "Elementary probability, Bayesian inference, hypothesis testing and confidence intervals, with applications."
+  topics: [mathematics]
+  area: probability
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: S, url: "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/", added: "2026-12-27" }
+- id: mit-18-600
+  university: mit
+  code: "18.600"
+  aliases: ["18.440", "MIT OpenCourseWare"]
+  title: "Probability and Random Variables"
+  description: "Distributions, expectation, independence and limit theorems: the core undergraduate probability course."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: F, url: "https://ocw.mit.edu/courses/18-600-probability-and-random-variables-fall-2019/", added: "2026-12-27" }
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/18-440-probability-and-random-variables-spring-2014/", added: "2026-12-27" }
+- id: mit-18-175
+  university: mit
+  code: "18.175"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Theory of Probability"
+  description: "Graduate probability: limit theorems, Levy processes, Brownian motion and martingales."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/", added: "2026-12-27" }
+- id: mit-18-177
+  university: mit
+  code: "18.177"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Universal Random Structures in 2D"
+  description: "Random objects in two dimensions, how they relate, and open problems about them."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/", added: "2026-12-27" }
+- id: mit-18-338j
+  university: mit
+  code: "18.338J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Infinite Random Matrix Theory"
+  description: "Tools for describing the behaviour of random matrices as they grow without limit."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/", added: "2026-12-27" }
+- id: mit-18-366
+  university: mit
+  code: "18.366"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Random Walks and Diffusion"
+  description: "The mathematics of random walks and diffusion, with applications such as polymers and turbulence."
+  topics: [mathematics, physics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/", added: "2026-12-27" }
+- id: mit-18-445
+  university: mit
+  code: "18.445"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Stochastic Processes"
+  description: "Markov chains, random walks, martingales and branching processes."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-445-introduction-to-stochastic-processes-spring-2015/", added: "2026-12-27" }
+- id: mit-18-465
+  university: mit
+  code: "18.465"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Statistics: Nonparametrics and Robustness"
+  description: "Statistical methods based on ranks and order, which make few assumptions about the data."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/18-465-topics-in-statistics-nonparametrics-and-robustness-spring-2005/", added: "2026-12-27" }
+- id: mit-18-465-2007
+  university: mit
+  code: "18.465"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Statistics: Statistical Learning Theory"
+  description: "Why methods such as boosting, support vector machines and neural networks generalize to new data."
+  topics: [mathematics, learning-theory]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/18-465-topics-in-statistics-statistical-learning-theory-spring-2007/", added: "2026-12-27" }
+- id: mit-18-650
+  university: mit
+  code: "18.650"
+  aliases: ["18.443", "MIT OpenCourseWare"]
+  title: "Statistics for Applications"
+  description: "Estimation, testing and regression, both as theory and as techniques used in science and industry."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/", video: true, added: "2026-12-27" }
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/", added: "2026-12-27" }
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/18-443-statistics-for-applications-fall-2006/", added: "2026-12-27" }
+- id: mit-18-655
+  university: mit
+  code: "18.655"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematical Statistics"
+  description: "Graduate statistical theory: decisions, estimation, testing and large-sample behaviour."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/", added: "2026-12-27" }
+- id: mit-18-657
+  university: mit
+  code: "18.657"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematics of Machine Learning"
+  description: "A mathematical look at machine learning: why its algorithms work and what can be proved."
+  topics: [mathematics, machine-learning, learning-theory]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/", added: "2026-12-27" }
+- id: mit-18-996
+  university: mit
+  code: "18.996"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Random Matrix Theory and Its Applications"
+  description: "The basics of random matrix theory, motivated by science and engineering problems."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-996-random-matrix-theory-and-its-applications-spring-2004/", added: "2026-12-27" }
+- id: mit-18-s096-2015
+  university: mit
+  code: "18.S096"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Mathematics of Data Science"
+  description: "A research-minded course on the theory behind algorithms for large data sets."
+  topics: [mathematics, math-for-ml, data-science]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/", added: "2026-12-27" }
+- id: mit-18-s997-2015
+  university: mit
+  code: "18.S997"
+  aliases: ["MIT OpenCourseWare"]
+  title: "High-Dimensional Statistics"
+  description: "Proof techniques for modern statistics when there are more variables than observations."
+  topics: [mathematics, learning-theory]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-s997-high-dimensional-statistics-spring-2015/", added: "2026-12-27" }
+- id: mit-1-017
+  university: mit
+  code: "1.017"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computing and Data Analysis for Environmental Applications"
+  description: "Probability and data analysis by computer, for interpreting laboratory and field measurements."
+  topics: [mathematics, engineering]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/1-017-computing-and-data-analysis-for-environmental-applications-fall-2003/", added: "2026-12-27" }
+- id: mit-1-151
+  university: mit
+  code: "1.151"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Probability and Statistics in Engineering"
+  description: "Probability, random processes, statistics and decision analysis for engineering risk."
+  topics: [mathematics, engineering]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/1-151-probability-and-statistics-in-engineering-spring-2005/", added: "2026-12-27" }
+- id: mit-11-220
+  university: mit
+  code: "11.220"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantitative Reasoning & Statistical Methods for Planners I"
+  description: "Statistics and quantitative reasoning for people who plan cities and communities."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/11-220-quantitative-reasoning-statistical-methods-for-planners-i-spring-2009/", added: "2026-12-27" }
+- id: mit-12-864
+  university: mit
+  code: "12.864"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Inference from Data and Models"
+  description: "Methods for drawing information from observations with the help of physical models."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/12-864-inference-from-data-and-models-spring-2005/", added: "2026-12-27" }
+- id: mit-12-990
+  university: mit
+  code: "12.990"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Prediction and Predictability in the Atmosphere and Oceans"
+  description: "What limits how well weather and ocean behaviour can be forecast."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/", added: "2026-12-27" }
+- id: mit-12-s990
+  university: mit
+  code: "12.S990"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantifying Uncertainty"
+  description: "Representing and updating uncertainty in models of natural systems."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/12-s990-quantifying-uncertainty-fall-2012/", added: "2026-12-27" }
+- id: mit-14-30
+  university: mit
+  code: "14.30"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Statistical Methods in Economics"
+  description: "Probability, sampling, estimation and testing for economists and other social scientists."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-methods-in-economics-spring-2009/", added: "2026-12-27" }
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-method-in-economics-spring-2006/", added: "2026-12-27" }
+- id: mit-14-310x
+  university: mit
+  code: "14.310x"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Data Analysis for Social Scientists"
+  description: "Statistics, experiments and modern data methods for social and economic questions."
+  topics: [mathematics, data-science]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/", video: true, added: "2026-12-27" }
+- id: mit-14-32
+  university: mit
+  code: "14.32"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Econometrics"
+  description: "Regression and its extensions for measuring economic relationships and evaluating programs."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/14-32-econometrics-spring-2007/", added: "2026-12-27" }
+- id: mit-14-381
+  university: mit
+  code: "14.381"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistical Method in Economics"
+  description: "Graduate statistical theory for economists: distributions, limit theorems and testing."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: F, url: "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/", added: "2026-12-27" }
+- id: mit-14-384
+  university: mit
+  code: "14.384"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Time Series Analysis"
+  description: "Models for data that unfold over time, as used in econometrics."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/14-384-time-series-analysis-fall-2013/", added: "2026-12-27" }
+- id: mit-14-385
+  university: mit
+  code: "14.385"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Econometric Analysis"
+  description: "Estimation theory for nonlinear economic models, including quantile regression and censored data."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/14-385-nonlinear-econometric-analysis-fall-2007/", added: "2026-12-27" }
+- id: mit-14-387
+  university: mit
+  code: "14.387"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Applied Econometrics: Mostly Harmless Big Data"
+  description: "Practical strategies for finding cause and effect in applied economics research."
+  topics: [mathematics, data-science]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/14-387-applied-econometrics-mostly-harmless-big-data-fall-2014/", added: "2026-12-27" }
+- id: mit-15-060
+  university: mit
+  code: "15.060"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Data, Models, and Decisions"
+  description: "How managers can structure decisions with data and models, from MIT's MBA program."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/", added: "2026-12-27" }
+- id: mit-15-070j
+  university: mit
+  code: "15.070J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Stochastic Processes"
+  description: "Martingales, large deviations, Brownian motion and stochastic calculus for graduate students."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/", added: "2026-12-27" }
+- id: mit-15-071
+  university: mit
+  code: "15.071"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Analytics Edge"
+  description: "Real cases that show how data and models give organizations an advantage."
+  topics: [mathematics, data-science, machine-learning]
+  area: probability
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2017, term: S, url: "https://ocw.mit.edu/courses/15-071-the-analytics-edge-spring-2017/", video: true, added: "2026-12-27" }
+- id: mit-15-072j
+  university: mit
+  code: "15.072J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Queues: Theory and Applications"
+  description: "The mathematics of waiting lines in communications, computers, manufacturing and services."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/15-072j-queues-theory-and-applications-spring-2006/", added: "2026-12-27" }
+- id: mit-15-075j
+  university: mit
+  code: "15.075J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistical Thinking and Data Analysis"
+  description: "An introduction to data analysis: sampling, estimation, testing, regression and variance."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/15-075j-statistical-thinking-and-data-analysis-fall-2011/", added: "2026-12-27" }
+- id: mit-15-097
+  university: mit
+  code: "15.097"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Prediction: Machine Learning and Statistics"
+  description: "Prediction from data, joining the viewpoints of machine learning and statistics."
+  topics: [mathematics, machine-learning]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/", added: "2026-12-27" }
+- id: mit-15-098
+  university: mit
+  code: "15.098"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Special Seminar in Applied Probability and Stochastic Processes"
+  description: "A doctoral seminar on current topics in applied probability, including statistical physics."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/15-098-special-seminar-in-applied-probability-and-stochastic-processes-spring-2006/", added: "2026-12-27" }
+- id: mit-15-348
+  university: mit
+  code: "15.348"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Doctoral Seminar in Research Methods II"
+  description: "Statistical methods commonly used in research on organizations and management."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/", added: "2026-12-27" }
+- id: mit-16-322
+  university: mit
+  code: "16.322"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Stochastic Estimation and Control"
+  description: "Estimating and controlling dynamic systems when signals and measurements are random."
+  topics: [mathematics, engineering]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/16-322-stochastic-estimation-and-control-fall-2004/", added: "2026-12-27" }
+- id: mit-17-871
+  university: mit
+  code: "17.871"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Political Science Laboratory"
+  description: "Quantitative research in political science, learned through surveys, voting and other real questions."
+  topics: [mathematics]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/17-871-political-science-laboratory-spring-2012/", added: "2026-12-27" }
+- id: mit-22-38
+  university: mit
+  code: "22.38"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Probability And Its Applications To Reliability, Quality Control, And Risk Assessment"
+  description: "Probability applied to reliability, quality control and assessing risk."
+  topics: [mathematics, engineering]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/22-38-probability-and-its-applications-to-reliability-quality-control-and-risk-assessment-fall-2005/", added: "2026-12-27" }
+- id: mit-6-041
+  university: mit
+  code: "6.041"
+  aliases: ["6.041SC", "6.431", "MIT OpenCourseWare"]
+  title: "Probabilistic Systems Analysis and Applied Probability"
+  description: "Modelling uncertainty: random variables, random processes and inference, with a self-study version."
+  topics: [mathematics, probabilistic-models]
+  area: probability
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/", video: true, added: "2026-12-27" }
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/", video: true, added: "2026-12-27" }
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-spring-2006/", added: "2026-12-27" }
+- id: mit-6-262
+  university: mit
+  code: "6.262"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Discrete Stochastic Processes"
+  description: "Random processes that change at discrete times, from Poisson processes to Markov chains."
+  topics: [mathematics, probabilistic-models]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/", video: true, added: "2026-12-27" }
+- id: mit-6-432
+  university: mit
+  code: "6.432"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Stochastic Processes, Detection, and Estimation"
+  description: "Detecting and estimating signals in noise, for communications, control and signal processing."
+  topics: [mathematics, engineering]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/6-432-stochastic-processes-detection-and-estimation-spring-2004/", added: "2026-12-27" }
+- id: mit-6-436j
+  university: mit
+  code: "6.436J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Fundamentals of Probability"
+  description: "A rigorous graduate foundation in probability, from sample spaces to random processes."
+  topics: [mathematics]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: F, url: "https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/", added: "2026-12-27" }
+- id: mit-9-916-a
+  university: mit
+  code: "9.916-A"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Probability and Causality in Human Cognition"
+  description: "How probability can describe human perception, reasoning, belief and learning."
+  topics: [mathematics, cognitive-science]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/9-916-a-probability-and-causality-in-human-cognition-spring-2003/", added: "2026-12-27" }
+- id: mit-esd-86
+  university: mit
+  code: "ESD.86"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Models, Data and Inference for Socio-Technical Systems"
+  description: "Building models from data to improve the design of complex technical and social systems."
+  topics: [mathematics, engineering]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/esd-86-models-data-and-inference-for-socio-technical-systems-spring-2007/", added: "2026-12-27" }
+- id: mit-res-6-012
+  university: mit
+  code: "RES.6-012"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Probability"
+  description: "A complete set of short videos on probability and the basics of statistical inference."
+  topics: [mathematics, probabilistic-models]
+  area: probability
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/", video: true, added: "2026-12-27" }
+- id: mit-res-9-0002
+  university: mit
+  code: "RES.9-0002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistics and Visualization for Data Analysis and Inference"
+  description: "A quick tour of data visualization and the statistics used in behavioural science."
+  topics: [mathematics, cognitive-science]
+  area: probability
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: W, url: "https://ocw.mit.edu/courses/res-9-0002-statistics-and-visualization-for-data-analysis-and-inference-january-iap-2009/", added: "2026-12-27" }
+- id: mit-18-433
+  university: mit
+  code: "18.433"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Combinatorial Optimization"
+  description: "Linear programming, network flows, matching and matroids, with approximation algorithms."
+  topics: [mathematics]
+  area: optimization
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/18-433-combinatorial-optimization-fall-2003/", added: "2026-12-27" }
+- id: mit-18-997
+  university: mit
+  code: "18.997"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Combinatorial Optimization"
+  description: "Advanced graduate topics in combinatorial optimization, beginning with matchings."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-997-topics-in-combinatorial-optimization-spring-2004/", added: "2026-12-27" }
+- id: mit-1-203j
+  university: mit
+  code: "1.203J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Logistical and Transportation Planning Methods"
+  description: "Operations research methods for planning transport networks and deliveries."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/1-203j-logistical-and-transportation-planning-methods-fall-2006/", added: "2026-12-27" }
+- id: mit-14-451
+  university: mit
+  code: "14.451"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Dynamic Optimization Methods with Applications"
+  description: "Dynamic programming and optimal control, as used in economics."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/14-451-dynamic-optimization-methods-with-applications-fall-2009/", added: "2026-12-27" }
+- id: mit-15-053
+  university: mit
+  code: "15.053"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Optimization Methods in Management Science"
+  description: "Linear, network and integer programming for practical management decisions."
+  topics: [mathematics]
+  area: optimization
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/", added: "2026-12-27" }
+- id: mit-15-053x
+  university: mit
+  code: "15.053x"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Optimization Methods in Business Analytics"
+  description: "Linear and nonlinear optimization for business problems, with hands-on work in Julia."
+  topics: [mathematics]
+  area: optimization
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: S, url: "https://ocw.mit.edu/courses/15-053x-optimization-methods-in-business-analytics-summer-2021/", video: true, added: "2026-12-27" }
+- id: mit-15-057
+  university: mit
+  code: "15.057"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Systems Optimization"
+  description: "A practical introduction to optimization for managers and engineers."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/15-057-systems-optimization-spring-2003/", added: "2026-12-27" }
+- id: mit-15-066j
+  university: mit
+  code: "15.066J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "System Optimization and Analysis for Manufacturing"
+  description: "Modelling, optimization and simulation to support decisions in manufacturing."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: U, url: "https://ocw.mit.edu/courses/15-066j-system-optimization-and-analysis-for-manufacturing-summer-2003/", added: "2026-12-27" }
+- id: mit-15-082j
+  university: mit
+  code: "15.082J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Network Optimization"
+  description: "Theory and practice of network flow problems, with uses in transport and beyond."
+  topics: [mathematics, algorithms]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/", added: "2026-12-27" }
+- id: mit-15-083j
+  university: mit
+  code: "15.083J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Integer Programming and Combinatorial Optimization"
+  description: "Formulating and solving problems whose answers must be whole numbers."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/", added: "2026-12-27" }
+- id: mit-15-084j
+  university: mit
+  code: "15.084J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Programming"
+  description: "Theory and methods for nonlinear optimization, including duality and interior-point methods."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/15-084j-nonlinear-programming-spring-2004/", video: true, added: "2026-12-27" }
+- id: mit-15-093j
+  university: mit
+  code: "15.093J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Optimization Methods"
+  description: "A graduate survey of linear, network, discrete, nonlinear and dynamic optimization."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/15-093j-optimization-methods-fall-2009/", added: "2026-12-27" }
+- id: mit-15-094j
+  university: mit
+  code: "15.094J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Systems Optimization: Models and Computation (SMA 5223)"
+  description: "Modelling large decision problems and solving them with modern optimization tools."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/15-094j-systems-optimization-models-and-computation-sma-5223-spring-2004/", added: "2026-12-27" }
+- id: mit-15-099
+  university: mit
+  code: "15.099"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Readings in Optimization"
+  description: "A research seminar on randomized methods in optimization."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/15-099-readings-in-optimization-fall-2003/", added: "2026-12-27" }
+- id: mit-15-761
+  university: mit
+  code: "15.761"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Operations Management"
+  description: "Tools for designing and improving how organizations make and deliver products and services."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/", added: "2026-12-27" }
+- id: mit-16-881
+  university: mit
+  code: "16.881"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Robust System Design"
+  description: "Designing products that perform well despite variation in how they are made and used."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 1998, term: U, url: "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/", added: "2026-12-27" }
+- id: mit-2-830j
+  university: mit
+  code: "2.830J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Control of Manufacturing Processes (SMA 6303)"
+  description: "Statistical modelling, experiments and control for better manufacturing processes."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/", video: true, added: "2026-12-27" }
+- id: mit-2-852
+  university: mit
+  code: "2.852"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Manufacturing Systems Analysis"
+  description: "Models of production lines and flexible factories, and how to measure their performance."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/2-852-manufacturing-systems-analysis-spring-2010/", added: "2026-12-27" }
+- id: mit-2-854
+  university: mit
+  code: "2.854"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Manufacturing Systems"
+  description: "Analysing factories through material flow, inventory, queues and probability."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/", added: "2026-12-27" }
+- id: mit-6-079
+  university: mit
+  code: "6.079"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Convex Optimization"
+  description: "Recognizing, modelling and solving convex optimization problems from engineering."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/6-079-introduction-to-convex-optimization-fall-2009/", added: "2026-12-27" }
+- id: mit-6-231
+  university: mit
+  code: "6.231"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Dynamic Programming and Stochastic Control"
+  description: "Making decisions step by step under uncertainty, over finite and infinite horizons."
+  topics: [mathematics, reinforcement-learning]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/6-231-dynamic-programming-and-stochastic-control-fall-2015/", added: "2026-12-27" }
+- id: mit-6-251j
+  university: mit
+  code: "6.251J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Mathematical Programming"
+  description: "Linear optimization and its extensions: geometry, algorithms and practical problems."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/6-251j-introduction-to-mathematical-programming-fall-2009/", added: "2026-12-27" }
+- id: mit-6-253
+  university: mit
+  code: "6.253"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Convex Analysis and Optimization"
+  description: "Convexity, duality and algorithms for continuous optimization."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/", added: "2026-12-27" }
+- id: mit-6-7220j
+  university: mit
+  code: "6.7220J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nonlinear Optimization"
+  description: "Unified theory and algorithms for nonlinear optimization, from gradient methods to constraints."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: S, url: "https://ocw.mit.edu/courses/6-7220j-nonlinear-optimization-spring-2025/", added: "2026-12-27" }
+- id: mit-6-972
+  university: mit
+  code: "6.972"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algebraic Techniques and Semidefinite Optimization"
+  description: "Optimization with polynomial equations and inequalities, and its link to semidefinite programming."
+  topics: [mathematics]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/6-972-algebraic-techniques-and-semidefinite-optimization-spring-2006/", added: "2026-12-27" }
+- id: mit-esd-70j
+  university: mit
+  code: "ESD.70J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Engineering Economy Module"
+  description: "Spreadsheet modelling skills for engineering design decisions."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/esd-70j-engineering-economy-module-fall-2009/", added: "2026-12-27" }
+- id: mit-esd-72
+  university: mit
+  code: "ESD.72"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Engineering Risk-Benefit Analysis"
+  description: "Weighing risks and benefits with probabilistic risk assessment, decision analysis and cost-benefit methods."
+  topics: [mathematics, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/esd-72-engineering-risk-benefit-analysis-spring-2007/", added: "2026-12-27" }
+- id: mit-18-085
+  university: mit
+  code: "18.085"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computational Science and Engineering I"
+  description: "Linear algebra, differential equations and numerical methods as a toolbox for science and engineering."
+  topics: [mathematics, engineering]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: U, url: "https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-summer-2020/", added: "2026-12-27" }
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/", video: true, added: "2026-12-27" }
+- id: mit-18-086
+  university: mit
+  code: "18.086"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematical Methods for Engineers II"
+  description: "Continues 18.085 with numerical methods, initial-value problems, network flows and optimization."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/", video: true, added: "2026-12-27" }
+- id: mit-18-330
+  university: mit
+  code: "18.330"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Numerical Analysis"
+  description: "How to solve mathematical problems efficiently by computer, from root finding to integration."
+  topics: [mathematics]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/", added: "2026-12-27" }
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2004/", added: "2026-12-27" }
+- id: mit-18-335j
+  university: mit
+  code: "18.335J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Numerical Methods"
+  description: "Accuracy and speed in numerical algorithms, with a focus on large matrix problems."
+  topics: [mathematics]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: S, url: "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/", added: "2026-12-27" }
+- id: mit-18-336
+  university: mit
+  code: "18.336"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Numerical Methods for Partial Differential Equations"
+  description: "A graduate introduction to solving partial differential equations numerically."
+  topics: [mathematics]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/18-336-numerical-methods-for-partial-differential-equations-spring-2009/", added: "2026-12-27" }
+- id: mit-18-337j
+  university: mit
+  code: "18.337J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Parallel Computing"
+  description: "Hands-on parallel computing: what modern supercomputers can and cannot do."
+  topics: [mathematics, computer-science]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/18-337j-parallel-computing-fall-2011/", added: "2026-12-27" }
+- id: mit-18-327
+  university: mit
+  code: "18.327"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Wavelets, Filter Banks and Applications"
+  description: "Wavelets and filter banks for representing signals, and where they are used."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/18-327-wavelets-filter-banks-and-applications-spring-2003/", added: "2026-12-27" }
+- id: mit-18-s191
+  university: mit
+  code: "18.S191"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Computational Thinking"
+  description: "Computational thinking for real problems with the Julia language, joining mathematics and computer science."
+  topics: [mathematics, programming, data-science]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: F, url: "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2022/", video: true, added: "2026-12-27" }
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/", video: true, added: "2026-12-27" }
+- id: mit-18-s190-2020
+  university: mit
+  code: "18.S190"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computational Thinking with Julia: Modeling COVID-19"
+  description: "A half-term introduction to computational thinking and Julia, built around modelling the pandemic."
+  topics: [mathematics, programming, data-science]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: S, url: "https://ocw.mit.edu/courses/18-s190-introduction-to-computational-thinking-with-julia-with-applications-to-modeling-the-covid-19-pandemic-spring-2020/", video: true, added: "2026-12-27" }
+- id: mit-18-s997-2011
+  university: mit
+  code: "18.S997"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction To MATLAB Programming"
+  description: "First steps in programming, using MATLAB."
+  topics: [mathematics, programming]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/", video: true, added: "2026-12-27" }
+- id: mit-res-18-002
+  university: mit
+  code: "RES.18-002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to MATLAB"
+  description: "A short beginner course in MATLAB programming from MIT's January term."
+  topics: [mathematics, programming]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/", added: "2026-12-27" }
+- id: mit-10-34
+  university: mit
+  code: "10.34"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Numerical Methods Applied to Chemical Engineering"
+  description: "Numerical methods for heat transfer, fluids, reactions and other chemical engineering problems."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/", video: true, added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2005/", added: "2026-12-27" }
+- id: mit-12-950
+  university: mit
+  code: "12.950"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Atmospheric and Oceanic Modeling"
+  description: "The numerical methods inside computer models of the atmosphere and ocean."
+  topics: [mathematics]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/12-950-atmospheric-and-oceanic-modeling-spring-2004/", added: "2026-12-27" }
+- id: mit-16-920j
+  university: mit
+  code: "16.920J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Numerical Methods for Partial Differential Equations"
+  description: "Modern numerical techniques for the differential and integral equations of engineering."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/16-920j-numerical-methods-for-partial-differential-equations-sma-5212-spring-2003/", added: "2026-12-27" }
+- id: mit-2-086
+  university: mit
+  code: "2.086"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Numerical Computation for Mechanical Engineers"
+  description: "Programming, linear algebra, probability and numerical methods for mechanical engineers."
+  topics: [mathematics, engineering, programming]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/", added: "2026-12-27" }
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-spring-2013/", added: "2026-12-27" }
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2012/", added: "2026-12-27" }
+- id: mit-2-092
+  university: mit
+  code: "2.092"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Finite Element Analysis of Solids and Fluids I"
+  description: "Finite element analysis of solids, structures, fluids and heat transfer."
+  topics: [mathematics, engineering]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/", added: "2026-12-27" }
+- id: mit-2-094
+  university: mit
+  code: "2.094"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Finite Element Analysis of Solids and Fluids II"
+  description: "Finite element theory and methods for linear and nonlinear problems, at graduate level."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/2-094-finite-element-analysis-of-solids-and-fluids-ii-spring-2011/", added: "2026-12-27" }
+- id: mit-2-29
+  university: mit
+  code: "2.29"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Numerical Fluid Mechanics"
+  description: "Numerical methods for fluid flow, from linear systems to the Navier-Stokes equations."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/", added: "2026-12-27" }
+- id: mit-2-29-2003
+  university: mit
+  code: "2.29"
+  aliases: ["13.024", "MIT OpenCourseWare"]
+  title: "Numerical Marine Hydrodynamics"
+  description: "Numerical methods applied to water flow, waves and ship problems."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/2-29-numerical-marine-hydrodynamics-13-024-spring-2003/", added: "2026-12-27" }
+- id: mit-2-993j
+  university: mit
+  code: "2.993J"
+  aliases: ["13.002J", "MIT OpenCourseWare"]
+  title: "Introduction to Numerical Analysis for Engineering"
+  description: "How to formulate engineering problems for a computer and solve them numerically."
+  topics: [mathematics, engineering]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/2-993j-introduction-to-numerical-analysis-for-engineering-13-002j-spring-2005/", added: "2026-12-27" }
+- id: mit-22-15
+  university: mit
+  code: "22.15"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Essential Numerical Methods"
+  description: "A half-term introduction to computational methods for nuclear and other physical problems."
+  topics: [mathematics, engineering]
+  area: computing
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/", added: "2026-12-27" }
+- id: mit-3-016
+  university: mit
+  code: "3.016"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematics for Materials Scientists and Engineers"
+  description: "The mathematics behind the structure, energy and behaviour of materials."
+  topics: [mathematics, materials]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/3-016-mathematics-for-materials-scientists-and-engineers-fall-2005/", added: "2026-12-27" }
+- id: mit-3-021j
+  university: mit
+  code: "3.021J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Modeling and Simulation"
+  description: "Simulating materials and systems at continuum, atomic and quantum scales."
+  topics: [mathematics, materials]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/", video: true, added: "2026-12-27" }
+- id: mit-res-3-004
+  university: mit
+  code: "RES.3-004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Visualizing Materials Science"
+  description: "Student-made tutorial videos that visualize materials science topics with Mathematica."
+  topics: [mathematics, materials]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2017, term: F, url: "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/", added: "2026-12-27" }
+- id: mit-6-0002
+  university: mit
+  code: "6.0002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Computational Thinking and Data Science"
+  description: "Using Python to model problems, simulate randomness and make sense of data."
+  topics: [mathematics, programming, data-science]
+  area: computing
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/", video: true, added: "2026-12-27" }
+- id: mit-res-9-008
+  university: mit
+  code: "RES.9-008"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Brain and Cognitive Sciences Computational Tutorial Series"
+  description: "Tutorials by MIT researchers on computational methods for brain and cognitive science."
+  topics: [mathematics, neuroscience, cognitive-science]
+  area: computing
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: F, url: "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/", video: true, added: "2026-12-27" }
+- id: mit-18-404j
+  university: mit
+  code: "18.404J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Theory of Computation"
+  description: "What computers can and cannot do: automata, undecidable problems and complexity."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/", video: true, added: "2026-12-27" }
+- id: mit-18-405j
+  university: mit
+  code: "18.405J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Complexity Theory"
+  description: "Graduate topics in computational complexity, including randomness, parallelism and circuits."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/18-405j-advanced-complexity-theory-spring-2016/", added: "2026-12-27" }
+- id: mit-18-408
+  university: mit
+  code: "18.408"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Topics in Theoretical Computer Science: Probabilistically Checkable Proofs"
+  description: "The theory of proofs that can be checked by reading only a few places, and what follows from it."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: F, url: "https://ocw.mit.edu/courses/18-408-topics-in-theoretical-computer-science-probabilistically-checkable-proofs-fall-2022/", added: "2026-12-27" }
+- id: mit-18-409
+  university: mit
+  code: "18.409"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algorithmic Aspects of Machine Learning"
+  description: "Machine learning algorithms with provable guarantees, and when such guarantees are possible."
+  topics: [mathematics, machine-learning, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/18-409-algorithmic-aspects-of-machine-learning-spring-2015/", added: "2026-12-27" }
+- id: mit-18-409-2002
+  university: mit
+  code: "18.409"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Behavior of Algorithms"
+  description: "Rigorous ways to explain how algorithms typically behave in practice."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: S, url: "https://ocw.mit.edu/courses/18-409-behavior-of-algorithms-spring-2002/", added: "2026-12-27" }
+- id: mit-18-409-2009
+  university: mit
+  code: "18.409"
+  aliases: ["MIT OpenCourseWare"]
+  title: "An Algorithmist's Toolkit"
+  description: "A collection of geometric techniques that serve across modern algorithm design."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/18-409-topics-in-theoretical-computer-science-an-algorithmists-toolkit-fall-2009/", added: "2026-12-27" }
+- id: mit-18-413
+  university: mit
+  code: "18.413"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Error-Correcting Codes Laboratory"
+  description: "Building and testing modern error-correcting codes and the iterative methods that decode them."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/18-413-error-correcting-codes-laboratory-spring-2004/", added: "2026-12-27" }
+- id: mit-18-417
+  university: mit
+  code: "18.417"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Computational Molecular Biology"
+  description: "Algorithms for studying the cell at a molecular level, such as sequence alignment."
+  topics: [mathematics, biology, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/18-417-introduction-to-computational-molecular-biology-fall-2004/", added: "2026-12-27" }
+- id: mit-18-996-2002
+  university: mit
+  code: "18.996"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Internet Research Problems"
+  description: "Open research problems about the internet, such as routing and communication protocols."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: S, url: "https://ocw.mit.edu/courses/18-996-topics-in-theoretical-computer-science-internet-research-problems-spring-2002/", added: "2026-12-27" }
+- id: mit-6-001
+  university: mit
+  code: "6.001"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Structure and Interpretation of Computer Programs"
+  description: "A classic introduction to the principles of computation and program design."
+  topics: [mathematics, computer-science, programming]
+  area: algorithms
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/", video: true, added: "2026-12-27" }
+- id: mit-6-004
+  university: mit
+  code: "6.004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computation Structures"
+  description: "How digital systems are built, from transistors and logic gates up to processors."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/", added: "2026-12-27" }
+- id: mit-6-045j
+  university: mit
+  code: "6.045J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Automata, Computability, and Complexity"
+  description: "The big ideas of theoretical computer science, from finite automata and Turing machines onward."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/", added: "2026-12-27" }
+- id: mit-6-046j
+  university: mit
+  code: "6.046J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Design and Analysis of Algorithms"
+  description: "Designing efficient algorithms: divide and conquer, dynamic programming, greedy and graph methods."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/", video: true, added: "2026-12-27" }
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/", added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-046j-introduction-to-algorithms-sma-5503-fall-2005/", video: true, added: "2026-12-27" }
+- id: mit-6-080
+  university: mit
+  code: "6.080"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Great Ideas in Theoretical Computer Science"
+  description: "Theoretical computer science as a set of tools for understanding complex systems."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/6-080-great-ideas-in-theoretical-computer-science-spring-2008/", added: "2026-12-27" }
+- id: mit-6-844
+  university: mit
+  code: "6.844"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computability Theory of and with Scheme"
+  description: "Computability and the logic of programs, explored through the language Scheme."
+  topics: [mathematics, computer-science, programming]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/6-844-computability-theory-of-and-with-scheme-spring-2003/", added: "2026-12-27" }
+- id: mit-6-849
+  university: mit
+  code: "6.849"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Geometric Folding Algorithms: Linkages, Origami, Polyhedra"
+  description: "Algorithms for folding paper, linkages and polyhedra, from origami to robotics."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/6-849-geometric-folding-algorithms-linkages-origami-polyhedra-fall-2012/", video: true, added: "2026-12-27" }
+- id: mit-6-852j
+  university: mit
+  code: "6.852J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Distributed Algorithms"
+  description: "Algorithms that run on many processors with no central controller."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/", added: "2026-12-27" }
+- id: mit-6-854j
+  university: mit
+  code: "6.854J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Algorithms"
+  description: "A first-year graduate course in advanced algorithm design and analysis."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/", added: "2026-12-27" }
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2005/", added: "2026-12-27" }
+- id: mit-6-856j
+  university: mit
+  code: "6.856J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Randomized Algorithms"
+  description: "How random choices can make algorithms simpler and faster."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: F, url: "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/", added: "2026-12-27" }
+- id: mit-6-867
+  university: mit
+  code: "6.867"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Machine Learning"
+  description: "A graduate overview of machine learning, starting with classification and linear regression."
+  topics: [mathematics, machine-learning]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/", added: "2026-12-27" }
+- id: mit-6-876j
+  university: mit
+  code: "6.876J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Advanced Topics in Cryptography"
+  description: "Interactive and zero-knowledge proofs, secure protocols and other advanced cryptography."
+  topics: [mathematics, computer-science]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/", added: "2026-12-27" }
+- id: mit-6-890
+  university: mit
+  code: "6.890"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Algorithmic Lower Bounds: Fun with Hardness Proofs"
+  description: "A practical guide to proving that problems are hard, using games and puzzles as examples."
+  topics: [mathematics, algorithms]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/", video: true, added: "2026-12-27" }
+- id: mit-9-520-a
+  university: mit
+  code: "9.520-A"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Networks for Learning: Regression and Classification"
+  description: "Learning from examples through regularization and the theory of statistical learning."
+  topics: [mathematics, learning-theory, machine-learning]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2001, term: S, url: "https://ocw.mit.edu/courses/9-520-a-networks-for-learning-regression-and-classification-spring-2001/", added: "2026-12-27" }
+- id: mit-mas-962
+  university: mit
+  code: "MAS.962"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computational Semantics"
+  description: "How words get their meanings, and how machines can represent and use them."
+  topics: [mathematics, nlp]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: F, url: "https://ocw.mit.edu/courses/mas-962-special-topics-in-media-technology-computational-semantics-fall-2002/", added: "2026-12-27" }
+- id: mit-mas-961
+  university: mit
+  code: "MAS.961"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Networks, Complexity and Its Applications"
+  description: "Using networks to understand complex systems in society, economics and beyond."
+  topics: [mathematics, data-science]
+  area: algorithms
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/mas-961-networks-complexity-and-its-applications-spring-2011/", added: "2026-12-27" }
+- id: mit-18-325
+  university: mit
+  code: "18.325"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Waves and Imaging"
+  description: "The mathematics of forming images from waves, as in seismology, radar and tomography."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/18-325-topics-in-applied-mathematics-waves-and-imaging-fall-2015/", added: "2026-12-27" }
+- id: mit-18-357
+  university: mit
+  code: "18.357"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Interfacial Phenomena"
+  description: "Fluid flows shaped by surface tension, from curvature pressure to Marangoni stresses."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/18-357-interfacial-phenomena-fall-2010/", added: "2026-12-27" }
+- id: mit-18-369
+  university: mit
+  code: "18.369"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematical Methods in Nanophotonics"
+  description: "The mathematics of light in materials structured at the scale of its wavelength."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/", added: "2026-12-27" }
+- id: mit-18-435j
+  university: mit
+  code: "18.435J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantum Computation"
+  description: "Theory and practice of quantum computation, including Shor's and Grover's algorithms."
+  topics: [mathematics, physics, computer-science]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/", added: "2026-12-27" }
+- id: mit-18-642
+  university: mit
+  code: "18.642"
+  aliases: ["18.S096", "MIT OpenCourseWare"]
+  title: "Topics in Mathematics with Applications in Finance"
+  description: "Mathematical ideas used in finance, paired with talks from industry practitioners."
+  topics: [mathematics]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: F, url: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/", video: true, added: "2026-12-27" }
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/", video: true, added: "2026-12-27" }
+- id: mit-15-450
+  university: mit
+  code: "15.450"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Analytics of Finance"
+  description: "Quantitative methods for finance: econometrics, simulation, optimization and stochastic calculus."
+  topics: [mathematics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/", added: "2026-12-27" }
+- id: mit-12-009j
+  university: mit
+  code: "12.009J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Theoretical Environmental Analysis"
+  description: "Theoretical models that link physical and biological processes in the environment, past and present."
+  topics: [mathematics]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/12-009j-theoretical-environmental-analysis-spring-2015/", added: "2026-12-27" }
+- id: mit-2-003
+  university: mit
+  code: "2.003"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Modeling Dynamics and Control I"
+  description: "Modelling and controlling mechanical and electrical systems, the first of two terms."
+  topics: [mathematics, engineering]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/2-003-modeling-dynamics-and-control-i-spring-2005/", added: "2026-12-27" }
+- id: mit-2-003j
+  university: mit
+  code: "2.003J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Dynamics and Control I"
+  description: "Motion, forces and vibration in mechanical systems, for mechanical engineers."
+  topics: [mathematics, engineering]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/", video: true, added: "2026-12-27" }
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-spring-2007/", added: "2026-12-27" }
+- id: mit-2-004
+  university: mit
+  code: "2.004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Dynamics and Control II"
+  description: "Modelling dynamic systems and designing feedback controllers for them."
+  topics: [mathematics, engineering]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/", added: "2026-12-27" }
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/2-004-systems-modeling-and-control-ii-fall-2007/", added: "2026-12-27" }
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/", added: "2026-12-27" }
+- id: mit-2-017j
+  university: mit
+  code: "2.017J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Design of Electromechanical Robotic Systems"
+  description: "Team projects to design, build and test robots that work in the field."
+  topics: [mathematics, engineering]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/2-017j-design-of-electromechanical-robotic-systems-fall-2009/", added: "2026-12-27" }
+- id: mit-2-161
+  university: mit
+  code: "2.161"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Signal Processing: Continuous and Discrete"
+  description: "Theory for processing experimental signals, including spectra, filters and system identification."
+  topics: [mathematics, engineering]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/", added: "2026-12-27" }
+- id: mit-5-72
+  university: mit
+  code: "5.72"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Non-Equilibrium Statistical Mechanics"
+  description: "Principles and methods for systems away from equilibrium, including stochastic processes."
+  topics: [mathematics, physics, materials]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/5-72-non-equilibrium-statistical-mechanics-spring-2012/", added: "2026-12-27" }
+- id: mit-6-050j
+  university: mit
+  code: "6.050J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Information and Entropy"
+  description: "The limits of communication and computation, with information seen as something physical."
+  topics: [mathematics, computer-science]
+  area: applied
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/", added: "2026-12-27" }
+- id: mit-6-071j
+  university: mit
+  code: "6.071J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Electronics, Signals, and Measurement"
+  description: "A hands-on introduction to electronics, with a focus on signals and measurement."
+  topics: [mathematics, engineering]
+  area: applied
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/", added: "2026-12-27" }
+- id: mit-6-241j
+  university: mit
+  code: "6.241J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Dynamic Systems and Control"
+  description: "How dynamic systems respond to inputs, and how to analyse and control them."
+  topics: [mathematics, engineering]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/", added: "2026-12-27" }
+- id: mit-6-341
+  university: mit
+  code: "6.341"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Discrete-Time Signal Processing"
+  description: "Representing, analysing and designing discrete-time signals and systems."
+  topics: [mathematics, engineering]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/", added: "2026-12-27" }
+- id: mit-6-435
+  university: mit
+  code: "6.435"
+  aliases: ["MIT OpenCourseWare"]
+  title: "System Identification"
+  description: "Building mathematical models of systems from observations of how they behave."
+  topics: [mathematics, engineering]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/6-435-system-identification-spring-2005/", added: "2026-12-27" }
+- id: mit-6-441
+  university: mit
+  code: "6.441"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Information Theory"
+  description: "The mathematics of information: entropy, compression and reliable communication."
+  topics: [mathematics, computer-science]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/", added: "2026-12-27" }
+- id: mit-6-632
+  university: mit
+  code: "6.632"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Electromagnetic Wave Theory"
+  description: "Electromagnetic waves at graduate level, with stress on mathematical methods."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/6-632-electromagnetic-wave-theory-spring-2003/", added: "2026-12-27" }
+- id: mit-6-845
+  university: mit
+  code: "6.845"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantum Complexity Theory"
+  description: "What quantum computers can and cannot do efficiently."
+  topics: [mathematics, computer-science, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/6-845-quantum-complexity-theory-fall-2010/", added: "2026-12-27" }
+- id: mit-6-884
+  university: mit
+  code: "6.884"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Complex Digital Systems"
+  description: "Project-based design of large digital chips with high-level tools."
+  topics: [mathematics, engineering]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/", added: "2026-12-27" }
+- id: mit-8-08
+  university: mit
+  code: "8.08"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistical Physics II"
+  description: "Probability distributions and thermodynamics of classical and quantum systems."
+  topics: [mathematics, physics]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/8-08-statistical-physics-ii-spring-2005/", added: "2026-12-27" }
+- id: mit-8-333
+  university: mit
+  code: "8.333"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistical Mechanics I: Statistical Mechanics of Particles"
+  description: "First graduate term of statistical mechanics, from thermodynamics and probability to particles."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/", video: true, added: "2026-12-27" }
+- id: mit-8-334
+  university: mit
+  code: "8.334"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Statistical Mechanics II: Statistical Physics of Fields"
+  description: "Second graduate term of statistical mechanics, moving from particles to fields."
+  topics: [mathematics, physics]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/8-334-statistical-mechanics-ii-statistical-physics-of-fields-spring-2014/", video: true, added: "2026-12-27" }
+- id: mit-8-370x
+  university: mit
+  code: "8.370x"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantum Information Science I"
+  description: "A three-part introduction to the theory and practice of quantum computation."
+  topics: [mathematics, physics, computer-science]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/", added: "2026-12-27" }
+- id: mit-8-371x
+  university: mit
+  code: "8.371x"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantum Information Science II"
+  description: "Advanced quantum computation, including quantum error correction and efficient computation."
+  topics: [mathematics, physics, computer-science]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/8-371x-quantum-information-science-ii-spring-2018/", added: "2026-12-27" }
+- id: mit-mas-865j
+  university: mit
+  code: "MAS.865J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Quantum Information Science"
+  description: "An advanced graduate course on quantum computation and information."
+  topics: [mathematics, physics, computer-science]
+  area: applied
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/mas-865j-quantum-information-science-spring-2006/", added: "2026-12-27" }
+- id: mit-res-6-002
+  university: mit
+  code: "RES.6-002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Electromagnetic Field Theory: A Problem Solving Approach"
+  description: "A free textbook on electromagnetic fields, starting from the force on a point charge."
+  topics: [mathematics, physics]
+  area: applied
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/res-6-002-electromagnetic-field-theory-a-problem-solving-approach-spring-2008/", added: "2026-12-27" }
+- id: mit-res-8-010
+  university: mit
+  code: "RES.8-010"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Statistical Physics"
+  description: "The ideas and formal tools at the foundation of statistical physics."
+  topics: [mathematics, physics]
+  area: applied
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: U, url: "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/", added: "2026-12-27" }
+- id: mit-18-091
+  university: mit
+  code: "18.091"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematical Exposition"
+  description: "How to write and speak about mathematics clearly."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/18-091-mathematical-exposition-spring-2005/", added: "2026-12-27" }
+- id: mit-18-098
+  university: mit
+  code: "18.098"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Street-Fighting Mathematics"
+  description: "The art of educated guessing: finding answers without a proof or an exact calculation."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: W, url: "https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/", added: "2026-12-27" }
+- id: mit-18-821
+  university: mit
+  code: "18.821"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Project Laboratory in Mathematics"
+  description: "Teams investigate puzzling mathematical questions to learn what research feels like."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/", video: true, added: "2026-12-27" }
+- id: mit-18-a34
+  university: mit
+  code: "18.A34"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Mathematical Problem Solving (Putnam Seminar)"
+  description: "A problem-solving seminar that prepares undergraduates for the Putnam Competition."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: F, url: "https://ocw.mit.edu/courses/18-a34-mathematical-problem-solving-putnam-seminar-fall-2018/", added: "2026-12-27" }
+- id: mit-res-18-004
+  university: mit
+  code: "RES.18-004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Torch or The Firehose: A Guide to Section Teaching"
+  description: "A guide to teaching small mathematics classes, by MIT professor Arthur Mattuck."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/res-18-004-the-torch-or-the-firehose-a-guide-to-section-teaching-spring-2009/", added: "2026-12-27" }
+- id: mit-5-95j
+  university: mit
+  code: "5.95J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Teaching College-Level Science and Engineering"
+  description: "A seminar on teaching science and engineering at college level."
+  topics: [mathematics]
+  area: explore
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/5-95j-teaching-college-level-science-and-engineering-fall-2015/", video: true, added: "2026-12-27" }
+- id: mit-6-055j
+  university: mit
+  code: "6.055J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Art of Approximation in Science and Engineering"
+  description: "Simple reasoning tools for complex problems, such as dimensional analysis and scaling."
+  topics: [mathematics, engineering]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/6-055j-the-art-of-approximation-in-science-and-engineering-spring-2008/", added: "2026-12-27" }
+- id: mit-res-6-011
+  university: mit
+  code: "RES.6-011"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Art of Insight in Science and Engineering: Mastering Complexity"
+  description: "A free book on using insight, rather than precision, to master complexity."
+  topics: [mathematics, engineering]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/res-6-011-the-art-of-insight-in-science-and-engineering-mastering-complexity-fall-2014/", added: "2026-12-27" }
+- id: mit-es-113
+  university: mit
+  code: "ES.113"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Ancient Greek Philosophy and Mathematics"
+  description: "How ancient Greek ideas of proof, number and reason joined philosophy and mathematics."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/", added: "2026-12-27" }
+- id: mit-es-268
+  university: mit
+  code: "ES.268"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Mathematics in Toys and Games"
+  description: "The strategies and mathematics behind popular games, toys and puzzles."
+  topics: [mathematics]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/es-268-the-mathematics-in-toys-and-games-spring-2010/", added: "2026-12-27" }
+- id: mit-15-s50
+  university: mit
+  code: "15.S50"
+  aliases: ["MIT OpenCourseWare"]
+  title: "How to Win at Texas Hold'em Poker"
+  description: "The poker and mathematical ideas needed to play Texas Hold'em at a professional level."
+  topics: [mathematics]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: W, url: "https://ocw.mit.edu/courses/15-s50-how-to-win-at-texas-holdem-poker-january-iap-2016/", video: true, added: "2026-12-27" }
+- id: mit-15-s50-2015
+  university: mit
+  code: "15.S50"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Poker Theory and Analytics"
+  description: "Poker theory and what its analysis can teach about investing and trading."
+  topics: [mathematics]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: W, url: "https://ocw.mit.edu/courses/15-s50-poker-theory-and-analytics-january-iap-2015/", video: true, added: "2026-12-27" }
+- id: mit-21l-017
+  university: mit
+  code: "21L.017"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Art of the Probable: Literature and Probability"
+  description: "How the idea of probability grew, read through the history of ideas and literature."
+  topics: [mathematics]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/", added: "2026-12-27" }
+- id: mit-21m-380
+  university: mit
+  code: "21M.380"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Music and Technology: Algorithmic and Generative Music"
+  description: "The history and practice of composing music with algorithms and generative systems."
+  topics: [mathematics, creative-ai]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/21m-380-music-and-technology-algorithmic-and-generative-music-spring-2010/", added: "2026-12-27" }
+- id: mit-21m-383
+  university: mit
+  code: "21M.383"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Computational Music Theory and Analysis"
+  description: "Analysing music by computer, from encoding scores to finding similarity between pieces."
+  topics: [mathematics, creative-ai]
+  area: explore
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/", video: true, added: "2026-12-27" }
+- id: mit-4-638
+  university: mit
+  code: "4.638"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Drawings & Numbers: Five Centuries of Digital Design"
+  description: "How numbers and geometry shaped architectural design across five centuries."
+  topics: [mathematics]
+  area: explore
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: F, url: "https://ocw.mit.edu/courses/4-638-drawings-numbers-five-centuries-of-digital-design-fall-2002/", added: "2026-12-27" }
+- id: mit-res-bloss
+  university: mit
+  code: "RES.BLOSS"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Blended Learning Open Source Science or Math Studies (BLOSSOMS)"
+  description: "Interactive video lessons in science and mathematics for high school classrooms."
+  topics: [mathematics]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/res-bloss-blended-learning-open-source-science-or-math-studies-blossoms-spring-2010/", added: "2026-12-27" }
+- id: mit-res-tll-004
+  university: mit
+  code: "RES.TLL-004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "STEM Concept Videos"
+  description: "Videos that each teach one pivotal idea in science, engineering or mathematics."
+  topics: [mathematics]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/", video: true, added: "2026-12-27" }
+
+# MIT Program in Science, Technology, and Society.
+- id: mit-21a-303j
+  university: mit
+  code: "21A.303J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Anthropology of Biology"
+  description: "What anthropology reveals about genomics, cloning, biotechnology and synthetic biology."
+  topics: [sts, biology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: S, url: "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/", added: "2026-12-27" }
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/21a-303j-anthropology-of-biology-fall-2013/", added: "2026-12-27" }
+- id: mit-21a-350j
+  university: mit
+  code: "21A.350J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Cultures of Computing"
+  description: "Computers seen through anthropology: the social orders and cultures that build and use them."
+  topics: [sts, computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/21a-350j-cultures-of-computing-fall-2011/", added: "2026-12-27" }
+- id: mit-21a-505j
+  university: mit
+  code: "21A.505J"
+  aliases: ["21A.360J", "MIT OpenCourseWare"]
+  title: "The Anthropology of Sound"
+  description: "How people experience sound, and how culture and technology shape what we hear."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2022, term: S, url: "https://ocw.mit.edu/courses/21a-505j-the-anthropology-of-sound-spring-2022/", added: "2026-12-27" }
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/", added: "2026-12-27" }
+- id: mit-21a-429j
+  university: mit
+  code: "21A.429J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Environmental Conflict"
+  description: "What environmental conflicts show about different ideas and uses of nature around the world."
+  topics: [sts, sustainability]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/", added: "2026-12-27" }
+- id: mit-21a-500j
+  university: mit
+  code: "21A.500J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and Culture"
+  description: "How technology, culture and politics shape one another, through identity and infrastructure."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: S, url: "https://ocw.mit.edu/courses/21a-500j-technology-and-culture-spring-2014/", added: "2026-12-27" }
+- id: mit-21a-501j
+  university: mit
+  code: "21A.501J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Art, Craft, Science"
+  description: "How people learn and judge craft, and where art, craft and science meet."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: F, url: "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/", added: "2026-12-27" }
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/21a-501j-art-craft-science-spring-2013/", added: "2026-12-27" }
+- id: mit-21a-550j
+  university: mit
+  code: "21A.550J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "DV Lab: Documenting Science Through Video and New Media"
+  description: "Making short documentaries about science while studying how film presents it."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/21a-550j-dv-lab-documenting-science-through-video-and-new-media-fall-2012/", video: true, added: "2026-12-27" }
+- id: mit-21a-801j
+  university: mit
+  code: "21A.801J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Cross-Cultural Investigations: Technology and Development"
+  description: "Preparing to do research in other cultures, with practical and ethical questions included."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: F, url: "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/", added: "2026-12-27" }
+- id: mit-21a-850j
+  university: mit
+  code: "21A.850J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Anthropology of Cybercultures"
+  description: "A graduate look at online cultures through ethnography and anthropology."
+  topics: [sts, computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/21a-850j-the-anthropology-of-cybercultures-spring-2009/", added: "2026-12-27" }
+- id: mit-21a-859j
+  university: mit
+  code: "21A.859J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Social Theory and Analysis"
+  description: "Social theory from the 17th century to today, set in the history that produced it."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2021, term: S, url: "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/", added: "2026-12-27" }
+- id: mit-21h-116j
+  university: mit
+  code: "21H.116J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Civil War and Reconstruction"
+  description: "The American Civil War, with a focus on the military and technology of the war years."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/21h-116j-the-civil-war-and-reconstruction-fall-2005/", added: "2026-12-27" }
+- id: mit-21h-952j
+  university: mit
+  code: "21H.952J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Readings in American History Since 1877"
+  description: "A graduate reading seminar on major works about the United States since 1877."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/21h-952j-readings-in-american-history-since-1877-fall-2003/", added: "2026-12-27" }
+- id: mit-21h-968j
+  university: mit
+  code: "21H.968J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Nature, Environment, and Empire"
+  description: "How natural history went hand in hand with exploration and empire in the 18th and 19th centuries."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/21h-968j-nature-environment-and-empire-spring-2010/", added: "2026-12-27" }
+- id: mit-22-04j
+  university: mit
+  code: "22.04J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Social Problems of Nuclear Energy"
+  description: "Nuclear power's promise for the climate weighed against its technical, economic and social problems."
+  topics: [sts, engineering]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2025, term: F, url: "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/", video: true, added: "2026-12-27" }
+- id: mit-24-06j
+  university: mit
+  code: "24.06J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Bioethics"
+  description: "Learning to recognize and reason about moral problems in science and medicine."
+  topics: [sts, ethics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: S, url: "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/", added: "2026-12-27" }
+- id: mit-6-4590
+  university: mit
+  code: "6.4590"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Foundations of Information Policy"
+  description: "How law, policy and technology meet in disputes over control of the internet."
+  topics: [sts, computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: F, url: "https://ocw.mit.edu/courses/6-4590-foundations-of-information-policy-fall-2024/", added: "2026-12-27" }
+- id: mit-6-805
+  university: mit
+  code: "6.805"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Ethics and the Law on the Electronic Frontier"
+  description: "Privacy, law and policy on the internet, and how technology and regulation interact."
+  topics: [sts, ethics, computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/6-805-ethics-and-the-law-on-the-electronic-frontier-fall-2005/", added: "2026-12-27" }
+- id: mit-6-933j
+  university: mit
+  code: "6.933J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Structure of Engineering Revolutions"
+  description: "Researching the life of a major engineering project from technical, economic and cultural angles."
+  topics: [sts, engineering]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2001, term: F, url: "https://ocw.mit.edu/courses/6-933j-the-structure-of-engineering-revolutions-fall-2001/", added: "2026-12-27" }
+- id: mit-hst-930j
+  university: mit
+  code: "HST.930J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Social Studies of Bioscience and Biotech"
+  description: "Social, ethical and clinical questions raised by new biotechnologies."
+  topics: [sts, ethics, biology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/hst-930j-social-studies-of-bioscience-and-biotech-fall-2005/", added: "2026-12-27" }
+- id: mit-hst-934j
+  university: mit
+  code: "HST.934J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to Global Medicine"
+  description: "Social and ethical issues in the biosciences and health inequality around the world."
+  topics: [sts, ethics]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/", added: "2026-12-27" }
+- id: mit-ids-900
+  university: mit
+  code: "IDS.900"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Integrating Doctoral Seminar on Emerging Technologies"
+  description: "A doctoral seminar on framing research about emerging technologies and society."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/ids-900-integrating-doctoral-seminar-on-emerging-technologies-fall-2005/", added: "2026-12-27" }
+- id: mit-mas-714j
+  university: mit
+  code: "MAS.714J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technologies for Creative Learning"
+  description: "Designing technologies that help people learn by creating, with cases such as Scratch and LEGO."
+  topics: [sts, technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/", added: "2026-12-27" }
+- id: mit-res-sts-001
+  university: mit
+  code: "RES.STS-001"
+  aliases: ["MIT OpenCourseWare"]
+  title: "MIT Project on Embodied Education"
+  description: "Resources for bringing movement and physical activity into teaching and learning."
+  topics: [sts, cognitive-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2024, term: F, url: "https://ocw.mit.edu/courses/res-sts-001-mit-project-on-embodied-education-fall-2024/", added: "2026-12-27" }
+- id: mit-sts-001
+  university: mit
+  code: "STS.001"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology in American History"
+  description: "How technology helped build American society from colonial times to the present."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/sts-001-technology-in-american-history-spring-2006/", added: "2026-12-27" }
+- id: mit-sts-002
+  university: mit
+  code: "STS.002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Finance and Society"
+  description: "Finance as a part of modern life, seen through history and the social sciences."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/", added: "2026-12-27" }
+- id: mit-sts-002-2003
+  university: mit
+  code: "STS.002"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Toward the Scientific Revolution"
+  description: "How ideas about nature and how to study it changed from ancient times to the Renaissance."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: F, url: "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/", added: "2026-12-27" }
+- id: mit-sts-003
+  university: mit
+  code: "STS.003"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Rise of Modern Science"
+  description: "The history of science from antiquity to today, including the pull of philosophy, art and magic."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/", added: "2026-12-27" }
+- id: mit-sts-004
+  university: mit
+  code: "STS.004"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Science, Technology, World"
+  description: "An introduction to studying science and technology in society through real cases and conflicts."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: F, url: "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/", added: "2026-12-27" }
+- id: mit-sts-005
+  university: mit
+  code: "STS.005"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Disease and Society in America"
+  description: "How disease, medicine and hospitals changed American life."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/", added: "2026-12-27" }
+- id: mit-sts-007
+  university: mit
+  code: "STS.007"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology in History"
+  description: "Does technology drive history? The question tested on four great historical transitions."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: F, url: "https://ocw.mit.edu/courses/sts-007-technology-in-history-fall-2010/", added: "2026-12-27" }
+- id: mit-sts-009
+  university: mit
+  code: "STS.009"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Evolution and Society"
+  description: "Theories of evolution and their place in the wider culture since 1800."
+  topics: [sts, biology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2012, term: S, url: "https://ocw.mit.edu/courses/sts-009-evolution-and-society-spring-2012/", added: "2026-12-27" }
+- id: mit-sts-010
+  university: mit
+  code: "STS.010"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Neuroscience and Society"
+  description: "How brain research reflects and reshapes ideas about empathy, trust and morality."
+  topics: [sts, neuroscience]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/sts-010-neuroscience-and-society-spring-2010/", added: "2026-12-27" }
+- id: mit-sts-011
+  university: mit
+  code: "STS.011"
+  aliases: ["MIT OpenCourseWare"]
+  title: "American Science: Ethical Conflicts and Political Choices"
+  description: "The political choices and moral dilemmas of American scientists, from the atomic bomb to cloning."
+  topics: [sts, ethics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/sts-011-american-science-ethical-conflicts-and-political-choices-fall-2007/", added: "2026-12-27" }
+- id: mit-sts-014
+  university: mit
+  code: "STS.014"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Principles and Practice of Science Communication"
+  description: "Learning to communicate science through projects and the ideas behind them."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/sts-014-principles-and-practice-of-science-communication-spring-2006/", added: "2026-12-27" }
+- id: mit-sts-025j
+  university: mit
+  code: "STS.025J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Industrial Revolution in Global Perspective"
+  description: "A world history of industrialization, from early machines to mass production."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/sts-025j-making-the-modern-world-the-industrial-revolution-in-global-perspective-fall-2009/", added: "2026-12-27" }
+- id: mit-sts-032
+  university: mit
+  code: "STS.032"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Energy, Environment, and Society"
+  description: "The politics and technologies behind the linked crises of water, energy and food."
+  topics: [sts, sustainability]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/sts-032-energy-environment-and-society-global-politics-technologies-and-ecologies-of-the-water-energy-food-crises-spring-2018/", added: "2026-12-27" }
+- id: mit-sts-034
+  university: mit
+  code: "STS.034"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Science Communication: A Practical Guide"
+  description: "Practical training in explaining complex science clearly to different audiences."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2011, term: F, url: "https://ocw.mit.edu/courses/sts-034-science-communication-a-practical-guide-fall-2011/", added: "2026-12-27" }
+- id: mit-sts-035
+  university: mit
+  code: "STS.035"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The History of Computing"
+  description: "How the computer became a scientific instrument, and what that did to science."
+  topics: [sts, computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/sts-035-the-history-of-computing-spring-2004/", added: "2026-12-27" }
+- id: mit-sts-036
+  university: mit
+  code: "STS.036"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and Nature in American History"
+  description: "How industry reshaped the American landscape, its cities, farms and water."
+  topics: [sts, sustainability]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/sts-036-technology-and-nature-in-american-history-spring-2008/", added: "2026-12-27" }
+- id: mit-sts-038
+  university: mit
+  code: "STS.038"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Energy and Environment in American History: 1705-2005"
+  description: "How the United States became so large a consumer of energy, and what it meant for society."
+  topics: [sts, sustainability]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/sts-038-energy-and-environment-in-american-history-1705-2005-fall-2006/", added: "2026-12-27" }
+- id: mit-sts-042j
+  university: mit
+  code: "STS.042J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Einstein, Oppenheimer, Feynman: Physics in the 20th Century"
+  description: "Relativity, quantum theory and the physicists who changed the 20th century."
+  topics: [sts, physics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/", video: true, added: "2026-12-27" }
+- id: mit-sts-049j
+  university: mit
+  code: "STS.049J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and Gender in American History"
+  description: "How ideas of gender and technology have shaped each other in American history."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/sts-049j-technology-and-gender-in-american-history-spring-2004/", added: "2026-12-27" }
+- id: mit-sts-050
+  university: mit
+  code: "STS.050"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The History of MIT"
+  description: "The story of MIT from its founding in 1861, as part of the wider history of science and technology."
+  topics: [sts]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/", added: "2026-12-27" }
+    - { year: 2011, term: S, url: "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2011/", video: true, added: "2026-12-27" }
+- id: mit-sts-062j
+  university: mit
+  code: "STS.062J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Drugs, Politics, and Culture"
+  description: "Mind-altering substances and their ties to religion, poverty, colonialism and capitalism."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/sts-062j-drugs-politics-and-culture-spring-2006/", added: "2026-12-27" }
+- id: mit-sts-067
+  university: mit
+  code: "STS.067"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Scientific Visualization across Disciplines: A Critical Introduction"
+  description: "Learning scientific visualization techniques and judging what they can and cannot show."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/sts-067-scientific-visualization-across-disciplines-a-critical-introduction-spring-2005/", added: "2026-12-27" }
+- id: mit-sts-069
+  university: mit
+  code: "STS.069"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology in a Dangerous World"
+  description: "What terrorism and other current events reveal about living in a technological world."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: F, url: "https://ocw.mit.edu/courses/sts-069-technology-in-a-dangerous-world-fall-2002/", added: "2026-12-27" }
+- id: mit-sts-080
+  university: mit
+  code: "STS.080"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Youth Political Participation"
+  description: "Two centuries of young Americans' political activity, and whether youth media changed it."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/sts-080-youth-political-participation-spring-2016/", added: "2026-12-27" }
+- id: mit-sts-081
+  university: mit
+  code: "STS.081"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Innovation Systems for Science, Technology, Energy, Manufacturing, and Health"
+  description: "How science and technology policy works in energy, computing, manufacturing and health."
+  topics: [sts, leadership]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2017, term: S, url: "https://ocw.mit.edu/courses/sts-081-innovation-systems-for-science-technology-energy-manufacturing-and-health-spring-2017/", video: true, added: "2026-12-27" }
+- id: mit-sts-089
+  university: mit
+  code: "STS.089"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and Innovation in Africa"
+  description: "What technology and innovation mean when seen from Africa and its history."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/", added: "2026-12-27" }
+- id: mit-sts-310
+  university: mit
+  code: "STS.310"
+  aliases: ["MIT OpenCourseWare"]
+  title: "History of Science"
+  description: "A graduate introduction to the history of science and how it has been written."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/", added: "2026-12-27" }
+- id: mit-sts-330
+  university: mit
+  code: "STS.330"
+  aliases: ["MIT OpenCourseWare"]
+  title: "History and Anthropology of Medicine and Biology"
+  description: "Recent historical and anthropological approaches to medicine, disease and biology."
+  topics: [sts, biology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/", added: "2026-12-27" }
+- id: mit-sts-340j
+  university: mit
+  code: "STS.340J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Introduction to the History of Technology"
+  description: "Technology as the product of history, culture and politics, mostly in the United States."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/sts-340j-introduction-to-the-history-of-technology-fall-2006/", added: "2026-12-27" }
+- id: mit-sts-350
+  university: mit
+  code: "STS.350"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Social Study of Science and Technology"
+  description: "Classic and recent theories of how science works as a social activity."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: S, url: "https://ocw.mit.edu/courses/sts-350-social-study-of-science-and-technology-spring-2004/", added: "2026-12-27" }
+- id: mit-sts-360
+  university: mit
+  code: "STS.360"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Ethnography"
+  description: "A hands-on seminar in ethnographic fieldwork and writing."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2003, term: S, url: "https://ocw.mit.edu/courses/sts-360-ethnography-spring-2003/", added: "2026-12-27" }
+- id: mit-sts-427
+  university: mit
+  code: "STS.427"
+  aliases: ["MIT OpenCourseWare"]
+  title: "The Civil War and the Emergence of Modern America: 1861-1890"
+  description: "How the needs and technologies of the Civil War led to the age of big business."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/sts-427-the-civil-war-and-the-emergence-of-modern-america-1861-1890-spring-2015/", added: "2026-12-27" }
+- id: mit-sts-428
+  university: mit
+  code: "STS.428"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and Change in Rural America"
+  description: "Rural life and farming as they moved from subsistence to industry."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/sts-428-technology-and-change-in-rural-america-fall-2004/", added: "2026-12-27" }
+- id: mit-sts-429
+  university: mit
+  code: "STS.429"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Food and Power in the Twentieth Century"
+  description: "A century of change in food, and what it says about science, technology and power."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/sts-429-food-and-power-in-the-twentieth-century-spring-2005/", added: "2026-12-27" }
+- id: mit-sts-436
+  university: mit
+  code: "STS.436"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Cold War Science"
+  description: "How the Cold War shaped American science, scientists and their institutions."
+  topics: [sts, physics]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/", added: "2026-12-27" }
+- id: mit-sts-460
+  university: mit
+  code: "STS.460"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Histories of Information, Communication, and Computing Technologies"
+  description: "A graduate introduction to histories of information, communication and computing."
+  topics: [sts, computer-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2015, term: S, url: "https://ocw.mit.edu/courses/sts-460-histories-of-information-communication-and-computing-technologies-spring-2015/", added: "2026-12-27" }
+- id: mit-sts-462
+  university: mit
+  code: "STS.462"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Social and Political Implications of Technology"
+  description: "How devices and technical systems influence the way society is organized."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: S, url: "https://ocw.mit.edu/courses/sts-462-social-and-political-implications-of-technology-spring-2006/", added: "2026-12-27" }
+- id: mit-sts-464
+  university: mit
+  code: "STS.464"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Cultural History of Technology"
+  description: "How the word and idea of technology came to mean what they do today."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/", added: "2026-12-27" }
+- id: mit-sts-464-2008
+  university: mit
+  code: "STS.464"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Technology and the Literary Imagination"
+  description: "How writers responded to the rise of technology and a changing environment."
+  topics: [sts]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: S, url: "https://ocw.mit.edu/courses/sts-464-technology-and-the-literary-imagination-spring-2008/", added: "2026-12-27" }
+- id: mit-sts-467
+  university: mit
+  code: "STS.467"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Research Seminar in Deep Sea Archaeology"
+  description: "Exploring ancient shipwrecks with robots and submarines, where archaeology meets engineering."
+  topics: [sts, engineering]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: S, url: "https://ocw.mit.edu/courses/sts-467-research-seminar-in-deep-sea-archaeology-spring-2002/", added: "2026-12-27" }
+- id: mit-sts-471j
+  university: mit
+  code: "STS.471J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Engineering Apollo: The Moon Project as a Complex System"
+  description: "The Apollo program studied in depth as engineering, history and organization."
+  topics: [sts, engineering]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/sts-471j-engineering-apollo-the-moon-project-as-a-complex-system-spring-2007/", added: "2026-12-27" }
+- id: mit-sts-s28
+  university: mit
+  code: "STS.S28"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Godzilla and the Bullet Train: Technology and Culture in Modern Japan"
+  description: "How Japan became an industrial power, and how technology shaped its culture."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/sts-s28-godzilla-and-the-bullet-train-technology-and-culture-in-modern-japan-fall-2005/", added: "2026-12-27" }
+- id: mit-wgs-160j
+  university: mit
+  code: "WGS.160J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Science Activism: Gender, Race, and Power"
+  description: "Scientists as activists in American social movements since World War II."
+  topics: [sts]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2019, term: F, url: "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/", added: "2026-12-27" }
+- id: mit-wgs-225j
+  university: mit
+  code: "WGS.225J"
+  aliases: ["MIT OpenCourseWare"]
+  title: "Science of Race, Sex, and Gender"
+  description: "How science and medicine shaped ideas of race, sex and gender from the 17th century to today."
+  topics: [sts, ethics]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/wgs-225-science-and-race-sex-and-gender-spring-2023/", added: "2026-12-27" }
 
 - id: stanford-cs229
   university: stanford
@@ -1337,6 +5618,7 @@
   title: Introduction to Machine Learning
   description: Theoretical foundations, algorithms, and applications of machine learning, combining mathematical rigor with practical experience.
   topics: [machine-learning, math-for-ml]
+  area: algorithms
   level: intermediate
   editions:
     - { year: 2025, term: F, url: "https://www.youtube.com/playlist?list=PL6O6e8d4U_lZZ-bEWiny3TZh18Wv4iCMz", video: true }
@@ -1457,6 +5739,7 @@
   title: Introduction to Machine Learning
   description: "Graduate introduction to machine learning: supervised and unsupervised learning, probabilistic models, neural networks and core theory."
   topics: [machine-learning, math-for-ml, probabilistic-models]
+  area: algorithms
   level: intermediate
   editions:
     - { year: 2020, term: F, url: "https://www.youtube.com/playlist?list=PLsWN0V-b507g7dbQTUvFkKZEqdHR5Fh4P", video: true }
@@ -1654,6 +5937,7 @@
   title: Mathematical Foundations of Machine Learning
   description: "The mathematics behind machine learning, centered on matrix methods: least squares, SVD, PCA, kernels, gradient descent and neural networks."
   topics: [math-for-ml, machine-learning]
+  area: linalg
   level: intermediate
   editions:
     - { year: 2025, term: F, url: "https://www.youtube.com/playlist?list=PLcwJ7lE9nSHNy5cAZvIHFstwM37ztUXXB", video: true }
@@ -2015,6 +6299,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Using letters for numbers, simplifying expressions, index notation, brackets and simple linear equations. About 16 hours."
   topics: [mathematics]
+  area: algebra
   level: intro
   added: "2026-12-27"
   editions:
@@ -2026,6 +6311,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Gradients, derivatives from first principles, basic rules, rates of change and stationary points. About 18 hours."
   topics: [mathematics]
+  area: calculus
   level: intro
   added: "2026-12-27"
   editions:
@@ -2037,6 +6323,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "First-order equations by integration, separation of variables and integrating factors, with growth and decay. About 18 hours."
   topics: [mathematics]
+  area: diffeq
   level: intro
   added: "2026-12-27"
   editions:
@@ -2048,6 +6335,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Integer division, Euclid's algorithm, modular arithmetic and solving linear congruences. About 18 hours."
   topics: [mathematics]
+  area: algebra
   level: intro
   added: "2026-12-27"
   editions:
@@ -2059,6 +6347,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "One- and two-tailed tests, significance levels, and testing means and proportions in a spreadsheet. About 9 hours."
   topics: [mathematics, data-science]
+  area: probability
   level: intro
   added: "2026-12-27"
   editions:
@@ -2070,6 +6359,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours."
   topics: [mathematics]
+  area: linalg
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -2081,6 +6371,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours."
   topics: [mathematics]
+  area: probability
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -2092,6 +6383,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours."
   topics: [mathematics]
+  area: optimization
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -2103,6 +6395,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours."
   topics: [mathematics]
+  area: analysis
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -2114,6 +6407,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours."
   topics: [mathematics]
+  area: algebra
   level: intermediate
   added: "2026-12-27"
   editions:
@@ -2125,6 +6419,7 @@
   aliases: ["OpenLearn", "OU"]
   description: "Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours."
   topics: [mathematics]
+  area: analysis
   level: advanced
   added: "2026-12-27"
   editions:
