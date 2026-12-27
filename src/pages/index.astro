@@ -223,7 +223,17 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
   </section>
 
 
-  <div class="container page">
+  <div class="container page page--with-nav">
+    <!-- Left sidebar on computers and tablets (Raja, 2026-12-27): a tree built from the tab buttons. -->
+    <aside class="sidenav" id="sidenav" aria-label="Browse courses">
+      <div class="sidenav-head">
+        <span class="sidenav-title" id="sidenav-title">Browse</span>
+        <button type="button" class="sidenav-hide" id="sidenav-hide" aria-controls="sidenav">Hide</button>
+      </div>
+      <nav aria-labelledby="sidenav-title"><ul class="tree" id="tree"></ul></nav>
+    </aside>
+    <div class="page-main">
+    <button type="button" class="sidenav-show" id="sidenav-show" aria-controls="sidenav" hidden><span aria-hidden="true">☰</span> Browse</button>
     <div class="results-head" id="results-head" hidden>
       <h2>Search results</h2>
       <p class="search-status"><span id="search-status" role="status" aria-live="polite">{all.length} courses</span>
@@ -383,6 +393,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         </div>
       ))}
     </section>
+    </div>
   </div>
 
   <footer class="site-footer" id="about">
@@ -525,6 +536,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
       if (typeof syncCrumbs === 'function') syncCrumbs();
+      if (typeof renderTree === 'function') renderTree();
     }
 
     // Dropdowns (Raja, 2026-12-27): one per level, joined by arrows. Each lists the buttons of its level
@@ -559,6 +571,76 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         select.value = String(Math.max(i, 0));
         select.onchange = () => buttons[Number(select.value)]?.click();
       }
+    }
+
+    // Sidebar tree: Universities & Institutes → institution → subject → topic, then the subject tabs
+    // (with their topics), then Start here and the library. Only the branch you are in is open.
+    const tree = $('#tree');
+    const partsOf = (b) => {
+      const n = b.querySelector('.chip-count')?.textContent.trim() ?? '';
+      const text = [...b.childNodes].filter((c) => !(c.classList?.contains('chip-count') || c.classList?.contains('tab-icon'))).map((c) => c.textContent).join('').trim();
+      return [text, n];
+    };
+    const selected = (b) => b.getAttribute('aria-selected') === 'true';
+    const areaKids = () => (areasRow.hidden ? [] : areaTabs.filter((b) => !b.hidden).map((b) => ({ key: `area:${b.dataset.split}:${b.dataset.areaTab}`, btn: b })));
+    function treeNodes() {
+      const searching = document.body.dataset.view === 'search';
+      const tabNode = (t) => ({
+        key: `tab:${t.dataset.tab}`, btn: t, branch: t.dataset.tab === 'unis' || t.dataset.tab === 'maths',
+        kids: () => (t.dataset.tab === 'unis'
+          ? subtabs.map((u) => ({
+              key: `uni:${u.dataset.uni}`, btn: u, branch: !!rowFor(u.dataset.uni),
+              kids: () => { const r = rowFor(u.dataset.uni); return r ? [...r.querySelectorAll('[data-grp]')].map((g) => ({ key: `grp:${u.dataset.uni}:${g.dataset.grp}`, btn: g, kids: areaKids,
+                branch: !!SPLIT_OF[`${u.dataset.uni}/${g.dataset.grp}`] || (g.dataset.grp === 'maths' && !!r.dataset.splitAreas) })) : []; },
+            }))
+          : areaKids()),
+      });
+      return { searching, nodes: tabs.map(tabNode) };
+    }
+    function renderTree() {
+      const { searching, nodes } = treeNodes();
+      const focusKey = document.activeElement?.closest?.('#tree') ? document.activeElement.dataset.key : null;
+      const build = (list, depth) => {
+        const ul = document.createElement('ul');
+        ul.className = depth ? 'tree-branch' : 'tree';
+        for (const node of list) {
+          const li = document.createElement('li');
+          const on = !searching && selected(node.btn);
+          const kids = on && node.kids ? node.kids() : [];
+          const [text, n] = partsOf(node.btn);
+          const a = document.createElement('button');
+          a.type = 'button'; a.className = `tree-item tree-item--d${depth}`; a.dataset.key = node.key;
+          if (node.key === 'tab:start') li.className = 'tree-sep';
+          a.innerHTML = '<span class="tree-text"></span>' + (n ? '<span class="tree-count"></span>' : '');
+          a.querySelector('.tree-text').textContent = text;
+          if (n) a.querySelector('.tree-count').textContent = n;
+          if (node.branch) a.setAttribute('aria-expanded', String(kids.length > 0));
+          const deepest = on && !kids.some((k) => selected(k.btn));
+          if (on) a.classList.add('is-on');
+          if (deepest) a.setAttribute('aria-current', 'page');
+          a.addEventListener('click', () => node.btn.click());
+          li.append(a);
+          if (kids.length) li.append(build(kids, depth + 1));
+          ul.append(li);
+        }
+        return ul;
+      };
+      const fresh = build(nodes, 0);
+      fresh.id = 'tree';
+      tree.replaceChildren(...fresh.childNodes);
+      if (focusKey) tree.querySelector(`[data-key="${CSS.escape(focusKey)}"]`)?.focus();
+      const cur = tree.querySelector('[aria-current="page"]');
+      if (cur) { const box = $('#sidenav'); const r = cur.getBoundingClientRect(), br = box.getBoundingClientRect(); if (r.top < br.top || r.bottom > br.bottom) cur.scrollIntoView({ block: 'nearest' }); }
+    }
+    // Hide or show the sidebar; remembered on this device. Narrow tablets start with it hidden.
+    const NAV_KEY = 'olh-sidenav';
+    const setNav = (open) => { document.body.classList.toggle('nav-closed', !open); $('#sidenav-show').hidden = open; try { localStorage.setItem(NAV_KEY, open ? 'open' : 'closed'); } catch {} };
+    $('#sidenav-hide').addEventListener('click', () => { setNav(false); $('#sidenav-show').focus(); });
+    $('#sidenav-show').addEventListener('click', () => { setNav(true); tree.querySelector('[aria-current], .tree-item')?.focus(); });
+    {
+      let saved = null; try { saved = localStorage.getItem(NAV_KEY); } catch {}
+      const open = saved ? saved === 'open' : innerWidth >= 1100;
+      document.body.classList.toggle('nav-closed', !open); $('#sidenav-show').hidden = open;
     }
 
     function reset() {
