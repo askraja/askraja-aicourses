@@ -148,6 +148,13 @@
     <summary>How X-ray photons and neutrons are generated, and how scattering spectroscopy reveals the properties of condensed matter. A physics course.</summary>
   </entry>
   <entry>
+    <title>MIT 22.52J: Statistical Thermodynamics of Complex Liquids</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-52j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-52j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids.</summary>
+  </entry>
+  <entry>
     <title>MIT 3.46: Photonic Materials and Devices</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-46"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-3-46</id>
@@ -349,12 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Abstraction and algorithms, and how computational thinking is used in biology, physics, economics and sport. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Data and Processes in Computing</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-data-and-processes-in-computing</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How numbers, characters, sets and sequences are represented, and the processes that work on them. About 14 hours.</summary>
   </entry>
 </feed>

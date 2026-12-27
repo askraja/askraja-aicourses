@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T16:03:05.183Z",
+ "generated": "2026-12-27T16:03:19.815Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -651,6 +651,33 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-22-903"
+  },
+  {
+   "id": "mit-22-52j",
+   "code": "22.52J",
+   "aliases": [
+    "8.592J",
+    "physics",
+    "soft matter",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Statistical Thermodynamics of Complex Liquids",
+   "description": "Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2004,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/22-52j-statistical-thermodynamics-of-complex-liquids-spring-2004/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-52j"
   },
   {
    "id": "mit-3-46",
