@@ -23,6 +23,28 @@
     - { year: 2020, term: F, url: "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/" }
     - { year: 2019, url: "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about" }
 
+- id: mit-mas-622j
+  university: mit
+  code: "MAS.622J"
+  aliases: ["pattern recognition", "1.126J", "Media Lab", "MIT OpenCourseWare"]
+  title: "Pattern Recognition and Analysis"
+  description: "Core tools and theory for finding patterns in numerical data, applied to speech, affect recognition, user modeling and other signals."
+  topics: [machine-learning, probabilistic-models]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/", added: "2026-12-27" }
+- id: mit-9-66j
+  university: mit
+  code: "9.66J"
+  aliases: ["cognitive science", "Bayesian models", "Josh Tenenbaum", "MIT OpenCourseWare"]
+  title: "Computational Cognitive Science"
+  description: "Computational theories of how people learn, reason and represent knowledge, using probabilistic models drawn from AI."
+  topics: [machine-learning, probabilistic-models, cognitive-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2004, term: F, url: "https://ocw.mit.edu/courses/9-66j-computational-cognitive-science-fall-2004/", added: "2026-12-27" }
 - id: mit-6-034
   university: mit
   code: "6.034"
@@ -65,7 +87,7 @@
   aliases: ["leadership", "sustainability", "Otto Scharmer", "MIT OpenCourseWare"]
   title: "U.Lab: Leading Profound Innovation for a More Sustainable World"
   description: "An experiential leadership class on driving deep innovation toward a more sustainable economy and society, built on reflective practice."
-  topics: [leadership]
+  topics: [leadership, sustainability]
   level: advanced
   added: "2026-12-27"
   editions:
@@ -82,6 +104,17 @@
   added: "2026-12-27"
   editions:
     - { year: 2017, term: S, url: "https://ocw.mit.edu/courses/9-59j-lab-in-psycholinguistics-spring-2017/", added: "2026-12-27" }
+- id: mit-11-350
+  university: mit
+  code: "11.350"
+  aliases: ["real estate", "sustainability", "15.427", "MIT OpenCourseWare"]
+  title: "Sustainable Real Estate"
+  description: "A framework for sustainability in real estate: economics, technology, business models, building design, investment and finance."
+  topics: [sustainability]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2023, term: S, url: "https://ocw.mit.edu/courses/11-350-sustainable-real-estate-spring-2023/", added: "2026-12-27" }
 - id: mit-6-006
   university: mit
   code: "6.006"
@@ -202,6 +235,17 @@
   editions:
     - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/1-010-uncertainty-in-engineering-fall-2008/", added: "2026-12-27" }
 
+- id: mit-9-07
+  university: mit
+  code: "9.07"
+  aliases: ["statistics", "neuroscience", "probability", "MIT OpenCourseWare"]
+  title: "Statistics for Brain and Cognitive Science"
+  description: "Probability and statistics for analysing data from brain and cognitive science experiments."
+  topics: [mathematics, cognitive-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2016, term: F, url: "https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/", added: "2026-12-27" }
 - id: mit-2-717j
   university: mit
   code: 2.717J
@@ -332,6 +376,17 @@
   editions:
     - { year: 2016, term: S, url: "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/", added: "2026-12-27" }
 
+- id: mit-6-728
+  university: mit
+  code: "6.728"
+  aliases: ["physics", "quantum mechanics", "statistical physics", "MIT OpenCourseWare"]
+  title: "Applied Quantum and Statistical Physics"
+  description: "Elementary quantum mechanics and statistical physics with an experimental slant, applied to electronic devices and circuits."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2006, term: F, url: "https://ocw.mit.edu/courses/6-728-applied-quantum-and-statistical-physics-fall-2006/", added: "2026-12-27" }
 - id: mit-5-74
   university: mit
   code: "5.74"
@@ -402,6 +457,17 @@
   editions:
     - { year: 2013, term: S, url: "https://ocw.mit.edu/courses/3-024-electronic-optical-and-magnetic-properties-of-materials-spring-2013/", added: "2026-12-27" }
 
+- id: mit-3-052
+  university: mit
+  code: "3.052"
+  aliases: ["materials science", "nanotechnology", "biomaterials", "MIT OpenCourseWare"]
+  title: "Nanomechanics of Materials and Biomaterials"
+  description: "Forces and motion at the nanometer scale in synthetic and biological materials, and how they shape mechanical behavior."
+  topics: [technology, biology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2007, term: S, url: "https://ocw.mit.edu/courses/3-052-nanomechanics-of-materials-and-biomaterials-spring-2007/", added: "2026-12-27" }
 - id: mit-3-091
   university: mit
   code: "3.091"
@@ -449,6 +515,51 @@
   editions:
     - { year: 2005, term: F, url: "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/", added: "2026-12-27" }
 
+- id: mit-20-109
+  university: mit
+  code: "20.109"
+  aliases: ["biological engineering", "molecular biology", "lab", "MIT OpenCourseWare"]
+  title: "Laboratory Fundamentals in Biological Engineering"
+  description: "Biochemical and molecular lab techniques taught from a quantitative engineering view, with discovery-based experiments and data analysis."
+  topics: [healthcare, biology, technology]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/20-109-laboratory-fundamentals-in-biological-engineering-spring-2010/", added: "2026-12-27" }
+    - { year: 2007, term: F, url: "https://ocw.mit.edu/courses/20-109-laboratory-fundamentals-in-biological-engineering-fall-2007/", added: "2026-12-27" }
+- id: mit-7-90j
+  university: mit
+  code: "7.90J"
+  aliases: ["genomics", "systems biology", "bioinformatics", "MIT OpenCourseWare"]
+  title: "Computational Functional Genomics"
+  description: "Systems biology and functional genomics framed as computational problems: genome function, gene regulation and the tools to study them."
+  topics: [healthcare, biology, data-science]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2005, term: S, url: "https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/", added: "2026-12-27" }
+- id: mit-9-123
+  university: mit
+  code: "9.123"
+  aliases: ["neuroscience", "neurotechnology", "brain", "MIT OpenCourseWare"]
+  title: "Neurotechnology in Action"
+  description: "A tour of the neurotechnologies driving modern neuroscience, from improved methods to new tools for studying the brain."
+  topics: [healthcare, biology, technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/9-123-neurotechnology-in-action-fall-2014/", added: "2026-12-27" }
+- id: mit-9-40
+  university: mit
+  code: "9.40"
+  aliases: ["neural computation", "computational neuroscience", "MIT OpenCourseWare"]
+  title: "Introduction to Neural Computation"
+  description: "How neurons and brain circuits compute: models of neurons, networks and neural coding, linked to real experimental data."
+  topics: [healthcare, biology, cognitive-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/", added: "2026-12-27" }
 - id: mit-6-s191
   university: mit
   code: 6.S191

@@ -8,6 +8,20 @@
   <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Open Lecture Hall</name></author>
   <entry>
+    <title>MIT MAS.622J: Pattern Recognition and Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-mas-622j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-mas-622j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Core tools and theory for finding patterns in numerical data, applied to speech, affect recognition, user modeling and other signals.</summary>
+  </entry>
+  <entry>
+    <title>MIT 9.66J: Computational Cognitive Science</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-66j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-9-66j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Computational theories of how people learn, reason and represent knowledge, using probabilistic models drawn from AI.</summary>
+  </entry>
+  <entry>
     <title>MIT 6.034: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-034"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-6-034</id>
@@ -41,6 +55,13 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-9-59j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Hands-on lab in designing, running, analyzing and presenting experiments on how people understand and produce language.</summary>
+  </entry>
+  <entry>
+    <title>MIT 11.350: Sustainable Real Estate</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-11-350"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-11-350</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A framework for sustainability in real estate: economics, technology, business models, building design, investment and finance.</summary>
   </entry>
   <entry>
     <title>MIT 6.006: Introduction to Algorithms</title>
@@ -111,6 +132,13 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-1-010</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.</summary>
+  </entry>
+  <entry>
+    <title>MIT 9.07: Statistics for Brain and Cognitive Science</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-07"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-9-07</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Probability and statistics for analysing data from brain and cognitive science experiments.</summary>
   </entry>
   <entry>
     <title>MIT 2.717J: Optical Engineering</title>
@@ -190,6 +218,13 @@
     <summary>The first undergraduate quantum course: experimental basis of quantum physics, wave mechanics and Schrödinger's equation.</summary>
   </entry>
   <entry>
+    <title>MIT 6.728: Applied Quantum and Statistical Physics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-728"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-728</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Elementary quantum mechanics and statistical physics with an experimental slant, applied to electronic devices and circuits.</summary>
+  </entry>
+  <entry>
     <title>MIT 5.74: Introductory Quantum Mechanics II</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-5-74"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-5-74</id>
@@ -232,6 +267,13 @@
     <summary>How a material's electronic and molecular structure gives rise to its electronic, optical and magnetic behavior, with hands-on labs.</summary>
   </entry>
   <entry>
+    <title>MIT 3.052: Nanomechanics of Materials and Biomaterials</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-052"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-052</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Forces and motion at the nanometer scale in synthetic and biological materials, and how they shape mechanical behavior.</summary>
+  </entry>
+  <entry>
     <title>MIT 3.091: Introduction to Solid-State Chemistry</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-091"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-3-091</id>
@@ -260,6 +302,34 @@
     <summary>Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.</summary>
   </entry>
   <entry>
+    <title>MIT 20.109: Laboratory Fundamentals in Biological Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-20-109"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-20-109</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Biochemical and molecular lab techniques taught from a quantitative engineering view, with discovery-based experiments and data analysis.</summary>
+  </entry>
+  <entry>
+    <title>MIT 7.90J: Computational Functional Genomics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-7-90j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-7-90j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Systems biology and functional genomics framed as computational problems: genome function, gene regulation and the tools to study them.</summary>
+  </entry>
+  <entry>
+    <title>MIT 9.123: Neurotechnology in Action</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-123"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-9-123</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A tour of the neurotechnologies driving modern neuroscience, from improved methods to new tools for studying the brain.</summary>
+  </entry>
+  <entry>
+    <title>MIT 9.40: Introduction to Neural Computation</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-40"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-9-40</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How neurons and brain circuits compute: models of neurons, networks and neural coding, linked to real experimental data.</summary>
+  </entry>
+  <entry>
     <title>MIT 6.863J: Natural Language and the Computer Representation of Knowledge</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-863j"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-6-863j</id>
@@ -286,75 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#mit-res-tll-008</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>MIT SERC case studies and teaching materials on the social and ethical questions raised by AI and algorithms.</summary>
-  </entry>
-  <entry>
-    <title>Helsinki Ethics of AI</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai"/>
-    <id>https://askraja.github.io/askraja-aicourses/#helsinki-ethics-of-ai</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Free online course on the ethical side of AI: fairness, accountability, transparency, privacy and the human rights questions AI raises.</summary>
-  </entry>
-  <entry>
-    <title>TUM AI Ethics: Global Perspectives</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#tum-ai-ethics-global-perspectives"/>
-    <id>https://askraja.github.io/askraja-aicourses/#tum-ai-ethics-global-perspectives</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Free online course of 20 lectures by AI-ethics experts from universities worldwide, from TUM's Institute for Ethics in AI with NYU's GovLab.</summary>
-  </entry>
-  <entry>
-    <title>UNESCO Global MOOC on the Ethics of AI</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai"/>
-    <id>https://askraja.github.io/askraja-aicourses/#unesco-global-mooc-ethics-of-ai</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>UNESCO's free course on Coursera, built on its global Recommendation on the Ethics of AI: human rights, fairness, governance and policy.</summary>
-  </entry>
-  <entry>
-    <title>Oxford Ethics in AI (podcast series)</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast"/>
-    <id>https://askraja.github.io/askraja-aicourses/#oxford-ethics-in-ai-podcast</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>University of Oxford podcast series of talks and seminars on the ethics of artificial intelligence by researchers and guest speakers.</summary>
-  </entry>
-  <entry>
-    <title>Open University An Introduction to Artificial Intelligence</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-artificial-intelligence"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-artificial-intelligence</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>What AI is and where it came from, with its benefits, risks and ethical, social and political questions. About 6 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University AI Fluency</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-ai-fluency"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-ai-fluency</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>AI and generative AI basics, a look at Microsoft Copilot, and responsible use: bias, privacy, misinformation and deepfakes. About 5 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introducing Ethics in Information and Computer Sciences</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introducing-ethics-in-information-and-computer-sciences"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introducing-ethics-in-information-and-computer-sciences</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Ethical questions in computing and professional practice, and how to reason, negotiate and argue about them. About 40 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Ethics in Science?</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-ethics-in-science"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-ethics-in-science</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Research integrity and moral dilemmas in science, starting from the early scurvy and smallpox trials. About 3 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University An Introduction to Computers and Computer Systems</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computers-and-computer-systems"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computers-and-computer-systems</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Hardware, operating systems, applications, software design and networks, for people new to computing. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Computational Thinking</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-computational-thinking</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Abstraction and algorithms, and how computational thinking is used in biology, physics, economics and sport. About 12 hours.</summary>
   </entry>
 </feed>
