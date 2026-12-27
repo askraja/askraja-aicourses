@@ -1266,5 +1266,7 @@ body[data-index] .page-main > :not(.uni-index) { display: none !important; }
 .back-bar[hidden] { display: none; }
 @media (min-width: 768px) { .back-bar { display: none !important; } }
 
-/* A white logo shown straight on the dark header, without the white tile */
-.hero-logos a.hero-logo-dark { background: transparent; }
+/* A tall logo on its own navy tile fills the tile's height */
+.hero-logos a.hero-logo-tall { padding: 0; background: #060642; overflow: hidden; }
+.hero-logos a.hero-logo-tall img { height: 42px; }
+.uni-grid img[src$="open-university.png"] { max-height: 58px; }
