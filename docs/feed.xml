@@ -85,6 +85,27 @@
     <summary>MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.</summary>
   </entry>
   <entry>
+    <title>MIT 16.A47: The Engineer of 2020</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-a47"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-16-a47</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.</summary>
+  </entry>
+  <entry>
+    <title>MIT 1.010: Uncertainty in Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-1-010"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-1-010</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.</summary>
+  </entry>
+  <entry>
+    <title>MIT 2.717J: Optical Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-717j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-2-717j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -335,26 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-linear-programming</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Group Theory</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Complex Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours.</summary>
   </entry>
 </feed>

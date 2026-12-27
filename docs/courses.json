@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:57:56.089Z",
+ "generated": "2026-12-27T15:58:28.427Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -415,6 +415,85 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-16-842"
+  },
+  {
+   "id": "mit-16-a47",
+   "code": "16.A47",
+   "aliases": [
+    "The Engineer of 2020",
+    "MIT OpenCourseWare"
+   ],
+   "title": "The Engineer of 2020",
+   "description": "A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/16-a47-the-engineer-of-2020-fall-2009/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-16-a47"
+  },
+  {
+   "id": "mit-1-010",
+   "code": "1.010",
+   "aliases": [
+    "Uncertainty in Engineering",
+    "probability",
+    "statistics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Uncertainty in Engineering",
+   "description": "Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.",
+   "topics": [
+    "mathematics",
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/1-010-uncertainty-in-engineering-fall-2008/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-1-010"
+  },
+  {
+   "id": "mit-2-717j",
+   "code": "2.717J",
+   "aliases": [
+    "Optical Engineering",
+    "optics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Optical Engineering",
+   "description": "Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2002,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-2-717j"
   },
   {
    "id": "mit-6-s191",

@@ -155,6 +155,42 @@
   editions:
     - { year: 2015, term: F, url: "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/", added: "2026-12-27" }
 
+- id: mit-16-a47
+  university: mit
+  code: 16.A47
+  aliases: ["The Engineer of 2020", "MIT OpenCourseWare"]
+  title: The Engineer of 2020
+  description: "A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next."
+  topics: [technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2009, term: F, url: "https://ocw.mit.edu/courses/16-a47-the-engineer-of-2020-fall-2009/", added: "2026-12-27" }
+
+- id: mit-1-010
+  university: mit
+  code: "1.010"
+  aliases: ["Uncertainty in Engineering", "probability", "statistics", "MIT OpenCourseWare"]
+  title: Uncertainty in Engineering
+  description: "Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation."
+  topics: [mathematics, technology]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2008, term: F, url: "https://ocw.mit.edu/courses/1-010-uncertainty-in-engineering-fall-2008/", added: "2026-12-27" }
+
+- id: mit-2-717j
+  university: mit
+  code: 2.717J
+  aliases: ["Optical Engineering", "optics", "MIT OpenCourseWare"]
+  title: Optical Engineering
+  description: "Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments."
+  topics: [technology]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2002, term: S, url: "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/", added: "2026-12-27" }
+
 - id: mit-6-s191
   university: mit
   code: 6.S191
