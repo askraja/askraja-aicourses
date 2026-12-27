@@ -8,6 +8,13 @@
   <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Open Lecture Hall</name></author>
   <entry>
+    <title>MIT 2.993: Designing Paths to Peace</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-2-993"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-2-993</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Learning design by doing it: planning, engineering and making a detailed inlaid tile, with the basics of visual art along the way.</summary>
+  </entry>
+  <entry>
     <title>MIT 21M.380: Music and Technology: Sound Design</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-380-sound-design"/>
     <id>https://askraja.github.io/askraja-courses/#mit-21m-380-sound-design</id>
@@ -349,12 +356,5 @@
     <id>https://askraja.github.io/askraja-courses/#stanford-online-hypertension-primary-care</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Diagnosing high blood pressure, what drives it, and treatment plans for patients whose pressure resists the usual drugs.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Focused Bedside TTE and Ultrasound</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-bedside-tte-ultrasound"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-bedside-tte-ultrasound</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Heart and lung ultrasound at the bedside: the physics, the standard views, Doppler, measurements and assessing circulation.</summary>
   </entry>
 </feed>
