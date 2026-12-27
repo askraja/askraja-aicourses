@@ -635,7 +635,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
             tog.type = 'button'; tog.className = 'tree-toggle'; tog.dataset.key = node.key;
             tog.setAttribute('aria-expanded', String(open));
             tog.setAttribute('aria-label', `${open ? 'Close' : 'Open'} ${text}`);
-            tog.innerHTML = `<span aria-hidden="true">${open ? '▾' : '+'}</span>`;
+            tog.innerHTML = '<span aria-hidden="true">▶</span>';
             tog.addEventListener('click', () => {
               const now = !open;
               if (now) for (const sib of list) if (sib !== node && sib.kids) opened.set(sib.key, false);
