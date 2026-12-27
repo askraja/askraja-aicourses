@@ -199,6 +199,15 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           ))}
           <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
         </ul>
+        <div class="crumbs" id="crumbs" role="group" aria-label="Choose what to browse">
+          <label class="crumb" data-level="tab"><span class="visually-hidden">Section</span><select aria-label="Section"></select></label>
+          <span class="crumb-arrow" data-level="uni" aria-hidden="true">↳</span>
+          <label class="crumb" data-level="uni"><span class="visually-hidden">Institution</span><select aria-label="Institution"></select></label>
+          <span class="crumb-arrow" data-level="grp" aria-hidden="true">↳</span>
+          <label class="crumb" data-level="grp"><span class="visually-hidden">Subject</span><select aria-label="Subject"></select></label>
+          <span class="crumb-arrow" data-level="area" aria-hidden="true">↳</span>
+          <label class="crumb" data-level="area"><span class="visually-hidden">Topic</span><select aria-label="Topic"></select></label>
+        </div>
         <nav class="tabbar" aria-label="Sections">
           <div class="tabbar-inner" role="tablist">
             <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>Universities &amp; Institutes</button>
@@ -515,6 +524,41 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       set('area', byArea && shownArea !== firstArea ? shownArea : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
+      if (typeof syncCrumbs === 'function') syncCrumbs();
+    }
+
+    // Dropdowns (Raja, 2026-12-27): one per level, joined by arrows. Each lists the buttons of its level
+    // that apply() left available, shows the selected one, and clicks a button when changed.
+    const crumbs = $('#crumbs');
+    const unisPanel = $('.panel-head[data-panel="unis"]');
+    const labelOf = (b) => {
+      const n = b.querySelector('.chip-count')?.textContent.trim();
+      const text = [...b.childNodes].filter((c) => !(c.classList?.contains('chip-count') || c.classList?.contains('tab-icon'))).map((c) => c.textContent).join('').trim();
+      return n ? `${text} (${n})` : text;
+    };
+    const levels = {
+      tab: () => ({ show: true, buttons: tabs }),
+      uni: () => ({ show: !unisPanel.hidden, buttons: subtabs }),
+      grp: () => { const r = rowFor(uni); return { show: !!r && !r.hidden, buttons: r ? [...r.querySelectorAll('[data-grp]')] : [] }; },
+      area: () => ({ show: !areasRow.hidden, buttons: areaTabs.filter((b) => !b.hidden) }),
+    };
+    function syncCrumbs() {
+      for (const [level, get] of Object.entries(levels)) {
+        const { show, buttons } = get();
+        const box = crumbs.querySelector(`.crumb[data-level="${level}"]`);
+        const arrow = crumbs.querySelector(`.crumb-arrow[data-level="${level}"]`);
+        box.hidden = !show; if (arrow) arrow.hidden = !show;
+        if (!show) continue;
+        const select = box.querySelector('select');
+        const key = buttons.map(labelOf).join('|');
+        if (select.dataset.key !== key) {
+          select.replaceChildren(...buttons.map((b, i) => new Option(labelOf(b), String(i))));
+          select.dataset.key = key;
+        }
+        const i = buttons.findIndex((b) => b.getAttribute('aria-selected') === 'true');
+        select.value = String(Math.max(i, 0));
+        select.onchange = () => buttons[Number(select.value)]?.click();
+      }
     }
 
     function reset() {

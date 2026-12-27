@@ -1086,3 +1086,36 @@ body:not([data-view="unis"]) .university-count { display: none; }
     .brand-name { display: inline !important; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .hero--compact .hero-inner { padding-top: 12px; }
 }
+
+/* Dropdowns instead of rows of tabs and subtabs (Raja, 2026-12-27). The buttons stay in the page,
+   hidden, and keep the view logic; the dropdowns in the header drive them. */
+.hero .tabbar, .panel-head .subtabs, #areas { display: none !important; }
+.panel-head[data-panel="unis"] { display: none; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; width: 100%; }
+.crumb[hidden], .crumb-arrow[hidden] { display: none; }
+.crumb { position: relative; display: inline-flex; min-width: 0; }
+.crumb::after { content: "▾"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #fde68a; pointer-events: none; font-size: 0.8rem; }
+.crumb select {
+    appearance: none; -webkit-appearance: none; max-width: 100%; min-width: 0; text-overflow: ellipsis;
+    padding: 8px 32px 8px 12px; font: inherit; font-size: 0.9rem; font-weight: 700; color: #fff; cursor: pointer;
+    background: rgba(15, 12, 50, 0.55); border: 1px solid rgba(253, 230, 138, 0.55); border-radius: 10px;
+}
+.crumb select:hover { border-color: #fde68a; background: rgba(15, 12, 50, 0.75); }
+.crumb select:focus-visible { outline: 2px solid #fde68a; outline-offset: 2px; }
+.crumb select option { color: #1e1b4b; background: #fff; }
+.crumb-arrow { color: #fde68a; font-weight: 800; font-size: 1.1rem; }
+@media (max-width: 960px) {
+    .crumbs { justify-content: flex-start; }
+}
+@media (max-width: 700px) {
+    .crumbs { order: 5; gap: 6px; }
+    .crumb { flex: 1 1 calc(50% - 20px); }
+    .crumb select { width: 100%; font-size: 0.86rem; }
+}
+/* One level per row, each under the one it belongs to. */
+.crumbs { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px 6px; align-items: center; width: min(100%, 440px); }
+.crumb[data-level="tab"] { grid-column: 2; }
+.crumb, .crumb select { width: 100%; }
+.crumb-arrow { text-align: center; font-size: 1.2rem; }
+@media (max-width: 960px) { .crumbs { width: 100%; max-width: 520px; } }
+@media (max-width: 700px) { .crumb { flex: none; } }
