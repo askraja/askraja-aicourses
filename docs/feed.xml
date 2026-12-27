@@ -8,6 +8,160 @@
   <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Open Lecture Hall</name></author>
   <entry>
+    <title>MIT 21M.380: Music and Technology: Sound Design</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-380-sound-design"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-380-sound-design</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Building the sounds of nature, machines and animals from scratch as interactive sound objects.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.380: Music and Technology: Live Electronics Performance Practices</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-380-live"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-380-live</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Performing and improvising with live electronics, past and present.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.304: Writing in Tonal Forms II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-304"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-304</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Larger tonal compositions, continuing Writing in Tonal Forms I.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.342: Composing for Jazz Orchestra</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-342"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-342</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Writing and arranging for big band, from the 1920s to today.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21T.1003: Dance Theory and Composition</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21t-1003"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21t-1003</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The ideas and techniques behind contemporary dance, and making dances of your own.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.030: Introduction to World Music</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-030"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-030</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Musical traditions from around the world, and how music shapes and reflects the cultures that make it.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.303: Writing in Tonal Forms I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-303"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-303</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Composing short pieces in eighteenth- and nineteenth-century styles, such as chorale preludes and dances.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.271: Symphony and Concerto</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-271"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-271</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Three centuries of great orchestral works, studied through close listening.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.051: Fundamentals of Music</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-051"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-051</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The basics of Western music: rhythm, melody, intervals, scales and chords, by ear and on paper.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.302: Harmony and Counterpoint II</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-302"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-302</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>More classical harmony, melody and form, continuing Harmony and Counterpoint I.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.295: American Popular Music</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-295"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-295</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How popular music grew in the United States, and its links to the country's history and society.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.113: Developing Musical Structures</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-113"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-113</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Making the intuitions you use when listening to music explicit, and using them to build musical structures.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21T.1004: Hip Hop</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21t-1004"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21t-1004</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The politics and art of hip hop across music, dance, visual art and the spoken word.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.065: Introduction to Musical Composition</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-065"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-065</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A first course in composing, through a series of short projects on how musical works are put together.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.301: Harmony and Counterpoint I</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-301"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-301</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The harmony, melody and form of classical Western music, learned by writing and analysing it.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.350: Musical Analysis</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-350"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-350</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Analysing tonal music in depth, building on harmony and counterpoint.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.355: Musical Improvisation</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-355"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-355</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Improvising alone and in groups, and how improvisation relates to composition and listening.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.262: Modern Music: 1900-1960</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-262"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-262</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Western concert music of the early twentieth century and the ideas behind its new sounds.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.291: Music of India</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-291"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-291</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Hindustani classical music of North India: its roots, ragas and rhythms, through listening and performing.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.351: Music Composition</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-351"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-351</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Writing larger original works for voices and instruments, with a weekly composition seminar.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.294: Popular Musics of the World</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-294"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-294</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Popular music spread by mass media in many countries, and what it says about the places it comes from.</summary>
+  </entry>
+  <entry>
+    <title>MIT 21M.380: Music and Technology: Recording Techniques and Audio Production</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-21m-380-recording"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-21m-380-recording</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How sound is captured, mixed and produced, from microphones and acoustics to the studio workflow.</summary>
+  </entry>
+  <entry>
     <title>Stanford America's Poverty and Inequality Course</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-poverty-inequality"/>
     <id>https://askraja.github.io/askraja-courses/#stanford-online-poverty-inequality</id>
@@ -202,159 +356,5 @@
     <id>https://askraja.github.io/askraja-courses/#stanford-online-bedside-tte-ultrasound</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Heart and lung ultrasound at the bedside: the physics, the standard views, Doppler, measurements and assessing circulation.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Congenital Hypothyroidism: What Every Primary Care Provider Needs to Know</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-congenital-hypothyroidism"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-congenital-hypothyroidism</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Spotting, confirming and treating hypothyroidism in newborns, with lab monitoring and advice for parents.</summary>
-  </entry>
-  <entry>
-    <title>Stanford How To Taper Patients Off Of Chronic Opioid Therapy</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-opioid-tapering"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-opioid-tapering</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Weighing long-term opioid risks, tapering safely, supporting patients through withdrawal and finding other ways to treat pain.</summary>
-  </entry>
-  <entry>
-    <title>Stanford To Prescribe or Not To Prescribe? Antibiotics and Outpatient Infections</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-to-prescribe-or-not"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-to-prescribe-or-not</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>When outpatients need antibiotics, which to choose and for how long, and how to explain the decision to patients.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Optimizing Antimicrobial Therapy with Timeouts</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-antibiotic-timeouts"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-antibiotic-timeouts</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Pausing to reassess antibiotics in hospital patients, with cases on pneumonia, skin infections, catheter infections and neutropenic fever.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Antimicrobial Stewardship: Optimization of Antibiotic Practices</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#stanford-online-antimicrobial-stewardship"/>
-    <id>https://askraja.github.io/askraja-courses/#stanford-online-antimicrobial-stewardship</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Using antibiotics well: guideline-based treatment of common infections, sepsis protocols and planning a stewardship program.</summary>
-  </entry>
-  <entry>
-    <title>MIT WGS.150: Gender, Power, Leadership and the Workplace</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-wgs-150"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-wgs-150</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How gender, race and class affect leadership and working life.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.LL-004: Introduction to Engineering Concepts</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-ll-004"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-ll-004</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Lessons that introduce several areas of engineering and their core skills.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.STP-001: Science Policy Bootcamp</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-stp-001"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-stp-001</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How American science policy is made, for scientists and engineers.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.ES-001: MIT Prison Education Initiative: Discussion about Incarceration</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-es-001"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-es-001</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Talks on mass incarceration and criminal justice reform.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.ENV-008: Climate, Environment, and Sustainability Infusion Fellowship</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-env-008"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-env-008</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How teachers can bring climate and sustainability into any subject.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.8-005: Vibrations and Waves Problem Solving</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-8-005"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-8-005</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Worked problems on vibrations and waves, on video.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.7-005: Biology Teaching Assistant (TA) Training</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-7-005"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-7-005</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Training materials for people who teach biology.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.6-009: How to Process, Analyze and Visualize Data</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-6-009"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-6-009</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Cleaning, analysing and picturing data through examples.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.6-007: Signals and Systems</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-6-007"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-6-007</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A classic video course on signals and systems.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.6-005: Understanding Lasers and Fiberoptics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-6-005"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-6-005</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Videos that explain lasers and fibre optics.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.6-001: Electromagnetic Fields and Energy</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-6-001"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-6-001</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A free textbook on electromagnetic fields and their uses.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.24-002: MIT-Haiti Initiative</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-24-002"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-24-002</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Active learning materials that open education to Haitians in Kreyol.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.21G-6001: Choose to Study Russian for Professional Needs</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-21g-6001"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-21g-6001</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>How knowing Russian can help in different careers.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.2-006: Girls Who Build Cameras</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-2-006"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-2-006</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A one-day workshop where high school girls learn how cameras work.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.2-002: Finite Element Procedures for Solids and Structures</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-2-002"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-2-002</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Video courses on finite element analysis of solids and structures.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.15-004: System Dynamics: Systems Thinking and Modeling for a Complex World</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-15-004"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-15-004</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>A one-day workshop on systems thinking, with a simulation.</summary>
-  </entry>
-  <entry>
-    <title>MIT RES.12-001: Topics in Fluid Dynamics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-12-001"/>
-    <id>https://askraja.github.io/askraja-courses/#mit-res-12-001</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>An open textbook of essays on fluid dynamics.</summary>
   </entry>
 </feed>
