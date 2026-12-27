@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T19:52:26.587Z",
+ "generated": "2026-12-27T19:53:52.179Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -5517,7 +5517,8 @@
    "title": "Paradox and Infinity",
    "description": "Infinity, paradoxes and Godel's theorem: the technical side of philosophy, made approachable.",
    "topics": [
-    "mathematics"
+    "mathematics",
+    "philosophy"
    ],
    "area": "discrete",
    "level": "intro",
@@ -5542,7 +5543,8 @@
    "title": "Logic II",
    "description": "Computability theory followed by a close study of Godel's incompleteness theorem.",
    "topics": [
-    "mathematics"
+    "mathematics",
+    "philosophy"
    ],
    "area": "discrete",
    "level": "intermediate",
@@ -9989,7 +9991,8 @@
    "title": "Ancient Greek Philosophy and Mathematics",
    "description": "How ancient Greek ideas of proof, number and reason joined philosophy and mathematics.",
    "topics": [
-    "mathematics"
+    "mathematics",
+    "philosophy"
    ],
    "area": "explore",
    "level": "intermediate",
@@ -10535,7 +10538,8 @@
    "title": "Gödel, Escher, Bach",
    "description": "A reading of Hofstadter's book on how mathematics, art, music, language and intelligence connect.",
    "topics": [
-    "cognitive-science"
+    "cognitive-science",
+    "philosophy"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -14070,7 +14074,8 @@
    "title": "The Meaning of Life",
    "description": "How different cultures answer the question of how to live well.",
    "topics": [
-    "humanities"
+    "humanities",
+    "philosophy"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -18135,7 +18140,8 @@
    "description": "A close reading of the book in which Newton set out his mechanics.",
    "topics": [
     "humanities",
-    "physics"
+    "physics",
+    "philosophy"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -20091,7 +20097,8 @@
    "description": "Learning to recognize and reason about moral problems in science and medicine.",
    "topics": [
     "sts",
-    "ethics"
+    "ethics",
+    "philosophy"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -24954,7 +24961,8 @@
    "description": "Intelligence and symbolic AI: computer models, simulation, optimisation and the strong versus weak AI debate. About 10 hours.",
    "topics": [
     "computer-science",
-    "ai-foundations"
+    "ai-foundations",
+    "philosophy"
    ],
    "level": "advanced",
    "added": "2026-12-27",
