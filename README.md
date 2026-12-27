@@ -6,8 +6,7 @@ Live site: https://askraja.github.io/askraja-aicourses/
 ## Library: content from the web
 
 The site's library links to free, openly published learning material. Every entry links to the
-original project, and all credit belongs to its authors under their own licenses. Forks of the openly
-licensed GitHub repositories are kept under [github.com/askraja](https://github.com/askraja) for safekeeping.
+original project, and all credit belongs to its authors under their own licenses.
 
 | Collection | Original | Author | License |
 |---|---|---|---|
