@@ -64,6 +64,15 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'sts', label: 'Science, technology and society', topics: ['sts'] },
     { id: 'more', label: 'Leadership and more', topics: [] },
   ],
+  // No 'ai-foundations' under AI here, so that AI in Healthcare sits with the other medicine courses.
+  stanford: [
+    { id: 'ai', label: 'AI and machine learning', topics: ['machine-learning', 'deep-learning', 'nlp', 'computer-vision', 'reinforcement-learning', 'generative-models', 'llms', 'learning-theory', 'probabilistic-models', 'mlops'] },
+    { id: 'cs', label: 'Computer science', topics: ['computer-science', 'algorithms', 'programming'] },
+    { id: 'maths', label: 'Mathematics', topics: ['mathematics', 'math-for-ml'] },
+    { id: 'engineering', label: 'Engineering', topics: ['engineering'] },
+    { id: 'bio', label: 'Medicine and healthcare', topics: ['healthcare', 'biology'] },
+    { id: 'more', label: 'More', topics: [] },
+  ],
   yale: [
     { id: 'physics', label: 'Physics and astronomy', topics: ['physics', 'astronomy'] },
     { id: 'materials', label: 'Chemistry', topics: ['materials'] },
@@ -202,7 +211,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         ))}
       </div>
       {groupRows.map(({ uniId, groups, total }) => (
-        <div class="subtabs subtabs--groups" role="tablist" aria-label="Subjects" data-groups-for={uniId} hidden>
+        <div class="subtabs subtabs--groups" role="tablist" aria-label="Subjects" data-groups-for={uniId} data-split-areas={groups.some((g) => g.id === 'maths' && g.n > 20) ? 'true' : undefined} hidden>
           {groups.map((g, i) => (
             <button type="button" role="tab" class="subtab subtab--group" data-grp={g.id} aria-selected={i === 0 ? 'true' : 'false'}>{g.label}<span class="chip-count">{g.n}</span></button>
           ))}
@@ -397,7 +406,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     const rowFor = (u) => groupRows.find((r) => r.dataset.groupsFor === u);
     const firstGroup = (u) => rowFor(u)?.querySelector('[data-grp]')?.dataset.grp ?? '';
     let grp = firstGroup(uni);
-    // Areas of mathematics split the two long mathematics lists; the first area shows by default.
+    // Areas of mathematics split the long mathematics lists (the tab, and an institution with over 20); the first area shows by default.
     const areasRow = $('#areas');
     const areaTabs = $$('[data-area-tab]');
     const firstArea = areaTabs[0].dataset.areaTab;
@@ -419,7 +428,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const tests = input.value.toLowerCase().split(/\s+/).filter(Boolean).map(matcher);
       const searching = tests.length > 0 || !!filters.topic;
       const topicsForTab = TAB_TOPICS[tab] ?? [];
-      const byArea = !searching && (tab === 'maths' || (tab === 'unis' && grp === 'maths' && !!rowFor(uni)));
+      const byArea = !searching && (tab === 'maths' || (tab === 'unis' && grp === 'maths' && rowFor(uni)?.dataset.splitAreas === 'true'));
       const areaCounts = { all: 0 };
       const showCatalogue = searching || tab === 'unis' || topicsForTab.length > 0;
       let shown = 0;

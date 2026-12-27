@@ -5549,6 +5549,31 @@
   editions:
     - { year: 2026, url: "https://online.stanford.edu/explore?type=All&topics%5B1052%5D=1052&topics%5B1060%5D=1060&topics%5B1067%5D=1067&topics%5B1098%5D=1098&filter%5B0%5D=free_or_paid%3Afree&filter%5B1%5D=topic%3A1052&filter%5B2%5D=topic%3A1060&filter%5B3%5D=topic%3A1067&filter%5B4%5D=topic%3A1098&items_per_page=12&keywords=", added: "2026-12-08" }
 
+- id: stanford-online-convex-optimization
+  university: stanford
+  code: SOE-YEECVX101
+  title: Convex Optimization
+  aliases: ["Stanford Online", "Stephen Boyd", "CVX", "edX"]
+  description: "Spot, model and solve convex problems: duality, interior-point methods and uses in machine learning, control and finance. Self-paced on edX."
+  topics: [mathematics, math-for-ml, engineering]
+  area: optimization
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/soe-yeecvx101-convex-optimization", added: "2026-12-27" }
+
+- id: stanford-online-internet-of-things
+  university: stanford
+  code: XEE100
+  title: Introduction to Internet of Things
+  aliases: ["Stanford Online", "IoT", "Olav Solgaard", "Philip Levis"]
+  description: "Six Stanford faculty survey connected devices: applications, sensors, embedded systems, networking and circuits. Free, with 60 days of access."
+  topics: [technology, engineering]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/xee100-introduction-internet-things", added: "2026-12-27" }
+
 - id: berkeley-cs-194-080
   university: berkeley
   code: CS 194-080
