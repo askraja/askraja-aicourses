@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T16:38:53.714Z",
+ "generated": "2026-12-27T16:41:21.780Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -12776,6 +12776,62 @@
    ],
    "university": "stanford",
    "url": "https://askraja.github.io/askraja-aicourses/#stanford-online-health-medicine"
+  },
+  {
+   "id": "stanford-online-convex-optimization",
+   "code": "SOE-YEECVX101",
+   "aliases": [
+    "Stanford Online",
+    "Stephen Boyd",
+    "CVX",
+    "edX"
+   ],
+   "title": "Convex Optimization",
+   "description": "Spot, model and solve convex problems: duality, interior-point methods and uses in machine learning, control and finance. Self-paced on edX.",
+   "topics": [
+    "mathematics",
+    "math-for-ml",
+    "engineering"
+   ],
+   "area": "optimization",
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://online.stanford.edu/courses/soe-yeecvx101-convex-optimization",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://askraja.github.io/askraja-aicourses/#stanford-online-convex-optimization"
+  },
+  {
+   "id": "stanford-online-internet-of-things",
+   "code": "XEE100",
+   "aliases": [
+    "Stanford Online",
+    "IoT",
+    "Olav Solgaard",
+    "Philip Levis"
+   ],
+   "title": "Introduction to Internet of Things",
+   "description": "Six Stanford faculty survey connected devices: applications, sensors, embedded systems, networking and circuits. Free, with 60 days of access.",
+   "topics": [
+    "technology",
+    "engineering"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://online.stanford.edu/courses/xee100-introduction-internet-things",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://askraja.github.io/askraja-aicourses/#stanford-online-internet-of-things"
   },
   {
    "id": "berkeley-cs-194-080",
