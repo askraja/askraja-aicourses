@@ -64,9 +64,17 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'sts', label: 'Science, technology and society', topics: ['sts'] },
     { id: 'more', label: 'Leadership and more', topics: [] },
   ],
+  yale: [
+    { id: 'physics', label: 'Physics and astronomy', topics: ['physics', 'astronomy'] },
+    { id: 'materials', label: 'Chemistry', topics: ['materials'] },
+    { id: 'bio', label: 'Biology and biomedical engineering', topics: ['biology', 'healthcare'] },
+    { id: 'economics', label: 'Economics', topics: ['economics'] },
+    { id: 'philosophy', label: 'Philosophy', topics: ['philosophy'] },
+    { id: 'more', label: 'More', topics: [] },
+  ],
 };
 const ALSO_IN = ['maths', 'ethics', 'cs'];
-const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio'];
+const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio', 'economics', 'philosophy'];
 const groupOf: Record<string, string[]> = {};
 for (const c of all) {
   const groups = UNI_GROUPS[c.university.id];
