@@ -128,6 +128,15 @@ const areaButtons = [
   ...splits.flatMap((s) => [...s.topics.map((t) => ({ split: s.key, id: t.id, label: t.label })), { split: s.key, id: 'other', label: 'Other' }]),
   { split: '', id: 'all', label: 'All' },
 ];
+// "Start here" (Raja, 2026-12-27): a tile for every subject, in the menu's order, with its branches.
+const subjectCount = (t: (typeof subjectTabs)[number]) => all.filter((c) => t.topics.some((tp) => c.topics.includes(tp as never))).length;
+const startTiles = subjectTabs.map((t) => ({
+  ...t,
+  n: subjectCount(t),
+  branches: t.id === 'maths'
+    ? Object.entries(MATH_AREAS).map(([id, label]) => ({ id, label, n: all.filter((c) => c.area === id && t.topics.some((tp) => c.topics.includes(tp as never))).length }))
+    : (splits.find((sp) => sp.key === t.id)?.topics ?? []).map((tp) => ({ id: tp.id, label: tp.label, n: tp.courses.length })),
+}));
 const uniShort = new Map(universities.map((u) => [u.id, u.short]));
 const recent = (await additions()).slice(0, 6);
 const dateText = (d: string, opts: Intl.DateTimeFormatOptions) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { ...opts, timeZone: 'UTC' });
@@ -308,6 +317,25 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       <div class="panel-head" data-panel={t.id} hidden>
         <h2 class={`panel-title panel-title--${t.tone}`}><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</h2>
         <p class="panel-blurb">{t.blurb}</p>
+        {t.id === 'ml' && (
+          <details class="new-to-ai" id="new-to-ai">
+            <summary>New to AI? Four learning paths, in a suggested order</summary>
+            <div class="paths">
+              {paths.map((p) => (
+                <article class="path">
+                  <h3>{p.title}</h3>
+                  <p class="path-description">{p.description}</p>
+                  <ol>
+                    {p.steps.map((step) => {
+                      const c = byId.get(step.course.id)!;
+                      return <li><a href={`#${c.id}`} data-goto={c.id}><span class="path-course">{uniShort.get(c.university.id)} {heading(c)}</span></a><span class="path-note">{step.note}</span></li>;
+                    })}
+                  </ol>
+                </article>
+              ))}
+            </div>
+          </details>
+        )}
       </div>
     ))}
 
@@ -386,21 +414,25 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     <div class="intro-blocks panel" id="intro-blocks" data-panel="start" hidden>
       <section class="start-here" aria-labelledby="start-here-title">
         <h2 id="start-here-title">Start here</h2>
-        <p class="start-here-lede">Short paths through the list, for when you are not sure where to begin.</p>
-        <div class="paths">
-          {paths.map((p) => (
-            <article class="path">
-              <h3>{p.title}</h3>
-              <p class="path-description">{p.description}</p>
-              <ol>
-                {p.steps.map((step) => {
-                  const c = byId.get(step.course.id)!;
-                  return <li><a href={`#${c.id}`} data-goto={c.id}><span class="path-course">{uniShort.get(c.university.id)} {heading(c)}</span></a><span class="path-note">{step.note}</span></li>;
-                })}
-              </ol>
-            </article>
+        <p class="start-here-lede">Pick a subject to see its courses from every university, or browse by university.</p>
+        <ul class="subject-tiles">
+          <li class="subject-tile subject-tile--unis">
+            <a class="subject-tile-link" href={`${base}?tab=unis`} data-go-tab="unis"><span class="tab-icon" aria-hidden="true">🏛</span><span class="subject-tile-name">University / Institute Courses</span><span class="subject-tile-count">{all.length} courses</span></a>
+            <p class="subject-tile-blurb">Every course, grouped by the {sections.length} universities and institutes that teach it.</p>
+          </li>
+          {startTiles.map((t) => (
+            <li class={`subject-tile subject-tile--${t.tone}`}>
+              <a class="subject-tile-link" href={`${base}?tab=${t.id}`} data-go-tab={t.id}><span class="tab-icon" aria-hidden="true">{t.icon}</span><span class="subject-tile-name">{t.label}</span><span class="subject-tile-count">{[t.n ? `${t.n} ${t.n === 1 ? 'course' : 'courses'}` : '', t.lib.length ? `${t.lib.length} ${t.lib.length === 1 ? 'collection' : 'collections'}` : ''].filter(Boolean).join(' · ')}</span></a>
+              <p class="subject-tile-blurb">{t.blurb}</p>
+              {t.id === 'ml' && <p class="subject-tile-extra"><a href={`${base}?tab=ml#new-to-ai`} data-go-tab="ml" data-go-anchor="new-to-ai">New to AI? Four learning paths</a></p>}
+              {t.branches.length > 0 && (
+                <ul class="subject-tile-branches" aria-label={`${t.label} topics`}>
+                  {t.branches.filter((b) => b.n > 0).map((b) => <li><a href={`${base}?tab=${t.id}&area=${b.id}`} data-go-tab={t.id} data-go-area={b.id}>{b.label}</a></li>)}
+                </ul>
+              )}
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
       {recent.length > 0 && (
         <section class="recent" aria-labelledby="recent-title">
@@ -929,6 +961,17 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     if (hash === 'archived' || hash.startsWith('shelf-')) tab = 'library';
     if (hash === 'start-here-title') tab = 'start';
     if (subtabs.some((s) => s.dataset.uni === hash)) { tab = 'unis'; uni = hash; grp = firstGroup(uni); }
+    for (const a of $$('[data-go-tab]')) a.addEventListener('click', (event) => {
+      event.preventDefault();
+      opened.clear();
+      input.value = ''; filters.topic = '';
+      tab = a.dataset.goTab;
+      if (a.dataset.goArea) area = a.dataset.goArea; else area = '';
+      apply();
+      const anchor = a.dataset.goAnchor && document.getElementById(a.dataset.goAnchor);
+      if (anchor) { anchor.open = true; anchor.scrollIntoView({ block: 'start' }); }
+      else $('.page')?.scrollIntoView({ block: 'start' });
+    });
     // Arriving at the plain address: the menu shows only its top-level items, every branch closed (Raja, 2026-12-27).
     if (!location.search && !hash) opened.set('tab:unis', false);
     if (!(hash && goTo(hash))) apply();
