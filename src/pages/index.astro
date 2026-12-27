@@ -115,6 +115,14 @@ const subtopicData = yaml.load(readFileSync('src/data/subtopics.yaml', 'utf8')) 
 const splits = Object.entries(subtopicData).flatMap(([uniId, groups]) =>
   Object.entries(groups).map(([grpId, topics]) => ({ key: `${uniId}/${grpId}`, topics })));
 const splitOf = Object.fromEntries(splits.map((s) => [s.key, Object.fromEntries(s.topics.flatMap((t) => t.courses.map((id) => [id, t.id])))]));
+// Subject tabs that open into their topics in the menu (Raja, 2026-12-27), keyed by tab id.
+const TAB_SPLITS = ['science'];
+for (const t of subjectTabs.filter((t) => TAB_SPLITS.includes(t.id))) {
+  const topics = t.topics.map((id) => ({ id, label: TOPIC_LABELS[id as keyof typeof TOPIC_LABELS] ?? id, courses: [] as string[] }));
+  for (const c of all) topics.find((tp) => c.topics.includes(tp.id as never))?.courses.push(c.id);
+  splits.push({ key: t.id, topics: topics.filter((tp) => tp.courses.length) });
+  splitOf[t.id] = Object.fromEntries(topics.flatMap((tp) => tp.courses.map((id) => [id, tp.id])));
+}
 const areaButtons = [
   ...Object.entries(MATH_AREAS).map(([id, label]) => ({ split: 'maths', id, label })),
   ...splits.flatMap((s) => [...s.topics.map((t) => ({ split: s.key, id: t.id, label: t.label })), { split: s.key, id: 'other', label: 'Other' }]),
@@ -209,11 +217,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         </div>
         <nav class="tabbar" aria-label="Sections">
           <div class="tabbar-inner" role="tablist">
+            <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
             <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>University / Institute Courses</button>
             {subjectTabs.map((t) => (
               <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
             ))}
-            <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
             <button type="button" role="tab" class="tab" data-tab="library" aria-selected="false"><span class="tab-icon" aria-hidden="true">📚</span>Archived content</button>
           </div>
         </nav>
@@ -489,7 +497,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
     // The split that applies to a view, its buttons, and the topic of a card in it.
     const splitFor = () => {
       if (tab === 'maths') return 'maths';
-      if (tab !== 'unis') return '';
+      if (tab !== 'unis') return SPLIT_OF[tab] ? tab : '';
       if (grp === 'maths' && rowFor(uni)?.dataset.splitAreas === 'true') return 'maths';
       return SPLIT_OF[`${uni}/${grp}`] ? `${uni}/${grp}` : '';
     };
@@ -601,7 +609,14 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         const select = box.querySelector('select');
         const key = buttons.map(labelOf).join('|');
         if (select.dataset.key !== key) {
-          select.replaceChildren(...buttons.map((b, i) => new Option(labelOf(b), String(i))));
+          const opts = buttons.map((b, i) => new Option(labelOf(b), String(i)));
+          if (level === 'tab') {
+            const og = document.createElement('optgroup'); og.label = 'Major Subjects';
+            const subj = opts.filter((o, i) => SUBJECT_IDS.has(buttons[i].dataset.tab));
+            const first = opts.indexOf(subj[0]);
+            og.append(...subj);
+            select.replaceChildren(...opts.slice(0, first), og, ...opts.slice(first).filter((o) => !subj.includes(o)));
+          } else select.replaceChildren(...opts);
           select.dataset.key = key;
         }
         const i = buttons.findIndex((b) => b.getAttribute('aria-selected') === 'true');
@@ -629,8 +644,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       const btns = live ? areaTabs.filter((b) => !b.hidden) : areaTabs.filter((b) => b.dataset.split === split || b.dataset.areaTab === 'all');
       return btns.map((b) => ({ key: `area:${split}:${b.dataset.areaTab}`, btn: b, noCount: !live, go: () => { if (!live) parentBtn.click(); b.click(); } }));
     };
+    const SUBJECT_IDS = new Set(Object.keys(TAB_TOPICS).filter((id) => id !== 'practice')); // Practice Board sits on its own after Major Subjects (Raja, 2026-12-27)
     function treeNodes() {
-      return tabs.map((t) => {
+      const nodes = tabs.map((t) => {
         const id = t.dataset.tab;
         if (id === 'unis') return {
           key: 'tab:unis', btn: t,
@@ -647,8 +663,13 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           }),
         };
         if (id === 'maths') return { key: 'tab:maths', btn: t, kids: () => topicKids('maths', t) };
+        if (SPLIT_OF[id]) return { key: `tab:${id}`, btn: t, kids: () => topicKids(id, t) };
         return { key: `tab:${id}`, btn: t, kids: null };
       });
+      const subjects = nodes.filter((n) => SUBJECT_IDS.has(n.btn.dataset.tab));
+      const at = nodes.indexOf(subjects[0]);
+      const group = { key: 'group:subjects', label: 'Major Subjects', btn: null, on: () => subjects.some((n) => selected(n.btn)), kids: () => subjects };
+      return [...nodes.slice(0, at), group, ...nodes.filter((n) => !subjects.includes(n)).slice(at)];
     }
     function renderTree() {
       const searching = document.body.dataset.view === 'search';
@@ -660,11 +681,11 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         if (depth) ul.setAttribute('role', 'group');
         for (const node of list) {
           const li = document.createElement('li');
-          if (node.key === 'tab:start') li.className = 'tree-sep';
-          const on = !searching && selected(node.btn);
+          if (node.key === 'tab:library') li.className = 'tree-sep';
+          const on = !searching && (node.btn ? selected(node.btn) : node.on());
           const open = node.kids ? (opened.has(node.key) ? opened.get(node.key) : on) : false;
           const kids = open ? node.kids() : [];
-          const [text, n] = partsOf(node.btn);
+          const [text, n] = node.btn ? partsOf(node.btn) : [node.label, ''];
           const row = document.createElement('div');
           row.className = `tree-row tree-row--d${depth}`;
           if (node.kids) {
@@ -688,10 +709,16 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           a.innerHTML = '<span class="tree-text"></span>' + (n && !node.noCount ? '<span class="tree-count"></span>' : '');
           a.querySelector('.tree-text').textContent = text;
           if (n && !node.noCount) a.querySelector('.tree-count').textContent = n;
-          const kidOn = on && node.kids && node.kids().some((k) => !searching && selected(k.btn) && (!k.noCount || k.key.startsWith('area:')) && !k.noCount);
+          const kidOn = on && node.kids && node.kids().some((k) => !searching && (k.btn ? selected(k.btn) : k.on()) && !k.noCount);
           if (on) a.classList.add('is-on');
           if (on && !kidOn) a.setAttribute('aria-current', 'page');
-          a.addEventListener('click', () => { opened.clear(); (node.go ?? (() => node.btn.click()))(); });
+          if (!node.btn) a.setAttribute('aria-expanded', String(open));
+          a.addEventListener('click', () => {
+            if (!node.btn) { opened.set(node.key, !open); renderTree(); return; }
+            const keep = [...opened].filter(([k]) => k === 'group:subjects');
+            opened.clear(); for (const [k, v] of keep) opened.set(k, v);
+            (node.go ?? (() => node.btn.click()))();
+          });
           row.append(a);
           li.append(row);
           if (kids.length) li.append(build(kids, depth + 1));
