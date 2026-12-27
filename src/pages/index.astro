@@ -536,7 +536,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
       history.replaceState(null, '', url);
       if (typeof syncCrumbs === 'function') syncCrumbs();
-      if (typeof renderTree === 'function') renderTree();
+      if (typeof renderTree === 'function') { renderTree(); scrollTreeToCurrent(); }
     }
 
     // Dropdowns (Raja, 2026-12-27): one per level, joined by arrows. Each lists the buttons of its level
@@ -573,8 +573,9 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       }
     }
 
-    // Sidebar tree: Universities & Institutes → institution → subject → topic, then the subject tabs
-    // (with their topics), then Start here and the library. Only the branch you are in is open.
+    // Sidebar tree: University / Institute Courses → institution → subject → topic, then the subject
+    // tabs (with their topics), then Start here and the library. The branch you are in opens on its own;
+    // the arrow beside a name opens or closes its branch without changing the page (Raja, 2026-12-27).
     const tree = $('#tree');
     const partsOf = (b) => {
       const n = b.querySelector('.chip-count')?.textContent.trim() ?? '';
@@ -582,56 +583,97 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       return [text, n];
     };
     const selected = (b) => b.getAttribute('aria-selected') === 'true';
-    const areaKids = () => (areasRow.hidden ? [] : areaTabs.filter((b) => !b.hidden).map((b) => ({ key: `area:${b.dataset.split}:${b.dataset.areaTab}`, btn: b })));
+    const opened = new Map(); // key -> true/false, set by the arrows; cleared when you go somewhere
+    // Topics under a split ("maths" or "mit/engineering"). The current split uses the live buttons, with
+    // counts; another split lists its topic names, and choosing one first opens its parent.
+    const topicKids = (split, parentBtn) => {
+      if (!split) return [];
+      const live = !areasRow.hidden && selected(parentBtn) && areaTabs.some((b) => b.dataset.split === split && !b.hidden);
+      const btns = live ? areaTabs.filter((b) => !b.hidden) : areaTabs.filter((b) => b.dataset.split === split || b.dataset.areaTab === 'all');
+      return btns.map((b) => ({ key: `area:${split}:${b.dataset.areaTab}`, btn: b, noCount: !live, go: () => { if (!live) parentBtn.click(); b.click(); } }));
+    };
     function treeNodes() {
-      const searching = document.body.dataset.view === 'search';
-      const tabNode = (t) => ({
-        key: `tab:${t.dataset.tab}`, btn: t, branch: t.dataset.tab === 'unis' || t.dataset.tab === 'maths',
-        kids: () => (t.dataset.tab === 'unis'
-          ? subtabs.map((u) => ({
-              key: `uni:${u.dataset.uni}`, btn: u, branch: !!rowFor(u.dataset.uni),
-              kids: () => { const r = rowFor(u.dataset.uni); return r ? [...r.querySelectorAll('[data-grp]')].map((g) => ({ key: `grp:${u.dataset.uni}:${g.dataset.grp}`, btn: g, kids: areaKids,
-                branch: !!SPLIT_OF[`${u.dataset.uni}/${g.dataset.grp}`] || (g.dataset.grp === 'maths' && !!r.dataset.splitAreas) })) : []; },
-            }))
-          : areaKids()),
+      return tabs.map((t) => {
+        const id = t.dataset.tab;
+        if (id === 'unis') return {
+          key: 'tab:unis', btn: t,
+          kids: () => subtabs.map((u) => {
+            const r = rowFor(u.dataset.uni);
+            return {
+              key: `uni:${u.dataset.uni}`, btn: u,
+              kids: r ? () => [...r.querySelectorAll('[data-grp]')].map((g) => {
+                const key = `${u.dataset.uni}/${g.dataset.grp}`;
+                const split = SPLIT_OF[key] ? key : (g.dataset.grp === 'maths' && r.dataset.splitAreas ? 'maths' : '');
+                return { key: `grp:${key}`, btn: g, kids: split ? () => topicKids(split, g) : null };
+              }) : null,
+            };
+          }),
+        };
+        if (id === 'maths') return { key: 'tab:maths', btn: t, kids: () => topicKids('maths', t) };
+        return { key: `tab:${id}`, btn: t, kids: null };
       });
-      return { searching, nodes: tabs.map(tabNode) };
     }
     function renderTree() {
-      const { searching, nodes } = treeNodes();
-      const focusKey = document.activeElement?.closest?.('#tree') ? document.activeElement.dataset.key : null;
+      const searching = document.body.dataset.view === 'search';
+      const focused = document.activeElement?.closest?.('#tree') ? document.activeElement : null;
+      const focusSel = focused ? `[data-key="${CSS.escape(focused.dataset.key)}"]${focused.classList.contains('tree-toggle') ? '.tree-toggle' : '.tree-item'}` : '';
       const build = (list, depth) => {
         const ul = document.createElement('ul');
         ul.className = depth ? 'tree-branch' : 'tree';
+        if (depth) ul.setAttribute('role', 'group');
         for (const node of list) {
           const li = document.createElement('li');
-          const on = !searching && selected(node.btn);
-          const kids = on && node.kids ? node.kids() : [];
-          const [text, n] = partsOf(node.btn);
-          const a = document.createElement('button');
-          a.type = 'button'; a.className = `tree-item tree-item--d${depth}`; a.dataset.key = node.key;
           if (node.key === 'tab:start') li.className = 'tree-sep';
-          a.innerHTML = '<span class="tree-text"></span>' + (n ? '<span class="tree-count"></span>' : '');
+          const on = !searching && selected(node.btn);
+          const open = node.kids ? (opened.has(node.key) ? opened.get(node.key) : on) : false;
+          const kids = open ? node.kids() : [];
+          const [text, n] = partsOf(node.btn);
+          const row = document.createElement('div');
+          row.className = `tree-row tree-row--d${depth}`;
+          if (node.kids) {
+            const tog = document.createElement('button');
+            tog.type = 'button'; tog.className = 'tree-toggle'; tog.dataset.key = node.key;
+            tog.setAttribute('aria-expanded', String(open));
+            tog.setAttribute('aria-label', `${open ? 'Close' : 'Open'} ${text}`);
+            tog.innerHTML = '<span aria-hidden="true">▶</span>';
+            tog.addEventListener('click', () => {
+              const now = !open;
+              if (now) for (const sib of list) if (sib !== node && sib.kids) opened.set(sib.key, false);
+              opened.set(node.key, now);
+              renderTree();
+            });
+            row.append(tog);
+          } else {
+            const spacer = document.createElement('span'); spacer.className = 'tree-spacer'; spacer.setAttribute('aria-hidden', 'true'); row.append(spacer);
+          }
+          const a = document.createElement('button');
+          a.type = 'button'; a.className = 'tree-item'; a.dataset.key = node.key;
+          a.innerHTML = '<span class="tree-text"></span>' + (n && !node.noCount ? '<span class="tree-count"></span>' : '');
           a.querySelector('.tree-text').textContent = text;
-          if (n) a.querySelector('.tree-count').textContent = n;
-          if (node.branch) a.setAttribute('aria-expanded', String(kids.length > 0));
-          const deepest = on && !kids.some((k) => selected(k.btn));
+          if (n && !node.noCount) a.querySelector('.tree-count').textContent = n;
+          const kidOn = on && node.kids && node.kids().some((k) => !searching && selected(k.btn) && (!k.noCount || k.key.startsWith('area:')) && !k.noCount);
           if (on) a.classList.add('is-on');
-          if (deepest) a.setAttribute('aria-current', 'page');
-          a.addEventListener('click', () => node.btn.click());
-          li.append(a);
+          if (on && !kidOn) a.setAttribute('aria-current', 'page');
+          a.addEventListener('click', () => { opened.clear(); (node.go ?? (() => node.btn.click()))(); });
+          row.append(a);
+          li.append(row);
           if (kids.length) li.append(build(kids, depth + 1));
           ul.append(li);
         }
         return ul;
       };
-      const fresh = build(nodes, 0);
-      fresh.id = 'tree';
+      const fresh = build(treeNodes(), 0);
       tree.replaceChildren(...fresh.childNodes);
-      if (focusKey) tree.querySelector(`[data-key="${CSS.escape(focusKey)}"]`)?.focus();
-      const cur = tree.querySelector('[aria-current="page"]');
-      if (cur) { const box = $('#sidenav'); const r = cur.getBoundingClientRect(), br = box.getBoundingClientRect(); if (r.top < br.top || r.bottom > br.bottom) cur.scrollIntoView({ block: 'nearest' }); }
+      if (focusSel) tree.querySelector(focusSel)?.focus();
     }
+    let treeScrolled = false;
+    const scrollTreeToCurrent = () => {
+      const cur = tree.querySelector('[aria-current="page"]');
+      const box = $('#sidenav');
+      if (!cur || !box) return;
+      const r = cur.getBoundingClientRect(), br = box.getBoundingClientRect();
+      if (r.top < br.top || r.bottom > br.bottom) box.scrollTop += r.top - br.top - 60;
+    };
     // Hide or show the sidebar; remembered on this device. Narrow tablets start with it hidden.
     const NAV_KEY = 'olh-sidenav';
     const setNav = (open) => { document.body.classList.toggle('nav-closed', !open); $('#sidenav-show').hidden = open; try { localStorage.setItem(NAV_KEY, open ? 'open' : 'closed'); } catch {} };

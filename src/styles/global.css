@@ -1162,3 +1162,22 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .tree-item:focus-visible { outline: 2px solid #4338ca; outline-offset: 1px; }
 .tree-item::before { content: ""; flex: 0 0 0.8em; width: 0.8em; text-align: center; }
 .tree-item[aria-expanded]::before { content: "▸"; }
+
+/* Tree rows: a toggle arrow (opens or closes the branch) and the name (goes there). */
+.tree-row { display: flex; align-items: center; gap: 2px; }
+.tree-item::before, .tree-item[aria-expanded]::before { content: none; }
+.tree-toggle, .tree-spacer { flex: 0 0 30px; width: 30px; height: 30px; }
+.tree-toggle {
+    display: inline-grid; place-items: center; padding: 0; font-size: 0.95rem; line-height: 1; color: #4b5563;
+    background: none; border: 0; border-radius: 8px; cursor: pointer;
+}
+.tree-toggle span { display: inline-block; transition: transform 0.15s ease; }
+.tree-toggle[aria-expanded="true"] { color: #4338ca; }
+.tree-toggle[aria-expanded="true"] span { transform: rotate(90deg); }
+.tree-toggle:hover { background: #ece9fb; color: #312e81; }
+.tree-toggle:focus-visible { outline: 2px solid #4338ca; outline-offset: 1px; }
+@media (prefers-reduced-motion: reduce) { .tree-toggle span { transition: none; } }
+.tree-row .tree-item { flex: 1 1 auto; min-width: 0; padding-left: 4px; }
+.tree-row--d0 .tree-item { font-weight: 700; }
+.tree-row--d2 .tree-item, .tree-row--d3 .tree-item { font-size: 0.84rem; font-weight: 500; }
+.tree-branch { margin-left: 14px; padding-left: 4px; }
