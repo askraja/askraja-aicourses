@@ -226,16 +226,16 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
         <nav class="hero-logos" aria-label="Courses by institution">
           <ul>
             {[...sections].sort((a, b) => b.courses.length - a.courses.length).map(({ uni, courses }) => (
-              <li><a href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} title={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
+              <li><a href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} data-tip={`${uni.short}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`} aria-label={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
                 {OFFICIAL_LOGOS.has(uni.id)
-                  ? <img src={`${base}images/logos/${uni.logo}`} alt={uni.name} height="28" loading="lazy" />
+                  ? <img src={`${base}images/logos/${uni.logo}`} alt="" height="28" loading="lazy" />
                   : <span class={`hero-logo-name hero-logo-name--${uni.id}`}>{uni.short}</span>}
-                <span class="hero-logo-n" aria-label={`${courses.length} courses`}>{courses.length}</span>
               </a></li>
             ))}
             <li><a class="hero-logos-all" href={`${base}?tab=unis`} data-goto-uni="">All {sections.length} →</a></li>
           </ul>
         </nav>
+        <div class="hero-tip" id="hero-tip" role="tooltip" hidden></div>
         <p class="hero-logos-note">Logos belong to their institutions. Open Lecture Hall is independent and not affiliated with or endorsed by them.</p>
       </div>
     </div>
@@ -711,6 +711,19 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       subtabs.find((s) => s.dataset.uni === id)?.click();
       document.querySelector('.page')?.scrollIntoView({ block: 'start' });
     });
+
+    // Course counts for the header logos appear on hover and keyboard focus (Raja, 2026-12-27).
+    const tip = $('#hero-tip');
+    const showTip = (a) => {
+      tip.textContent = a.dataset.tip; tip.hidden = false;
+      const r = a.getBoundingClientRect(), wr = tip.offsetParent.getBoundingClientRect();
+      tip.style.left = `${Math.max(0, Math.min(wr.width - tip.offsetWidth, r.left - wr.left + r.width / 2 - tip.offsetWidth / 2))}px`; tip.style.top = `${r.bottom - wr.top + 6}px`;
+    };
+    for (const a of $$('.hero-logos a[data-tip]')) {
+      a.addEventListener('mouseenter', () => showTip(a)); a.addEventListener('focus', () => showTip(a));
+      a.addEventListener('mouseleave', () => { tip.hidden = true; }); a.addEventListener('blur', () => { tip.hidden = true; });
+    }
+    $('.hero-logos ul')?.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true });
 
     function reset() {
       input.value = '';
