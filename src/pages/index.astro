@@ -973,6 +973,21 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       if (anchor) { anchor.open = true; anchor.scrollIntoView({ block: 'start' }); }
       else $('.page')?.scrollIntoView({ block: 'start' });
     });
+    // Start here tiles pack like a wall of stones (Raja, 2026-12-27): each tile spans as many 1px grid rows
+    // as its height needs, so it sits right under the tile above it; the order stays the subject order.
+    {
+      const grid = $('.subject-tiles');
+      const GAP = 12, ROW = 1;
+      const fit = (tile) => {
+        const h = tile.getBoundingClientRect().height; // its own content height, since tiles align to the top
+        if (h) tile.style.gridRowEnd = `span ${Math.ceil((h + GAP) / ROW)}`;
+      };
+      if (grid && 'ResizeObserver' in window) {
+        grid.classList.add('is-packed');
+        const ro = new ResizeObserver((entries) => { for (const e of entries) fit(e.target); });
+        for (const tile of grid.children) ro.observe(tile);
+      }
+    }
     // Arriving at the plain address: the menu shows only its top-level items, every branch closed (Raja, 2026-12-27).
     if (!location.search && !hash) opened.set('tab:unis', false);
     if (!(hash && goTo(hash))) apply();
