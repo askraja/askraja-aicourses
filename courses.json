@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T19:47:08.907Z",
+ "generated": "2026-12-27T19:52:26.587Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -1577,7 +1577,7 @@
    "title": "Noninvasive Imaging in Biology and Medicine",
    "description": "Theory and use of noninvasive imaging in biology and medicine, with an emphasis on neuroimaging: MRI, PET and related methods.",
    "topics": [
-    "healthcare",
+    "medicine",
     "biology"
    ],
    "level": "advanced",
@@ -22367,7 +22367,7 @@
    "title": "Antimicrobial Stewardship: Optimization of Antibiotic Practices",
    "description": "Using antibiotics well: guideline-based treatment of common infections, sepsis protocols and planning a stewardship program.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22392,7 +22392,7 @@
    "title": "Optimizing Antimicrobial Therapy with Timeouts",
    "description": "Pausing to reassess antibiotics in hospital patients, with cases on pneumonia, skin infections, catheter infections and neutropenic fever.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22417,7 +22417,7 @@
    "title": "To Prescribe or Not To Prescribe? Antibiotics and Outpatient Infections",
    "description": "When outpatients need antibiotics, which to choose and for how long, and how to explain the decision to patients.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22442,7 +22442,7 @@
    "title": "How To Taper Patients Off Of Chronic Opioid Therapy",
    "description": "Weighing long-term opioid risks, tapering safely, supporting patients through withdrawal and finding other ways to treat pain.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22467,7 +22467,7 @@
    "title": "Congenital Hypothyroidism: What Every Primary Care Provider Needs to Know",
    "description": "Spotting, confirming and treating hypothyroidism in newborns, with lab monitoring and advice for parents.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22492,7 +22492,7 @@
    "title": "Focused Bedside TTE and Ultrasound",
    "description": "Heart and lung ultrasound at the bedside: the physics, the standard views, Doppler, measurements and assessing circulation.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22517,7 +22517,7 @@
    "title": "Hypertension in Primary Care",
    "description": "Diagnosing high blood pressure, what drives it, and treatment plans for patients whose pressure resists the usual drugs.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22542,7 +22542,7 @@
    "title": "Identifying Early Signs of Psychosis in Adolescents and Young Adults",
    "description": "Early warning signs of psychosis, questions to screen with, and how to talk with young people and their families.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22567,7 +22567,7 @@
    "title": "Musculoskeletal Primer for the Non-Orthopedist",
    "description": "Telling common bone, joint and muscle problems apart, when imaging helps, and exercises patients can do at home.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22592,7 +22592,7 @@
    "title": "HealthPro Advantage: Anti-Doping Education for the Health Professional",
    "description": "Caring for athletes under anti-doping rules: the prohibited list, sample collection, sanctions and medical exemptions.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22617,7 +22617,7 @@
    "title": "Clinicians and Firearms 2.0",
    "description": "Preventing firearm injury in medical practice: the epidemiology, talking with patients and families, safer homes and the law.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22642,7 +22642,7 @@
    "title": "Native American Youth Mental Health ECHO",
    "description": "Sessions on supporting Indigenous youth: historical trauma, early psychosis, community-led suicide prevention and traditional healing.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22667,7 +22667,7 @@
    "title": "CSI: ME Case Studies in Medical Errors",
    "description": "Investigate cases of medical error: patient identification, labeling, medication checks, teamwork and root cause analysis.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22692,7 +22692,7 @@
    "title": "SafetyQuest: Level One - QI Basics",
    "description": "A game-style start in patient safety and quality improvement: handoffs, debriefs, national safety goals and improvement cycles.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22717,7 +22717,7 @@
    "title": "SafetyQuest: Level Two - Moving Beyond QI Basics",
    "description": "Learning from error: root cause analysis, fishbone and Pareto charts, checklists, process maps and safety culture.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22742,7 +22742,7 @@
    "title": "SafetyQuest: Level Three - Implementing QI",
    "description": "Running an improvement project: failure analysis, stakeholders, surgical time-outs, reporting near misses and disclosing errors.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22767,7 +22767,7 @@
    "title": "SafetyQuest: Level Four - Mastering QI",
    "description": "Lean methods, cutting waste, statistical process control and high-value care, practised on patient safety cases.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "advanced",
    "added": "2026-12-27",
@@ -22792,7 +22792,7 @@
    "title": "Communicating with Presence",
    "description": "Five habits for better clinical conversations: prepare, listen fully, agree on priorities, connect to the story, notice emotion.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22817,7 +22817,7 @@
    "title": "Virtual Care with Presence",
    "description": "Keeping the human connection in video visits, with the Presence 5 approach adapted to telemedicine.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22842,7 +22842,7 @@
    "title": "Unconscious Bias in Medicine",
    "description": "How hidden bias about gender, race and culture shapes everyday encounters, and practical ways to counter it.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22867,7 +22867,7 @@
    "title": "Health Across the Gender Spectrum",
    "description": "Gender identity through the stories of six transgender children and their families, and how homes, schools and clinics can help.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22892,7 +22892,7 @@
    "title": "Introduction to Population Health",
    "description": "What shapes the health of whole communities: social conditions, the built environment, who pays for US care, and disparities.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22917,7 +22917,7 @@
    "title": "Partnering with Patients and the Public in Co-Production",
    "description": "Doing health research with patients as partners: research plans, protocols, shared leadership and a capstone project.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
@@ -22942,7 +22942,7 @@
    "title": "Thinking Critically: Interpreting Randomized Clinical Trials",
    "description": "How to read a randomized trial critically: randomization, blinding, bias and whether the results hold up.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -22967,7 +22967,7 @@
    "title": "Thinking Critically: Interpreting Screening Trials",
    "description": "How studies of screening tests are designed, and how to judge whether their findings can be trusted.",
    "topics": [
-    "healthcare"
+    "medicine"
    ],
    "level": "intermediate",
    "added": "2026-12-27",
@@ -25694,7 +25694,7 @@
    "topics": [
     "engineering",
     "biology",
-    "healthcare"
+    "medicine"
    ],
    "level": "intro",
    "added": "2026-12-27",
