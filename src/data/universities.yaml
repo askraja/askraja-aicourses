@@ -58,7 +58,7 @@
 - id: helsinki
   name: University of Helsinki
   short: Helsinki
-  logo: helsinki.svg
+  logo: helsinki.png
   website: https://www.helsinki.fi
 
 - id: tum

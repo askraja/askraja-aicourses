@@ -50,7 +50,7 @@ const sections = universities
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
 // Institutions whose file in public/images/logos/ is their real logo; the rest are simple monograms, shown by name in the header row.
-const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford']);
+const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford', 'helsinki']);
 // Subject subtabs inside an institution's section, for institutions with many courses. A course goes
 // in the first group (in GROUP_MATCH order) that shares one of its topics, and also in any other
 // ALSO_IN group it matches; `more` takes the rest.

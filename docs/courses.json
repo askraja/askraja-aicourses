@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T17:51:40.695Z",
+ "generated": "2026-12-27T17:54:10.053Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -70,7 +70,7 @@
    "id": "helsinki",
    "name": "University of Helsinki",
    "short": "Helsinki",
-   "logo": "https://askraja.github.io/askraja-courses/images/logos/helsinki.svg",
+   "logo": "https://askraja.github.io/askraja-courses/images/logos/helsinki.png",
    "website": "https://www.helsinki.fi"
   },
   {
