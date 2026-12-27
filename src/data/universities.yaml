@@ -43,6 +43,12 @@
   logo: caltech.svg
   website: https://www.caltech.edu
 
+- id: yale
+  name: Yale University
+  short: Yale
+  logo: yale.svg
+  website: https://www.yale.edu
+
 - id: nih
   name: National Institutes of Health
   short: NIH
