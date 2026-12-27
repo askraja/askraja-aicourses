@@ -22,6 +22,9 @@ const byTitle = (...titles: string[]) => archived.filter((a) => titles.includes(
 const bySubject = (id: string) => archived.filter((a) => a.subject === id);
 // Subject tabs: university courses with these topics, plus library collections on the subject.
 const subjectTabs = [
+  // Science and Mathematics come first (Raja, 2026-12-27).
+  { id: 'science', label: 'Science', icon: '⚛', tone: 'emerald', topics: ['physics', 'astronomy', 'materials', 'biology', 'neuroscience'], blurb: 'Physics, astronomy, chemistry and materials, biology and neuroscience, from every university on the site.', lib: [] as Archived[] },
+  { id: 'maths', label: 'Mathematics', icon: 'π', tone: 'cyan', topics: ['mathematics', 'math-for-ml'], blurb: 'Algebra, calculus, statistics and pure mathematics, plus the mathematics behind machine learning.', lib: [] as Archived[] },
   { id: 'ml', label: 'Machine learning', icon: '∑', tone: 'indigo', topics: ['machine-learning'], blurb: 'University machine-learning courses and full open curricula.',
     lib: byTitle('ML for Beginners', 'AI for Beginners', 'Machine Learning Collection', 'Homemade Machine Learning') },
   { id: 'dl', label: 'Deep learning', icon: '⧉', tone: 'violet', topics: ['deep-learning'], blurb: 'Neural networks, from first principles to modern architectures.',
@@ -31,9 +34,7 @@ const subjectTabs = [
   { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI and machine learning applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
   { id: 'python', label: 'Python and Jupyter', icon: '❯_', tone: 'teal', topics: ['programming'], blurb: 'Programming courses and hands-on Python and Jupyter notebooks.', lib: bySubject('python') },
   { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: ['algorithms', 'computer-science'], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
-  { id: 'maths', label: 'Mathematics', icon: 'π', tone: 'cyan', topics: ['mathematics', 'math-for-ml'], blurb: 'Algebra, calculus, statistics and pure mathematics, plus the mathematics behind machine learning.', lib: [] as Archived[] },
   { id: 'tech', label: 'Technology', icon: '⚙', tone: 'slate', topics: ['technology'], blurb: 'Cyber security, networks, electronics and designing technology for people.', lib: [] as Archived[] },
-  { id: 'science', label: 'Science', icon: '⚛', tone: 'emerald', topics: ['physics', 'astronomy', 'materials', 'biology', 'neuroscience'], blurb: 'Physics, astronomy, chemistry and materials, biology and neuroscience, from every university on the site.', lib: [] as Archived[] },
   { id: 'algo', label: 'Algorithms', icon: '⟲', tone: 'green', topics: ['algorithms'], blurb: 'Data structures and algorithms, from university courses.', lib: [] as Archived[] },
   { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics', 'ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI, plus ethics in computing and science.', lib: bySubject('ethics') },
   { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },

@@ -1,5 +1,6 @@
 // Addresses and data shared by the page, the Atom feed and the JSON export.
 import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { getCollection } from 'astro:content';
 import yaml from 'js-yaml';
 
@@ -33,6 +34,25 @@ const TERM: Record<string, string> = { S: 'Spring', F: 'Fall', W: 'Winter', U: '
 
 // New courses, and new editions of courses already listed, newest first: the "Recently added"
 // list and the feed.
+// When each course id first appeared in courses.yaml, from git history (seconds, plus a fraction
+// that keeps the order inside one commit). Empty when git or its history is not available.
+let addedAt: Map<string, number> | null = null;
+function commitOrder() {
+  if (addedAt) return addedAt;
+  addedAt = new Map();
+  try {
+    const log = execFileSync('git', ['log', '--reverse', '--format=@@@%ct', '-p', '--unified=0', '--', 'src/data/courses.yaml'],
+      { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] });
+    let ts = 0, n = 0;
+    for (const line of log.split('\n')) {
+      if (line.startsWith('@@@')) { ts = Number(line.slice(3)); n = 0; continue; }
+      const m = /^\+- id: (\S+)/.exec(line);
+      if (m && !addedAt.has(m[1])) addedAt.set(m[1], ts + ++n / 1e6);
+    }
+  } catch { /* no git: same-day additions keep the order of courses.yaml */ }
+  return addedAt;
+}
+
 export async function additions() {
   const { universities, courses } = await loadData();
   const short = new Map(universities.map((u) => [u.id, u.short]));
@@ -48,5 +68,7 @@ export async function additions() {
                  title: `${uni} ${heading(c)}: ${kind}, ${when}`, summary: `New ${kind} for ${when}.` });
     }
   }
-  return out.sort((a, b) => b.date.localeCompare(a.date));
+  // Newest first; on the same day, the course committed last comes first (Raja, 2026-12-27).
+  const at = commitOrder();
+  return out.sort((a, b) => b.date.localeCompare(a.date) || (at.get(b.course) ?? 0) - (at.get(a.course) ?? 0));
 }

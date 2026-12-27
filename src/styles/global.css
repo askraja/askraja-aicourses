@@ -1295,4 +1295,3 @@ body[data-index] .page-main > :not(.uni-index) { display: none !important; }
 .intro-blocks .recent li { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .intro-blocks .recent-more { margin-top: 6px; font-size: 0.8rem; }
 @media (max-width: 640px) { .intro-blocks .recent ul { grid-template-columns: minmax(0, 1fr); } .intro-blocks .recent { padding: 12px 14px; } }
-@media (max-width: 640px) { .intro-blocks .recent li:nth-child(n+5) { display: none; } }
