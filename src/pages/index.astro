@@ -61,8 +61,13 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'physics', label: 'Physics', topics: ['physics'] },
     { id: 'materials', label: 'Materials and chemistry', topics: ['materials'] },
     { id: 'bio', label: 'Biology and neuroscience', topics: ['biology', 'neuroscience', 'healthcare'] },
+    { id: 'earth', label: 'Earth, oceans and planets', topics: ['earth-science', 'astronomy'] },
+    { id: 'economics', label: 'Economics and management', topics: ['economics', 'management'] },
+    { id: 'architecture', label: 'Architecture and planning', topics: ['architecture'] },
+    { id: 'humanities', label: 'Humanities, arts and languages', topics: ['humanities', 'arts', 'philosophy'] },
+    { id: 'education', label: 'Education', topics: ['education'] },
     { id: 'sts', label: 'Science, technology and society', topics: ['sts'] },
-    { id: 'more', label: 'Leadership and more', topics: [] },
+    { id: 'more', label: 'Leadership, mind and more', topics: [] },
   ],
   // No 'ai-foundations' under AI here, so that AI in Healthcare sits with the other medicine courses.
   stanford: [
@@ -83,7 +88,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
   ],
 };
 const ALSO_IN = ['maths', 'ethics', 'cs'];
-const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio', 'economics', 'philosophy'];
+const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio', 'economics', 'philosophy', 'earth', 'architecture', 'humanities', 'education'];
 const groupOf: Record<string, string[]> = {};
 for (const c of all) {
   const groups = UNI_GROUPS[c.university.id];
