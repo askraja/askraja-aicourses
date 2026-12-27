@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:54:13.257Z",
+ "generated": "2026-12-27T15:57:42.989Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -287,6 +287,108 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-s062"
+  },
+  {
+   "id": "mit-esd-932",
+   "code": "ESD.932",
+   "aliases": [
+    "Engineering Ethics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Engineering Ethics",
+   "description": "Ethics for engineers in general, not AI-specific: professional responsibility, safety, risk and case studies of engineering decisions.",
+   "topics": [
+    "ethics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-esd-932"
+  },
+  {
+   "id": "mit-6-828",
+   "code": "6.828",
+   "aliases": [
+    "Operating System Engineering",
+    "xv6",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Operating System Engineering",
+   "description": "How operating systems work, built hands-on: virtual memory, processes, file systems and concurrency, with labs on a small teaching OS.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2012,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-828"
+  },
+  {
+   "id": "mit-esd-33",
+   "code": "ESD.33",
+   "aliases": [
+    "Systems Engineering",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Systems Engineering",
+   "description": "Principles and methods of systems engineering: requirements, architecture, design trade-offs, robustness and managing complex projects.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "U",
+     "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-esd-33"
+  },
+  {
+   "id": "mit-22-312",
+   "code": "22.312",
+   "aliases": [
+    "Engineering of Nuclear Reactors",
+    "nuclear engineering",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Engineering of Nuclear Reactors",
+   "description": "How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-312"
   },
   {
    "id": "mit-6-s191",
