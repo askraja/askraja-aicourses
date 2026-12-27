@@ -32,6 +32,7 @@ const subjectTabs = [
   { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: [] as string[], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
   { id: 'algo', label: 'Algorithms and interviews', icon: '⟲', tone: 'green', topics: [] as string[], blurb: 'Data structures, algorithms and interview preparation.',
     lib: byTitle('Coding Interview University', 'Programming Projects') },
+  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI.', lib: [] as Archived[] },
   { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },
 ];
 const tabTopicsJson = JSON.stringify(Object.fromEntries(subjectTabs.map((t) => [t.id, t.topics])));

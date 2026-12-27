@@ -991,3 +991,14 @@
   added: "2026-12-08"
   editions:
     - { year: 2026, url: "https://opendata.ncats.nih.gov/rwd", added: "2026-12-08" }
+
+- id: helsinki-ethics-of-ai
+  university: helsinki
+  title: Ethics of AI
+  aliases: ["MOOC.fi", "AI ethics", "responsible AI"]
+  description: "Free online course on the ethical side of AI: fairness, accountability, transparency, privacy and the human rights questions AI raises."
+  topics: [ai-ethics, ai-foundations]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://ethics-of-ai.mooc.fi/", added: "2026-12-27" }

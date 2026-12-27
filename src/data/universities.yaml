@@ -48,3 +48,9 @@
   short: NIH
   logo: nih.png
   website: https://www.nih.gov
+
+- id: helsinki
+  name: University of Helsinki
+  short: Helsinki
+  logo: helsinki.svg
+  website: https://www.helsinki.fi

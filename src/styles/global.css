@@ -989,3 +989,4 @@ body:not([data-view="unis"]) .university-count { display: none; }
     .university-count { display: none; }
 }
 .course-description { flex-grow: 0; max-height: calc(1.55em * 3); } .course-card .course-links { margin-top: auto; }
+.tab--plum { --tone: #86198f; } .panel-title--plum { --tone: #86198f; }
