@@ -12,6 +12,7 @@ export const TOPICS = [
   'leadership', 'cognitive-science', 'sustainability',
   'physics', 'engineering', 'materials', 'neuroscience', 'sts',
   'economics', 'philosophy', 'astronomy',
+  'management', 'earth-science', 'architecture', 'education', 'humanities', 'arts',
 ];
 export const LEVELS = ['intro', 'intermediate', 'advanced'];
 export const TERMS = ['S', 'F', 'W', 'U']; // Spring, Fall, Winter, Summer
@@ -29,6 +30,8 @@ export const TOPIC_LABELS = {
   physics: 'Physics', engineering: 'Engineering', materials: 'Materials and chemistry', neuroscience: 'Neuroscience',
   sts: 'Science and society',
   economics: 'Economics', philosophy: 'Philosophy', astronomy: 'Astronomy',
+  management: 'Management', 'earth-science': 'Earth science', architecture: 'Architecture and planning',
+  education: 'Education', humanities: 'Humanities', arts: 'Arts and music',
 };
 // Areas of mathematics: the buttons that split the long mathematics lists. Every course with a
 // mathematics topic has one (checked by scripts/validate-data.mjs).
