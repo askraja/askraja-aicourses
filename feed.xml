@@ -50,6 +50,76 @@
     <summary>How generative AI works and how it is changing teaching and learning in schools, with practical and ethical considerations.</summary>
   </entry>
   <entry>
+    <title>MIT ESD.932: Engineering Ethics</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-esd-932"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-esd-932</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Ethics for engineers in general, not AI-specific: professional responsibility, safety, risk and case studies of engineering decisions.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.828: Operating System Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-828"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-828</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How operating systems work, built hands-on: virtual memory, processes, file systems and concurrency, with labs on a small teaching OS.</summary>
+  </entry>
+  <entry>
+    <title>MIT ESD.33: Systems Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-esd-33"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-esd-33</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Principles and methods of systems engineering: requirements, architecture, design trade-offs, robustness and managing complex projects.</summary>
+  </entry>
+  <entry>
+    <title>MIT 22.312: Engineering of Nuclear Reactors</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-312"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-22-312</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.</summary>
+  </entry>
+  <entry>
+    <title>MIT 16.842: Fundamentals of Systems Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-842"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-16-842</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.</summary>
+  </entry>
+  <entry>
+    <title>MIT 16.A47: The Engineer of 2020</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-a47"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-16-a47</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.</summary>
+  </entry>
+  <entry>
+    <title>MIT 1.010: Uncertainty in Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-1-010"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-1-010</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.</summary>
+  </entry>
+  <entry>
+    <title>MIT 2.717J: Optical Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-717j"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-2-717j</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.</summary>
+  </entry>
+  <entry>
+    <title>MIT 3.003: Principles of Engineering Practice</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-003"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-3-003</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.</summary>
+  </entry>
+  <entry>
+    <title>MIT 6.033: Computer System Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-033"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-033</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -286,75 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Bayesian Statistics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Linear Programming: The Basic Ideas</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-linear-programming"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-linear-programming</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Model real problems, solve two-variable cases graphically, then use the simplex method. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-analysis</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Real numbers, inequalities, proof techniques, least upper bounds and the triangle inequality. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Group Theory</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-group-theory</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Symmetry in two and three dimensions, composition and inverses, and the group axioms. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Introduction to Complex Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-complex-analysis</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Complex differentiation, the Cauchy-Riemann equations and integration along contours. About 12 hours.</summary>
-  </entry>
-  <entry>
-    <title>MIT HST.947: AI in Healthcare</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-hst-947"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-hst-947</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>MIT's Medical Artificial Intelligence course on OpenCourseWare: how AI methods are applied to clinical reasoning and medical decision-making.</summary>
-  </entry>
-  <entry>
-    <title>Stanford AI in Healthcare</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-ai-in-healthcare"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-ai-in-healthcare</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Prof. Matt Lungren and Prof. Justin Norden talk with clinicians, industry leaders and researchers about AI's impact and uses in medicine.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Stanford Medicine's AI in Life Sciences Symposium</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-ai-in-life-sciences-symposium"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-ai-in-life-sciences-symposium</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Lightning talks and AI demos from Stanford Medicine and industry on where AI already delivers value in biomedicine and drug development.</summary>
-  </entry>
-  <entry>
-    <title>Stanford Health and Medicine Courses</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#stanford-online-health-medicine"/>
-    <id>https://askraja.github.io/askraja-aicourses/#stanford-online-health-medicine</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Stanford Online's catalogue of free health and medicine courses, filtered to free offerings across its health-related topics.</summary>
-  </entry>
-  <entry>
-    <title>NIH AI Data Hub</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub"/>
-    <id>https://askraja.github.io/askraja-aicourses/#nih-ai-data-hub</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>NCATS' free training hub for health AI, machine learning and real-world data, for clinicians, researchers and data scientists at every level.</summary>
   </entry>
 </feed>

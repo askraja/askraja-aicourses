@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:55:21.065Z",
+ "generated": "2026-12-27T15:59:31.850Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -287,6 +287,264 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-6-s062"
+  },
+  {
+   "id": "mit-esd-932",
+   "code": "ESD.932",
+   "aliases": [
+    "Engineering Ethics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Engineering Ethics",
+   "description": "Ethics for engineers in general, not AI-specific: professional responsibility, safety, risk and case studies of engineering decisions.",
+   "topics": [
+    "ethics"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-esd-932"
+  },
+  {
+   "id": "mit-6-828",
+   "code": "6.828",
+   "aliases": [
+    "Operating System Engineering",
+    "xv6",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Operating System Engineering",
+   "description": "How operating systems work, built hands-on: virtual memory, processes, file systems and concurrency, with labs on a small teaching OS.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2012,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-828"
+  },
+  {
+   "id": "mit-esd-33",
+   "code": "ESD.33",
+   "aliases": [
+    "Systems Engineering",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Systems Engineering",
+   "description": "Principles and methods of systems engineering: requirements, architecture, design trade-offs, robustness and managing complex projects.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "U",
+     "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-esd-33"
+  },
+  {
+   "id": "mit-22-312",
+   "code": "22.312",
+   "aliases": [
+    "Engineering of Nuclear Reactors",
+    "nuclear engineering",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Engineering of Nuclear Reactors",
+   "description": "How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-22-312"
+  },
+  {
+   "id": "mit-16-842",
+   "code": "16.842",
+   "aliases": [
+    "Fundamentals of Systems Engineering",
+    "MIT OpenCourseWare",
+    "aerospace"
+   ],
+   "title": "Fundamentals of Systems Engineering",
+   "description": "MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/16-842-fundamentals-of-systems-engineering-fall-2015/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-16-842"
+  },
+  {
+   "id": "mit-16-a47",
+   "code": "16.A47",
+   "aliases": [
+    "The Engineer of 2020",
+    "MIT OpenCourseWare"
+   ],
+   "title": "The Engineer of 2020",
+   "description": "A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/16-a47-the-engineer-of-2020-fall-2009/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-16-a47"
+  },
+  {
+   "id": "mit-1-010",
+   "code": "1.010",
+   "aliases": [
+    "Uncertainty in Engineering",
+    "probability",
+    "statistics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Uncertainty in Engineering",
+   "description": "Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.",
+   "topics": [
+    "mathematics",
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/1-010-uncertainty-in-engineering-fall-2008/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-1-010"
+  },
+  {
+   "id": "mit-2-717j",
+   "code": "2.717J",
+   "aliases": [
+    "Optical Engineering",
+    "optics",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Optical Engineering",
+   "description": "Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.",
+   "topics": [
+    "technology"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2002,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/2-717j-optical-engineering-spring-2002/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-2-717j"
+  },
+  {
+   "id": "mit-3-003",
+   "code": "3.003",
+   "aliases": [
+    "Principles of Engineering Practice",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Principles of Engineering Practice",
+   "description": "The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.",
+   "topics": [
+    "technology"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2010,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-3-003"
+  },
+  {
+   "id": "mit-6-033",
+   "code": "6.033",
+   "aliases": [
+    "Computer System Engineering",
+    "computer systems",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Computer System Engineering",
+   "description": "How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-033"
   },
   {
    "id": "mit-6-s191",
