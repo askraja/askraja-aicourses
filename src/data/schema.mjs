@@ -8,6 +8,7 @@ export const TOPICS = [
   'generative-models', 'llms', 'learning-theory', 'math-for-ml', 'probabilistic-models',
   'healthcare', 'biology', 'creative-ai', 'ai-foundations', 'data-science', 'programming',
   'multimodal', 'mlops', 'ai-ethics', 'algorithms',
+  'computer-science', 'mathematics', 'technology', 'ethics',
 ];
 export const LEVELS = ['intro', 'intermediate', 'advanced'];
 export const TERMS = ['S', 'F', 'W', 'U']; // Spring, Fall, Winter, Summer
@@ -20,6 +21,7 @@ export const TOPIC_LABELS = {
   'math-for-ml': 'Math for ML', 'probabilistic-models': 'Probabilistic models', healthcare: 'Healthcare',
   biology: 'Biology', 'creative-ai': 'Creative AI', 'ai-foundations': 'AI foundations',
   'data-science': 'Data science', programming: 'Programming', multimodal: 'Multimodal', mlops: 'MLOps', 'ai-ethics': 'AI ethics', algorithms: 'Algorithms',
+  'computer-science': 'Computer science', mathematics: 'Mathematics', technology: 'Technology', ethics: 'Ethics',
 };
 export const LEVEL_LABELS = { intro: 'Intro', intermediate: 'Intermediate', advanced: 'Advanced' };
 

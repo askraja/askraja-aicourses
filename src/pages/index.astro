@@ -30,10 +30,12 @@ const subjectTabs = [
     lib: byTitle('Python for GenAI') },
   { id: 'health', label: 'AI in Medicine / Healthcare', icon: '✚', tone: 'red', topics: ['healthcare'], blurb: 'AI and machine learning applied to medicine, healthcare and the life sciences.', lib: [] as Archived[] },
   { id: 'python', label: 'Python and Jupyter', icon: '❯_', tone: 'teal', topics: ['programming'], blurb: 'Programming courses and hands-on Python and Jupyter notebooks.', lib: bySubject('python') },
-  { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: ['algorithms'], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
+  { id: 'cs', label: 'Computer science', icon: '⌘', tone: 'amber', topics: ['algorithms', 'computer-science'], blurb: 'Computer-science video lectures, study plans and projects.', lib: bySubject('cs') },
+  { id: 'maths', label: 'Mathematics', icon: 'π', tone: 'cyan', topics: ['mathematics', 'math-for-ml'], blurb: 'Algebra, calculus, statistics and pure mathematics, plus the mathematics behind machine learning.', lib: [] as Archived[] },
+  { id: 'tech', label: 'Technology', icon: '⚙', tone: 'slate', topics: ['technology'], blurb: 'Cyber security, networks, electronics and designing technology for people.', lib: [] as Archived[] },
   { id: 'algo', label: 'Algorithms and interviews', icon: '⟲', tone: 'green', topics: ['algorithms'], blurb: 'Data structures, algorithms and interview preparation.',
     lib: byTitle('Coding Interview University', 'Programming Projects') },
-  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI.', lib: bySubject('ethics') },
+  { id: 'ethics', label: 'AI Ethics', icon: '⚖', tone: 'plum', topics: ['ai-ethics', 'ethics'], blurb: 'Responsible AI: fairness, accountability, transparency, privacy and the societal impact of AI, plus ethics in computing and science.', lib: bySubject('ethics') },
   { id: 'obs', label: 'Telemetry and Observability', icon: '◉', tone: 'sky', topics: [] as string[], blurb: 'OpenTelemetry, metrics, logs and tracing: courses, labs and workshops.', lib: bySubject('observability') },
 ];
 const tabTopicsJson = JSON.stringify(Object.fromEntries(subjectTabs.map((t) => [t.id, t.topics])));
@@ -58,7 +60,7 @@ const stats = [
 ];
 const shorts = sections.map((s) => s.uni.short);
 const uniList = `${shorts.slice(0, -1).join(', ')} and ${shorts.at(-1)}`;
-const description = `${all.length} free machine-learning courses from ${uniList}: lectures, notes and assignments, with every yearly edition linked.`;
+const description = `${all.length} free courses in AI, machine learning, computer science, mathematics and technology from ${uniList}: lectures, notes and assignments, with every yearly edition linked.`;
 
 // Filter buttons with course counts. Topics used by at least four courses show first; the rest
 // sit behind "More topics".
@@ -115,7 +117,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       <div class="hero-copy">
         <h1 id="hero-title">Open Lecture Hall</h1>
         <p class="hero-lede">Free courses and open learning material in artificial intelligence, machine learning, Python, Jupyter,
-          computer science and algorithms, from leading universities and well-loved open projects. All in one place.
+          computer science, mathematics, technology and algorithms, from leading universities and well-loved open projects. All in one place.
           Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
       </div>
       <ul class="hero-stats" aria-label="At a glance">

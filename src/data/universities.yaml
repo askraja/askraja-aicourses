@@ -72,3 +72,9 @@
   short: Oxford
   logo: oxford.svg
   website: https://www.ox.ac.uk
+
+- id: open-university
+  name: The Open University
+  short: Open University
+  logo: open-university.svg
+  website: https://www.open.edu/openlearn/
