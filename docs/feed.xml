@@ -2,358 +2,358 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Open Lecture Hall: recently added</title>
   <subtitle>New free machine-learning courses and new editions of listed ones.</subtitle>
-  <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/"/>
-  <link rel="self" href="https://askraja.github.io/askraja-aicourses/feed.xml"/>
-  <id>https://askraja.github.io/askraja-aicourses/feed.xml</id>
+  <link rel="alternate" href="https://askraja.github.io/askraja-courses/"/>
+  <link rel="self" href="https://askraja.github.io/askraja-courses/feed.xml"/>
+  <id>https://askraja.github.io/askraja-courses/feed.xml</id>
   <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Open Lecture Hall</name></author>
   <entry>
     <title>MIT MAS.622J: Pattern Recognition and Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-mas-622j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-mas-622j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-mas-622j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-mas-622j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Core tools and theory for finding patterns in numerical data, applied to speech, affect recognition, user modeling and other signals.</summary>
   </entry>
   <entry>
     <title>MIT 9.66J: Computational Cognitive Science</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-66j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-9-66j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-9-66j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-9-66j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Computational theories of how people learn, reason and represent knowledge, using probabilistic models drawn from AI.</summary>
   </entry>
   <entry>
     <title>MIT RES.9-003: Brains, Minds and Machines Summer Course</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-9-003"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-res-9-003</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-9-003"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-res-9-003</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How intelligence arises in the brain and how to build it in machines, combining cognitive science, neuroscience and AI.</summary>
   </entry>
   <entry>
     <title>MIT 6.034: Artificial Intelligence</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-034"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-034</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-034"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-034</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Patrick Winston's classic MIT course: search, constraints, rule-based systems, learning and how to build intelligent systems.</summary>
   </entry>
   <entry>
     <title>MIT RES.LL-005: Mathematics of Big Data and Machine Learning</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-ll-005"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-res-ll-005</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-ll-005"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-res-ll-005</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>MIT Lincoln Laboratory IAP short course on the mathematics behind big data, AI and machine learning: associative arrays and graphs.</summary>
   </entry>
   <entry>
     <title>MIT RES.6-013: AI 101</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-res-6-013"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-res-6-013</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-res-6-013"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-res-6-013</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A short, non-technical MIT introduction to artificial intelligence and machine learning for people with no background in the field.</summary>
   </entry>
   <entry>
     <title>MIT 15.975: U.Lab: Leading Profound Innovation for a More Sustainable World</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-15-975"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-15-975</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-15-975"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-15-975</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>An experiential leadership class on driving deep innovation toward a more sustainable economy and society, built on reflective practice.</summary>
   </entry>
   <entry>
     <title>MIT 9.59J: Lab in Psycholinguistics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-59j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-9-59j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-9-59j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-9-59j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Hands-on lab in designing, running, analyzing and presenting experiments on how people understand and produce language.</summary>
   </entry>
   <entry>
     <title>MIT 11.350: Sustainable Real Estate</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-11-350"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-11-350</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-11-350"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-11-350</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A framework for sustainability in real estate: economics, technology, business models, building design, investment and finance.</summary>
   </entry>
   <entry>
     <title>MIT 6.006: Introduction to Algorithms</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-006"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-006</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-006"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-006</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>MIT's core algorithms course: data structures, sorting, graph search, shortest paths and dynamic programming, with full lecture videos.</summary>
   </entry>
   <entry>
     <title>MIT 6.801: Machine Vision</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-801"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-801</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-801"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-801</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Recovering information about the world from images: image formation, photometry, motion, shape from shading and 3D vision.</summary>
   </entry>
   <entry>
     <title>MIT 6.S062: Generative Artificial Intelligence in K-12 Education</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-s062"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-s062</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-s062"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-s062</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How generative AI works and how it is changing teaching and learning in schools, with practical and ethical considerations.</summary>
   </entry>
   <entry>
     <title>MIT ESD.932: Engineering Ethics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-esd-932"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-esd-932</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-esd-932"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-esd-932</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Ethics for engineers in general, not AI-specific: professional responsibility, safety, risk and case studies of engineering decisions.</summary>
   </entry>
   <entry>
     <title>MIT 6.828: Operating System Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-828"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-828</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-828"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-828</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How operating systems work, built hands-on: virtual memory, processes, file systems and concurrency, with labs on a small teaching OS.</summary>
   </entry>
   <entry>
     <title>MIT MAS.963: Out of Context: A Course on Computer Systems That Adapt To, and Learn From, Context</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-mas-963"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-mas-963</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-mas-963"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-mas-963</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A Media Lab seminar on making software and devices smarter by sensing and learning from the user's context.</summary>
   </entry>
   <entry>
     <title>MIT ESD.33: Systems Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-esd-33"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-esd-33</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-esd-33"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-esd-33</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Principles and methods of systems engineering: requirements, architecture, design trade-offs, robustness and managing complex projects.</summary>
   </entry>
   <entry>
     <title>MIT 22.312: Engineering of Nuclear Reactors</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-312"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-312</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-22-312"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-22-312</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How nuclear reactors are engineered: reactor heat transfer, fluid flow, thermal design, safety analysis and power plant systems.</summary>
   </entry>
   <entry>
     <title>MIT 16.842: Fundamentals of Systems Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-842"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-16-842</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-16-842"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-16-842</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>MIT's graduate introduction to systems engineering: stakeholder needs, requirements, concept design, trade-offs and system integration.</summary>
   </entry>
   <entry>
     <title>MIT 16.622: Experimental Projects II</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-622"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-16-622</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-16-622"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-16-622</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>The second half of an aerospace project lab: students carry out, analyze and report an experiment they designed.</summary>
   </entry>
   <entry>
     <title>MIT 12.S56: GPS: Where Are You?</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-12-s56"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-12-s56</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-12-s56"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-12-s56</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A small first-year seminar on how the Global Positioning System works and how it is used.</summary>
   </entry>
   <entry>
     <title>MIT 16.A47: The Engineer of 2020</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-16-a47"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-16-a47</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-16-a47"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-16-a47</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A freshman seminar on the future of engineering: why fewer students enter it, global competition, and what engineers will need next.</summary>
   </entry>
   <entry>
     <title>MIT 1.010: Uncertainty in Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-1-010"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-1-010</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-1-010"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-1-010</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Probability and statistics for engineers: Bayes' theorem, random variables, uncertainty propagation, sampling and estimation.</summary>
   </entry>
   <entry>
     <title>MIT 9.07: Statistics for Brain and Cognitive Science</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-9-07"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-9-07</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-9-07"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-9-07</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Probability and statistics for analysing data from brain and cognitive science experiments.</summary>
   </entry>
   <entry>
     <title>MIT 2.717J: Optical Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-717j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-2-717j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-2-717j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-2-717j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Graduate optical engineering: wave optics, Fourier optics, imaging systems, holography and the design of optical instruments.</summary>
   </entry>
   <entry>
     <title>MIT 3.003: Principles of Engineering Practice</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-003"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-003</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-003"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-003</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.</summary>
   </entry>
   <entry>
     <title>MIT 6.033: Computer System Engineering</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-033"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-033</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-033"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-033</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.</summary>
   </entry>
   <entry>
     <title>MIT 6.974: Fundamentals of Photonics: Quantum Electronics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-974"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-974</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-974"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-974</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Optical and optoelectronic devices from classical and quantum physics: electromagnetic waves, resonators, light-matter interaction and lasers.</summary>
   </entry>
   <entry>
     <title>MIT 22.903: Photon and Neutron Scattering Spectroscopy and Its Applications in Condensed Matter</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-903"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-903</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-22-903"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-22-903</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How X-ray photons and neutrons are generated, and how scattering spectroscopy reveals the properties of condensed matter. A physics course.</summary>
   </entry>
   <entry>
     <title>MIT 22.52J: Statistical Thermodynamics of Complex Liquids</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-52j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-52j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-22-52j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-22-52j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Self-assembly of micelles and microemulsions, polymer solutions, and how light, X-ray and neutron scattering probe complex liquids.</summary>
   </entry>
   <entry>
     <title>MIT 3.46: Photonic Materials and Devices</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-46"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-46</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-46"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-46</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Theory, design, fabrication and uses of photonic materials and devices: optical materials, waveguides, optoelectronics and photonic circuits.</summary>
   </entry>
   <entry>
     <title>MIT 6.635: Advanced Electromagnetism</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-635"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-635</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-635"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-635</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Graduate electromagnetism: relativity, waves in dispersive media, quantum optics, remote sensing, radiative transfer and scattering.</summary>
   </entry>
   <entry>
     <title>MIT 8.07: Electromagnetism II</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-07"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-07</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-07"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-07</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>A second course in electromagnetism: statics, fields in matter, Maxwell's equations, waves, radiation and relativistic electrodynamics.</summary>
   </entry>
   <entry>
     <title>MIT 8.701: Introduction to Nuclear and Particle Physics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-701"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-701</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-701"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-701</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Graduate introduction to nuclear and particle physics: fundamental forces and particles, and the experiments behind the Standard Model.</summary>
   </entry>
   <entry>
     <title>MIT 8.04: Quantum Physics I</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-04"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-04</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-04"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-04</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>The first undergraduate quantum course: experimental basis of quantum physics, wave mechanics and Schrödinger's equation.</summary>
   </entry>
   <entry>
     <title>MIT 6.728: Applied Quantum and Statistical Physics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-728"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-6-728</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-6-728"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-6-728</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Elementary quantum mechanics and statistical physics with an experimental slant, applied to electronic devices and circuits.</summary>
   </entry>
   <entry>
     <title>MIT 5.74: Introductory Quantum Mechanics II</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-5-74"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-5-74</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-5-74"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-5-74</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Time-dependent quantum mechanics and spectroscopy: perturbation theory, two-level systems, light-matter interaction and nonlinear spectroscopy.</summary>
   </entry>
   <entry>
     <title>MIT 8.033: Relativity</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-033"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-033</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-033"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-033</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Special relativity for physics majors: Einstein's postulates, Lorentz transformations, paradoxes, and uses in electromagnetism and particle physics.</summary>
   </entry>
   <entry>
     <title>MIT 8.01L: Physics I: Classical Mechanics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-01l"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-01l</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-01l"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-01l</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Introductory Newtonian mechanics at a steadier pace, running through the fall and into January.</summary>
   </entry>
   <entry>
     <title>MIT 8.044: Statistical Physics I</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-044"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-044</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-044"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-044</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Probability, statistical mechanics and thermodynamics, illustrated with magnetism, gases, thermal radiation and more.</summary>
   </entry>
   <entry>
     <title>MIT 8.421: Atomic and Optical Physics I</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-421"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-421</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-421"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-421</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Foundations of modern atomic and optical physics: how radiation interacts with atoms, atomic structure and resonance.</summary>
   </entry>
   <entry>
     <title>MIT 8.422: Atomic and Optical Physics II</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-8-422"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-8-422</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-8-422"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-8-422</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>The second half of the atomic and optical physics sequence: light-atom interaction, laser cooling, trapping and quantum gases.</summary>
   </entry>
   <entry>
     <title>MIT 22.611J: Introduction to Plasma Physics I</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-611j"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-611j</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-22-611j"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-22-611j</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>An introduction to plasmas, the fourth state of matter, with uses from astrophysics to controlled fusion.</summary>
   </entry>
   <entry>
     <title>MIT 22.616: Plasma Transport Theory</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-22-616"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-22-616</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-22-616"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-22-616</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How mass, momentum and energy move through plasmas, with a focus on magnetic confinement fusion.</summary>
   </entry>
   <entry>
     <title>MIT 2.997: Direct Solar/Thermal to Electrical Energy Conversion Technologies</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-997"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-2-997</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-2-997"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-2-997</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Turning heat and sunlight into electricity with solid-state devices: thermoelectrics, thermionics, photovoltaics and thermophotovoltaics.</summary>
   </entry>
   <entry>
     <title>MIT 2.57: Nano-to-Macro Transport Processes</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-2-57"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-2-57</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-2-57"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-2-57</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How photons, electrons, phonons and molecules carry energy and heat, from the nanoscale up to the macroscale.</summary>
   </entry>
   <entry>
     <title>MIT 3.15: Electrical, Optical &amp; Magnetic Materials and Devices</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-15"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-15</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-15"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-15</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How the microstructure of materials shapes the performance of electrical, optical and magnetic devices, taught through real devices.</summary>
   </entry>
   <entry>
     <title>MIT 3.024: Electronic, Optical and Magnetic Properties of Materials</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-024"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-024</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-024"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-024</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>How a material's electronic and molecular structure gives rise to its electronic, optical and magnetic behavior, with hands-on labs.</summary>
   </entry>
   <entry>
     <title>MIT 3.052: Nanomechanics of Materials and Biomaterials</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-052"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-052</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-052"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-052</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Forces and motion at the nanometer scale in synthetic and biological materials, and how they shape mechanical behavior.</summary>
   </entry>
   <entry>
     <title>MIT 3.091: Introduction to Solid-State Chemistry</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-3-091"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-3-091</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-3-091"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-3-091</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Why materials behave as they do: atomic structure, bonding, crystals and the chemistry behind everyday engineering materials.</summary>
   </entry>
   <entry>
     <title>MIT 5.069: Crystal Structure Analysis</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-5-069"/>
-    <id>https://askraja.github.io/askraja-aicourses/#mit-5-069</id>
+    <link rel="alternate" href="https://askraja.github.io/askraja-courses/#mit-5-069"/>
+    <id>https://askraja.github.io/askraja-courses/#mit-5-069</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Solving crystal structures with X-ray diffraction: symmetry, space groups, structure factors, the phase problem and structure refinement.</summary>
   </entry>

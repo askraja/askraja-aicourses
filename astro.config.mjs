@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config';
 //   SITE=https://example.com BASE_PATH=/courses npm run build
 export default defineConfig({
   site: process.env.SITE ?? 'https://askraja.github.io',
-  base: process.env.BASE_PATH ?? '/askraja-aicourses',
+  base: process.env.BASE_PATH ?? '/askraja-courses',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
 });

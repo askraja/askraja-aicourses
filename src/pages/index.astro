@@ -9,7 +9,7 @@ import yaml from 'js-yaml';
 type Archived = { title: string; subject: string; description: string; folder?: string; url?: string; copy: boolean; original: string; author: string; license: string };
 const originalUrl = (a: { url?: string; original: string }) => a.url ?? `https://github.com/${a.original}`;
 const archived = yaml.load(readFileSync('src/data/archive.yaml', 'utf8')) as Archived[];
-const REPO = 'https://github.com/askraja/askraja-aicourses';
+const REPO = 'https://github.com/askraja/askraja-courses';
 const SITE_NAME = 'Open Lecture Hall';
 const shelves = [
   { id: 'ai', title: 'AI and machine learning', blurb: 'Full curricula and from-scratch implementations.' },
