@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T14:54:54.348Z",
+ "generated": "2026-12-27T15:32:52.844Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -570,6 +570,33 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-hst-947"
+  },
+  {
+   "id": "mit-10-01-ai",
+   "code": "10.01",
+   "aliases": [
+    "Ethics for Engineers",
+    "MIT OpenCourseWare",
+    "AI ethics"
+   ],
+   "title": "Ethics for Engineers: Artificial Intelligence",
+   "description": "MIT's undergraduate ethics course for engineers, focused on AI: moral reasoning, case studies and the responsibilities of those who build AI.",
+   "topics": [
+    "ai-ethics",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"
   },
   {
    "id": "mit-6-7920",
