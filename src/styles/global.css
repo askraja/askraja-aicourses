@@ -1006,3 +1006,5 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .hero-thanks a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 .hero-note { margin-top: 8px; font-size: 0.88rem; opacity: 0.8; }
+
+.tab--orange { --tone: #c2410c; } .panel-title--orange { --tone: #c2410c; }
