@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T19:52:24.738Z",
+ "generated": "2026-12-27T20:24:55.111Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -10119,6 +10119,7 @@
    "title": "Music and Technology: Algorithmic and Generative Music",
    "description": "The history and practice of composing music with algorithms and generative systems.",
    "topics": [
+    "music",
     "mathematics",
     "creative-ai"
    ],
@@ -10145,6 +10146,7 @@
    "title": "Computational Music Theory and Analysis",
    "description": "Analysing music by computer, from encoding scores to finding similarity between pieces.",
    "topics": [
+    "music",
     "mathematics",
     "creative-ai"
    ],
@@ -14534,6 +14536,7 @@
    "title": "Introduction to Western Music",
    "description": "Classical music from the Middle Ages to modern times.",
    "topics": [
+    "music",
     "arts"
    ],
    "level": "intro",
@@ -14564,6 +14567,7 @@
    "title": "Early Music",
    "description": "European music from chant to the end of the Renaissance.",
    "topics": [
+    "music",
     "arts"
    ],
    "level": "intermediate",
@@ -14588,6 +14592,7 @@
    "title": "Music Since 1960",
    "description": "How Western music changed after the 1960s.",
    "topics": [
+    "music",
     "arts"
    ],
    "level": "intermediate",
@@ -14612,6 +14617,7 @@
    "title": "Quantitative and Computational Approaches to Music History",
    "description": "Using data and computers to study the history of music.",
    "topics": [
+    "music",
     "arts",
     "computer-science"
    ],
@@ -14637,6 +14643,7 @@
    "title": "Composing with Computers I (Electronic Music Composition)",
    "description": "Making electronic music from recorded and generated sound.",
    "topics": [
+    "music",
     "arts",
     "technology"
    ],
@@ -14662,6 +14669,7 @@
    "title": "Music and Technology (Contemporary History and Aesthetics)",
    "description": "Technology in experimental and popular music since the 19th century.",
    "topics": [
+    "music",
     "arts",
     "technology"
    ],
@@ -14688,6 +14696,7 @@
    "title": "Interdisciplinary Approaches to Musical Time",
    "description": "Music and time, explored from several directions.",
    "topics": [
+    "music",
     "arts"
    ],
    "level": "intermediate",
@@ -14703,6 +14712,550 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-courses/#mit-21m-542"
+  },
+  {
+   "id": "mit-21m-380-recording",
+   "code": "21M.380",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Music and Technology: Recording Techniques and Audio Production",
+   "description": "How sound is captured, mixed and produced, from microphones and acoustics to the studio workflow.",
+   "topics": [
+    "music",
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-380-recording"
+  },
+  {
+   "id": "mit-21m-294",
+   "code": "21M.294",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Popular Musics of the World",
+   "description": "Popular music spread by mass media in many countries, and what it says about the places it comes from.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-294-popular-musics-of-the-world-spring-2005/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-294"
+  },
+  {
+   "id": "mit-21m-351",
+   "code": "21M.351",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Music Composition",
+   "description": "Writing larger original works for voices and instruments, with a weekly composition seminar.",
+   "topics": [
+    "music"
+   ],
+   "level": "advanced",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-351"
+  },
+  {
+   "id": "mit-21m-291",
+   "code": "21M.291",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Music of India",
+   "description": "Hindustani classical music of North India: its roots, ragas and rhythms, through listening and performing.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-291-music-of-india-spring-2007/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-291"
+  },
+  {
+   "id": "mit-21m-262",
+   "code": "21M.262",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Modern Music: 1900-1960",
+   "description": "Western concert music of the early twentieth century and the ideas behind its new sounds.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-262-modern-music-1900-1960-fall-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-262"
+  },
+  {
+   "id": "mit-21m-355",
+   "code": "21M.355",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Musical Improvisation",
+   "description": "Improvising alone and in groups, and how improvisation relates to composition and listening.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2013,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-355-musical-improvisation-spring-2013/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-355"
+  },
+  {
+   "id": "mit-21m-350",
+   "code": "21M.350",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Musical Analysis",
+   "description": "Analysing tonal music in depth, building on harmony and counterpoint.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-350"
+  },
+  {
+   "id": "mit-21m-301",
+   "code": "21M.301",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Harmony and Counterpoint I",
+   "description": "The harmony, melody and form of classical Western music, learned by writing and analysing it.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-301"
+  },
+  {
+   "id": "mit-21m-065",
+   "code": "21M.065",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to Musical Composition",
+   "description": "A first course in composing, through a series of short projects on how musical works are put together.",
+   "topics": [
+    "music"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2014,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-065-introduction-to-musical-composition-spring-2014/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-065"
+  },
+  {
+   "id": "mit-21t-1004",
+   "code": "21T.1004",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Hip Hop",
+   "description": "The politics and art of hip hop across music, dance, visual art and the spoken word.",
+   "topics": [
+    "music",
+    "arts"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-775-hip-hop-fall-2007/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21t-1004"
+  },
+  {
+   "id": "mit-21m-113",
+   "code": "21M.113",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Developing Musical Structures",
+   "description": "Making the intuitions you use when listening to music explicit, and using them to build musical structures.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2002,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-113-developing-musical-structures-fall-2002/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-113"
+  },
+  {
+   "id": "mit-21m-295",
+   "code": "21M.295",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "American Popular Music",
+   "description": "How popular music grew in the United States, and its links to the country's history and society.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2014,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-295-american-popular-music-fall-2014/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-295"
+  },
+  {
+   "id": "mit-21m-302",
+   "code": "21M.302",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Harmony and Counterpoint II",
+   "description": "More classical harmony, melody and form, continuing Harmony and Counterpoint I.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2005,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-302-harmony-and-counterpoint-ii-spring-2005/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-302"
+  },
+  {
+   "id": "mit-21m-051",
+   "code": "21M.051",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Fundamentals of Music",
+   "description": "The basics of Western music: rhythm, melody, intervals, scales and chords, by ear and on paper.",
+   "topics": [
+    "music"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-051-fundamentals-of-music-spring-2007/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-051"
+  },
+  {
+   "id": "mit-21m-271",
+   "code": "21M.271",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Symphony and Concerto",
+   "description": "Three centuries of great orchestral works, studied through close listening.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2007,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-271"
+  },
+  {
+   "id": "mit-21m-303",
+   "code": "21M.303",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Writing in Tonal Forms I",
+   "description": "Composing short pieces in eighteenth- and nineteenth-century styles, such as chorale preludes and dances.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-303"
+  },
+  {
+   "id": "mit-21m-030",
+   "code": "21M.030",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Introduction to World Music",
+   "description": "Musical traditions from around the world, and how music shapes and reflects the cultures that make it.",
+   "topics": [
+    "music"
+   ],
+   "level": "intro",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2013,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-030-introduction-to-world-music-spring-2013/",
+     "added": "2026-12-27"
+    },
+    {
+     "year": 2006,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-030-introduction-to-world-music-fall-2006/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-030"
+  },
+  {
+   "id": "mit-21t-1003",
+   "code": "21T.1003",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Dance Theory and Composition",
+   "description": "The ideas and techniques behind contemporary dance, and making dances of your own.",
+   "topics": [
+    "music",
+    "arts"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2003,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21t-1003"
+  },
+  {
+   "id": "mit-21m-342",
+   "code": "21M.342",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Composing for Jazz Orchestra",
+   "description": "Writing and arranging for big band, from the 1920s to today.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2008,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/21m-342-composing-for-jazz-orchestra-fall-2008/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-342"
+  },
+  {
+   "id": "mit-21m-304",
+   "code": "21M.304",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Writing in Tonal Forms II",
+   "description": "Larger tonal compositions, continuing Writing in Tonal Forms I.",
+   "topics": [
+    "music"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2009,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-304-writing-in-tonal-forms-ii-spring-2009/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-304"
+  },
+  {
+   "id": "mit-21m-380-live",
+   "code": "21M.380",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Music and Technology: Live Electronics Performance Practices",
+   "description": "Performing and improvising with live electronics, past and present.",
+   "topics": [
+    "music",
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-live-electronics-performance-practices-spring-2011/",
+     "video": true,
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-380-live"
+  },
+  {
+   "id": "mit-21m-380-sound-design",
+   "code": "21M.380",
+   "aliases": [
+    "MIT OpenCourseWare"
+   ],
+   "title": "Music and Technology: Sound Design",
+   "description": "Building the sounds of nature, machines and animals from scratch as interactive sound objects.",
+   "topics": [
+    "music",
+    "technology"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2016,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-courses/#mit-21m-380-sound-design"
   },
   {
    "id": "mit-21t-423",
@@ -19791,6 +20344,7 @@
    "title": "The Anthropology of Sound",
    "description": "How people experience sound, and how culture and technology shape what we hear.",
    "topics": [
+    "music",
     "sts"
    ],
    "level": "intermediate",

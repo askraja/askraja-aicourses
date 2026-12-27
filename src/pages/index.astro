@@ -25,6 +25,7 @@ const subjectTabs = [
   // Science and Mathematics come first (Raja, 2026-12-27).
   { id: 'science', label: 'Science', icon: '⚛', tone: 'emerald', topics: ['physics', 'astronomy', 'materials', 'biology', 'neuroscience'], blurb: 'Physics, astronomy, chemistry and materials, biology and neuroscience, from every university on the site.', lib: [] as Archived[] },
   { id: 'maths', label: 'Mathematics', icon: 'π', tone: 'cyan', topics: ['mathematics', 'math-for-ml'], blurb: 'Algebra, calculus, statistics and pure mathematics, plus the mathematics behind machine learning.', lib: [] as Archived[] },
+  { id: 'music', label: 'Music', icon: '♪', tone: 'rose', topics: ['music'], blurb: 'Music theory, composition, history and music technology, from first notes to writing for orchestra.', lib: [] as Archived[] },
   { id: 'ml', label: 'Machine learning', icon: '∑', tone: 'indigo', topics: ['machine-learning'], blurb: 'University machine-learning courses and full open curricula.',
     lib: byTitle('ML for Beginners', 'AI for Beginners', 'Machine Learning Collection', 'Homemade Machine Learning') },
   { id: 'dl', label: 'Deep learning', icon: '⧉', tone: 'violet', topics: ['deep-learning'], blurb: 'Neural networks, from first principles to modern architectures.',
@@ -71,6 +72,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
     { id: 'earth', label: 'Earth, oceans and planets', topics: ['earth-science', 'astronomy'] },
     { id: 'economics', label: 'Economics and management', topics: ['economics', 'management'] },
     { id: 'architecture', label: 'Architecture and planning', topics: ['architecture'] },
+    { id: 'music', label: 'Music', topics: ['music'] },
     { id: 'humanities', label: 'Humanities, arts and languages', topics: ['humanities', 'arts', 'philosophy'] },
     { id: 'education', label: 'Education', topics: ['education'] },
     { id: 'sts', label: 'Science, technology and society', topics: ['sts'] },
@@ -97,7 +99,7 @@ const UNI_GROUPS: Record<string, { id: string; label: string; topics: string[] }
   ],
 };
 const ALSO_IN = ['maths', 'ethics', 'cs'];
-const GROUP_MATCH = ['sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio', 'economics', 'philosophy', 'earth', 'architecture', 'humanities', 'education'];
+const GROUP_MATCH = ['music', 'sts', 'ethics', 'cs', 'ai', 'engineering', 'maths', 'physics', 'materials', 'bio', 'economics', 'philosophy', 'earth', 'architecture', 'humanities', 'education'];
 const groupOf: Record<string, string[]> = {};
 for (const c of all) {
   const groups = UNI_GROUPS[c.university.id];
