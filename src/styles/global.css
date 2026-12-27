@@ -1000,3 +1000,7 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .subtab--group[aria-selected="true"] { background: #7c2d12; border-color: #7c2d12; }
 .subtab--group:hover { border-color: #7c2d12; }
 @media (max-width: 720px) { .subtabs--groups { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; } .subtab--group { flex-shrink: 0; } }
+
+/* Personal thank-you under the site title */
+.hero-thanks { margin: 4px 0 12px; max-width: 62ch; font-family: var(--heading-font); font-style: italic; font-size: 1.02rem; line-height: 1.5; color: #fde68a; }
+.hero-thanks a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
