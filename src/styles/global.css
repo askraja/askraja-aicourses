@@ -1222,3 +1222,6 @@ body:not([data-view="unis"]) .university-count { display: none; }
 }
 .hero--compact .hero-inner { row-gap: 10px; }
 .hero--compact .hero-copy .hero-thanks { margin-bottom: 0; }
+
+/* Yale has no official logo file here: the word in Yale Blue, in the site's own serif (Raja, 2026-12-27). */
+.hero-logo-name--yale { font-family: var(--heading-font); font-size: 1.15rem; font-weight: 800; color: #00356b; }

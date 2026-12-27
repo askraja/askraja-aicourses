@@ -229,7 +229,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
               <li><a href={`${base}?uni=${uni.id}`} data-goto-uni={uni.id} title={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
                 {OFFICIAL_LOGOS.has(uni.id)
                   ? <img src={`${base}images/logos/${uni.logo}`} alt={uni.name} height="28" loading="lazy" />
-                  : <span class="hero-logo-name">{uni.short}</span>}
+                  : <span class={`hero-logo-name hero-logo-name--${uni.id}`}>{uni.short}</span>}
                 <span class="hero-logo-n" aria-label={`${courses.length} courses`}>{courses.length}</span>
               </a></li>
             ))}
