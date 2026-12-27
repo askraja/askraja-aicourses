@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T15:58:45.404Z",
+ "generated": "2026-12-27T15:59:02.858Z",
  "source": "https://askraja.github.io/askraja-aicourses/",
  "universities": [
   {
@@ -519,6 +519,32 @@
    ],
    "university": "mit",
    "url": "https://askraja.github.io/askraja-aicourses/#mit-3-003"
+  },
+  {
+   "id": "mit-6-033",
+   "code": "6.033",
+   "aliases": [
+    "Computer System Engineering",
+    "computer systems",
+    "MIT OpenCourseWare"
+   ],
+   "title": "Computer System Engineering",
+   "description": "How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.",
+   "topics": [
+    "computer-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-12-27",
+   "editions": [
+    {
+     "year": 2018,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+     "added": "2026-12-27"
+    }
+   ],
+   "university": "mit",
+   "url": "https://askraja.github.io/askraja-aicourses/#mit-6-033"
   },
   {
    "id": "mit-6-s191",

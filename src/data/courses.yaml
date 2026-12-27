@@ -203,6 +203,18 @@
   editions:
     - { year: 2010, term: S, url: "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/", added: "2026-12-27" }
 
+- id: mit-6-033
+  university: mit
+  code: "6.033"
+  aliases: ["Computer System Engineering", "computer systems", "MIT OpenCourseWare"]
+  title: Computer System Engineering
+  description: "How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security."
+  topics: [computer-science]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2018, term: S, url: "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/", added: "2026-12-27" }
+
 - id: mit-6-s191
   university: mit
   code: 6.S191

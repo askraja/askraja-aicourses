@@ -113,6 +113,13 @@
     <summary>The interdisciplinary nature of modern engineering: technical and social-science toolkits, applied through real projects with industry.</summary>
   </entry>
   <entry>
+    <title>MIT 6.033: Computer System Engineering</title>
+    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-6-033"/>
+    <id>https://askraja.github.io/askraja-aicourses/#mit-6-033</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>How to design large computer systems: modularity, operating systems, networking, fault tolerance, distributed systems and security.</summary>
+  </entry>
+  <entry>
     <title>MIT 10.01: Ethics for Engineers: Artificial Intelligence</title>
     <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#mit-10-01-ai"/>
     <id>https://askraja.github.io/askraja-aicourses/#mit-10-01-ai</id>
@@ -349,12 +356,5 @@
     <id>https://askraja.github.io/askraja-aicourses/#ou-introduction-to-linear-equations-and-matrices</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Simultaneous equations, Gauss-Jordan elimination, matrix operations, inverses and determinants. About 16 hours.</summary>
-  </entry>
-  <entry>
-    <title>Open University Bayesian Statistics</title>
-    <link rel="alternate" href="https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics"/>
-    <id>https://askraja.github.io/askraja-aicourses/#ou-bayesian-statistics</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Conditional probability, Bayes' theorem, likelihood, and prior and posterior inference. About 12 hours.</summary>
   </entry>
 </feed>
