@@ -64,13 +64,13 @@
 - id: tum
   name: Technical University of Munich
   short: TUM
-  logo: tum.svg
+  logo: tum.png
   website: https://www.tum.de
 
 - id: unesco
   name: UNESCO
   short: UNESCO
-  logo: unesco.svg
+  logo: unesco.png
   website: https://www.unesco.org
 
 - id: oxford

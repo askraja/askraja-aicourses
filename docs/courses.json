@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-27T18:01:12.376Z",
+ "generated": "2026-12-27T18:06:50.629Z",
  "source": "https://askraja.github.io/askraja-courses/",
  "universities": [
   {
@@ -77,14 +77,14 @@
    "id": "tum",
    "name": "Technical University of Munich",
    "short": "TUM",
-   "logo": "https://askraja.github.io/askraja-courses/images/logos/tum.svg",
+   "logo": "https://askraja.github.io/askraja-courses/images/logos/tum.png",
    "website": "https://www.tum.de"
   },
   {
    "id": "unesco",
    "name": "UNESCO",
    "short": "UNESCO",
-   "logo": "https://askraja.github.io/askraja-courses/images/logos/unesco.svg",
+   "logo": "https://askraja.github.io/askraja-courses/images/logos/unesco.png",
    "website": "https://www.unesco.org"
   },
   {

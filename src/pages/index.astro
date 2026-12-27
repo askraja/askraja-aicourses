@@ -50,7 +50,7 @@ const sections = universities
   .filter((s) => s.courses.length > 0);
 const byId = new Map(all.map((c) => [c.id, c]));
 // Institutions whose file in public/images/logos/ is their real logo; the rest are simple monograms, shown by name in the header row.
-const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford', 'helsinki']);
+const OFFICIAL_LOGOS = new Set(['mit', 'stanford', 'berkeley', 'cmu', 'nyu', 'uchicago', 'caltech', 'nih', 'oxford', 'helsinki', 'tum', 'unesco']);
 // Subject subtabs inside an institution's section, for institutions with many courses. A course goes
 // in the first group (in GROUP_MATCH order) that shares one of its topics, and also in any other
 // ALSO_IN group it matches; `more` takes the rest.
@@ -232,7 +232,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
                   : <span class={`hero-logo-name hero-logo-name--${uni.id}`}>{uni.short}</span>}
               </a></li>
             ))}
-            <li><a class="hero-logos-all" href={`${base}?tab=unis`} data-goto-uni="">All {sections.length} →</a></li>
+            <li><a class="hero-logos-all" href={`${base}?tab=unis`} data-all-unis>All {sections.length} →</a></li>
           </ul>
         </nav>
         <div class="hero-tip" id="hero-tip" role="tooltip" hidden></div>
@@ -252,6 +252,23 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       <nav aria-labelledby="sidenav-title"><ul class="tree" id="tree"></ul></nav>
     </aside>
     <div class="page-main">
+    <!-- Phones: "All 14" opens a grid of logos; a logo opens that institution's subjects; a subject its courses. -->
+    <section class="uni-index" id="uni-index" aria-labelledby="uni-index-title" hidden>
+      <h2 id="uni-index-title">All {sections.length} universities and institutes</h2>
+      <ul class="uni-grid">
+        {[...sections].sort((a, b) => b.courses.length - a.courses.length).map(({ uni, courses }) => (
+          <li><button type="button" data-index-uni={uni.id} data-name={uni.short} aria-label={`${uni.name}: ${courses.length} ${courses.length === 1 ? 'course' : 'courses'}`}>
+            {OFFICIAL_LOGOS.has(uni.id) ? <img src={`${base}images/logos/${uni.logo}`} alt="" loading="lazy" /> : <span class={`hero-logo-name hero-logo-name--${uni.id}`}>{uni.short}</span>}
+          </button></li>
+        ))}
+      </ul>
+    </section>
+    <section class="uni-index grp-index" id="grp-index" aria-labelledby="grp-index-title" hidden>
+      <button type="button" class="back-link" data-back-to-index>← All universities and institutes</button>
+      <h2 id="grp-index-title"></h2>
+      <ul class="grp-list"></ul>
+    </section>
+    <button type="button" class="back-link back-bar" id="back-bar" data-back-to-index hidden>← All universities and institutes</button>
     <button type="button" class="sidenav-show" id="sidenav-show" aria-controls="sidenav" hidden><span aria-hidden="true">☰</span> Show course menu</button>
     <div class="results-head" id="results-head" hidden>
       <h2>Search results</h2>
@@ -553,7 +570,7 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       set('grp', tab === 'unis' && rowFor(uni) && grp !== firstGroup(uni) ? grp : '');
       set('area', byArea && shownArea !== firstArea ? shownArea : '');
       for (const key of ['level', 'topic', 'video']) set(key, filters[key]);
-      history.replaceState(null, '', url);
+      history.replaceState(history.state, '', url);
       if (typeof syncCrumbs === 'function') syncCrumbs();
       if (typeof renderTree === 'function') { renderTree(); scrollTreeToCurrent(); }
     }
@@ -724,6 +741,77 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
       a.addEventListener('mouseleave', () => { tip.hidden = true; }); a.addEventListener('blur', () => { tip.hidden = true; });
     }
     $('.hero-logos ul')?.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true });
+
+    // "All 14" in the header: scroll to the courses; on wider screens open the course menu with every
+    // institution showing; on phones list the institutions, each opening its own courses.
+    const uniIndex = $('#uni-index');
+    const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+    const toCourses = () => $('.page').scrollIntoView({ behavior: smooth(), block: 'start' });
+    const closeIndex = () => { for (const el of [$('#uni-index'), $('#grp-index')]) el.hidden = true; delete document.body.dataset.index; };
+    document.addEventListener('click', (event) => {
+      if (event.target.closest('[data-tab], [data-uni], [data-grp], [data-area-tab], .chip[data-filter], #tree .tree-item')) closeIndex();
+    }, true);
+    input.addEventListener('input', closeIndex);
+    $('[data-all-unis]')?.addEventListener('click', (event) => {
+      event.preventDefault();
+      if (matchMedia('(min-width: 768px)').matches) {
+        if (tab !== 'unis') subtabs.find((s) => s.dataset.uni === uni)?.click();
+        setNav(true);
+        opened.set('tab:unis', true);
+        renderTree();
+        toCourses();
+        setTimeout(() => tree.querySelector('[data-key="tab:unis"].tree-item')?.focus({ preventScroll: true }), 50);
+      } else {
+        history.pushState({ olh: 'index' }, '');
+        showGrid();
+      }
+    });
+    // Phone steps, each a history entry so Back walks through them: grid → subjects → courses.
+    const grpIndex = $('#grp-index');
+    const backBar = $('#back-bar');
+    const showPanel = (panel) => {
+      uniIndex.hidden = panel !== uniIndex; grpIndex.hidden = panel !== grpIndex;
+      if (panel) document.body.dataset.index = '1'; else delete document.body.dataset.index;
+    };
+    const openCourses = (u, g) => {
+      showPanel(null);
+      subtabs.find((s) => s.dataset.uni === u)?.click();
+      if (g) rowFor(u)?.querySelector(`[data-grp="${CSS.escape(g)}"]`)?.click();
+      backBar.hidden = false;
+      toCourses();
+    };
+    const openGroups = (u) => {
+      const row = rowFor(u);
+      const name = $(`[data-index-uni="${CSS.escape(u)}"]`)?.dataset.name ?? u;
+      $('#grp-index-title').textContent = name;
+      const list = grpIndex.querySelector('.grp-list');
+      list.replaceChildren(...[...row.querySelectorAll('[data-grp]')].map((g) => {
+        const li = document.createElement('li');
+        const b = document.createElement('button');
+        b.type = 'button';
+        const [text, n] = partsOf(g);
+        b.innerHTML = '<span class="grp-name"></span><span class="grp-n"></span><span class="uni-index-go" aria-hidden="true">›</span>';
+        b.querySelector('.grp-name').textContent = text; b.querySelector('.grp-n').textContent = n;
+        b.addEventListener('click', () => { history.pushState({ olh: 'courses', uni: u, grp: g.dataset.grp }, ''); openCourses(u, g.dataset.grp); });
+        li.append(b); return li;
+      }));
+      showPanel(grpIndex);
+      toCourses();
+    };
+    const showGrid = () => { backBar.hidden = true; showPanel(uniIndex); toCourses(); };
+    for (const b of $$('[data-index-uni]')) b.addEventListener('click', () => {
+      const u = b.dataset.indexUni;
+      if (rowFor(u)) { history.pushState({ olh: 'groups', uni: u }, ''); openGroups(u); }
+      else { history.pushState({ olh: 'courses', uni: u }, ''); openCourses(u); }
+    });
+    for (const b of $$('[data-back-to-index]')) b.addEventListener('click', () => { history.pushState({ olh: 'index' }, ''); showGrid(); });
+    addEventListener('popstate', (event) => {
+      const st = event.state;
+      if (st?.olh === 'index') showGrid();
+      else if (st?.olh === 'groups') { backBar.hidden = true; openGroups(st.uni); }
+      else if (st?.olh === 'courses') openCourses(st.uni, st.grp);
+      else { showPanel(null); backBar.hidden = true; }
+    });
 
     function reset() {
       input.value = '';

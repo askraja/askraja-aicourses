@@ -1234,3 +1234,34 @@ body:not([data-view="unis"]) .university-count { display: none; }
 .hero-tip[hidden] { display: none; }
 .hero { overflow: visible; }
 .hero-tip { transform: none; }
+
+/* "All 14" target: clear the sticky top bar; phone list of institutions. */
+.page { scroll-margin-top: 72px; }
+.uni-index h2 { font-family: var(--heading-font); font-size: 1.3rem; color: #1e1b4b; margin: 4px 0 12px; }
+.uni-index ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.uni-index button {
+    display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; grid-template-areas: "logo name go" "logo n go"; align-items: center; column-gap: 12px;
+    width: 100%; padding: 10px 12px; text-align: left; font: inherit; color: var(--ink); cursor: pointer;
+    background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow);
+}
+.uni-index button:focus-visible { outline: 2px solid #4338ca; outline-offset: 2px; }
+.uni-index-logo { grid-area: logo; display: flex; align-items: center; justify-content: center; height: 36px; }
+.uni-index-logo img { max-height: 32px; max-width: 88px; width: auto; object-fit: contain; }
+.uni-index-name { grid-area: name; font-weight: 700; font-size: 0.95rem; }
+.uni-index-n { grid-area: n; font-size: 0.8rem; color: #4b5563; }
+.uni-index-go { grid-area: go; font-size: 1.6rem; color: #4338ca; }
+
+/* Phone logo grid and subject list. */
+body[data-index] .page-main > :not(.uni-index) { display: none !important; }
+.uni-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)) !important; }
+.uni-grid button { display: flex !important; align-items: center; justify-content: center; height: 64px; padding: 8px !important; }
+.uni-grid img { max-height: 40px; max-width: 100%; width: auto; object-fit: contain; }
+.uni-grid .hero-logo-name { font-weight: 800; font-size: 0.9rem; color: #1e1b4b; text-align: center; }
+.uni-grid .hero-logo-name--yale { color: #00356b; font-size: 1.2rem; }
+.grp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.grp-list button { display: grid !important; grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: none !important; align-items: center; gap: 10px; }
+.grp-name { font-weight: 700; }
+.grp-n { font-size: 0.8rem; font-weight: 700; color: #4338ca; background: #eef2ff; border-radius: 999px; padding: 1px 8px; }
+.back-link { display: inline-flex; align-items: center; margin: 0 0 10px; padding: 6px 12px; font: inherit; font-size: 0.88rem; font-weight: 700; color: #4338ca; background: #eef2ff; border: 0; border-radius: 999px; cursor: pointer; }
+.back-bar[hidden] { display: none; }
+@media (min-width: 768px) { .back-bar { display: none !important; } }
