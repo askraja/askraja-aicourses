@@ -193,25 +193,27 @@ const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
           Pick a subject, follow a question, and see how far it takes you.</p>
         <p class="hero-note">Thanks to the efforts of a great many people, this is a single link to all of their collections.</p>
       </div>
-      <ul class="hero-stats" aria-label="At a glance">
-        {stats.map((s) => (
-          <li><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
-        ))}
-        <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
-      </ul>
+      <div class="hero-side">
+        <ul class="hero-stats" aria-label="At a glance">
+          {stats.map((s) => (
+            <li><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
+          ))}
+          <li><span class="stat-number">{archived.length}</span><span class="stat-label">Library collections</span></li>
+        </ul>
+        <nav class="tabbar" aria-label="Sections">
+          <div class="tabbar-inner" role="tablist">
+            <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>Universities &amp; Institutes</button>
+            {subjectTabs.map((t) => (
+              <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
+            ))}
+            <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
+            <button type="button" role="tab" class="tab" data-tab="library" aria-selected="false"><span class="tab-icon" aria-hidden="true">📚</span>Archived content</button>
+          </div>
+        </nav>
+      </div>
     </div>
   </section>
 
-  <nav class="tabbar" aria-label="Sections">
-    <div class="tabbar-inner" role="tablist">
-      <button type="button" role="tab" class="tab tab--master" data-tab="unis" aria-selected="true"><span class="tab-icon" aria-hidden="true">🏛</span>Universities &amp; Institutes</button>
-      {subjectTabs.map((t) => (
-        <button type="button" role="tab" class={`tab tab--${t.tone}`} data-tab={t.id} aria-selected="false"><span class="tab-icon" aria-hidden="true">{t.icon}</span>{t.label}</button>
-      ))}
-      <button type="button" role="tab" class="tab" data-tab="start" aria-selected="false"><span class="tab-icon" aria-hidden="true">➜</span>Start here</button>
-      <button type="button" role="tab" class="tab" data-tab="library" aria-selected="false"><span class="tab-icon" aria-hidden="true">📚</span>Archived content</button>
-    </div>
-  </nav>
 
   <div class="container page">
     <div class="results-head" id="results-head" hidden>
