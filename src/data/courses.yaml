@@ -9795,17 +9795,6 @@
   editions:
     - { year: 2026, term: S, url: "https://www.youtube.com/watch?v=1XXJS-z88sY", video: true, added: "2026-12-08" }
 
-- id: stanford-online-health-medicine
-  university: stanford
-  title: Health and Medicine Courses
-  aliases: ["Stanford Online", "free health courses", "medicine"]
-  description: "Stanford Online's catalogue of free health and medicine courses, filtered to free offerings across its health-related topics."
-  topics: [healthcare]
-  level: intro
-  added: "2026-12-08"
-  editions:
-    - { year: 2026, url: "https://online.stanford.edu/explore?type=All&topics%5B1052%5D=1052&topics%5B1060%5D=1060&topics%5B1067%5D=1067&topics%5B1098%5D=1098&filter%5B0%5D=free_or_paid%3Afree&filter%5B1%5D=topic%3A1052&filter%5B2%5D=topic%3A1060&filter%5B3%5D=topic%3A1067&filter%5B4%5D=topic%3A1098&items_per_page=12&keywords=", added: "2026-12-08" }
-
 - id: stanford-online-convex-optimization
   university: stanford
   code: SOE-YEECVX101
@@ -9830,6 +9819,371 @@
   added: "2026-12-27"
   editions:
     - { year: 2026, url: "https://online.stanford.edu/courses/xee100-introduction-internet-things", added: "2026-12-27" }
+
+- id: stanford-online-antimicrobial-stewardship
+  university: stanford
+  title: "Antimicrobial Stewardship: Optimization of Antibiotic Practices"
+  aliases: ["Stanford Online", "SOM-YCME0001", "CME", "continuing medical education"]
+  description: "Using antibiotics well: guideline-based treatment of common infections, sepsis protocols and planning a stewardship program."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0001-antimicrobial-stewardship-improving-clinical-outcomes-optimization-antibiotic", added: "2026-12-27" }
+
+- id: stanford-online-antibiotic-timeouts
+  university: stanford
+  title: "Optimizing Antimicrobial Therapy with Timeouts"
+  aliases: ["Stanford Online", "SOM-YCME0049", "CME", "continuing medical education"]
+  description: "Pausing to reassess antibiotics in hospital patients, with cases on pneumonia, skin infections, catheter infections and neutropenic fever."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0049-optimizing-antimicrobial-therapy-timeouts-update", added: "2026-12-27" }
+
+- id: stanford-online-to-prescribe-or-not
+  university: stanford
+  title: "To Prescribe or Not To Prescribe? Antibiotics and Outpatient Infections"
+  aliases: ["Stanford Online", "SOM-YCME0020", "CME", "continuing medical education"]
+  description: "When outpatients need antibiotics, which to choose and for how long, and how to explain the decision to patients."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0020-prescribe-or-not-prescribe-antibiotics-and-outpatient-infections", added: "2026-12-27" }
+
+- id: stanford-online-opioid-tapering
+  university: stanford
+  title: "How To Taper Patients Off Of Chronic Opioid Therapy"
+  aliases: ["Stanford Online", "SOM-YCME0022", "CME", "continuing medical education"]
+  description: "Weighing long-term opioid risks, tapering safely, supporting patients through withdrawal and finding other ways to treat pain."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0022-how-taper-patients-chronic-opioid-therapy", added: "2026-12-27" }
+
+- id: stanford-online-congenital-hypothyroidism
+  university: stanford
+  title: "Congenital Hypothyroidism: What Every Primary Care Provider Needs to Know"
+  aliases: ["Stanford Online", "SOM-YCME0006", "CME", "continuing medical education"]
+  description: "Spotting, confirming and treating hypothyroidism in newborns, with lab monitoring and advice for parents."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0006-congenital-hypothyroidism-what-every-primary-care-provider-needs-know", added: "2026-12-27" }
+
+- id: stanford-online-bedside-tte-ultrasound
+  university: stanford
+  title: "Focused Bedside TTE and Ultrasound"
+  aliases: ["Stanford Online", "SOM-Y0019", "CME", "continuing medical education"]
+  description: "Heart and lung ultrasound at the bedside: the physics, the standard views, Doppler, measurements and assessing circulation."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-y0019-focused-bedside-tte-and-ultrasound", added: "2026-12-27" }
+
+- id: stanford-online-hypertension-primary-care
+  university: stanford
+  title: "Hypertension in Primary Care"
+  aliases: ["Stanford Online", "SOM-YCME0038", "CME", "continuing medical education"]
+  description: "Diagnosing high blood pressure, what drives it, and treatment plans for patients whose pressure resists the usual drugs."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0038-hypertension-primary-care", added: "2026-12-27" }
+
+- id: stanford-online-early-signs-psychosis
+  university: stanford
+  title: "Identifying Early Signs of Psychosis in Adolescents and Young Adults"
+  aliases: ["Stanford Online", "SOM-YCME0035", "CME", "continuing medical education"]
+  description: "Early warning signs of psychosis, questions to screen with, and how to talk with young people and their families."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0035-identifying-early-signs-psychosis-adolescents-and-young-adults", added: "2026-12-27" }
+
+- id: stanford-online-musculoskeletal-primer
+  university: stanford
+  title: "Musculoskeletal Primer for the Non-Orthopedist"
+  aliases: ["Stanford Online", "SOM-YCME0024", "CME", "continuing medical education"]
+  description: "Telling common bone, joint and muscle problems apart, when imaging helps, and exercises patients can do at home."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0024-musculoskeletal-primer-non-orthopedist", added: "2026-12-27" }
+
+- id: stanford-online-anti-doping
+  university: stanford
+  title: "HealthPro Advantage: Anti-Doping Education for the Health Professional"
+  aliases: ["Stanford Online", "SOM-YCME0010", "CME", "continuing medical education"]
+  description: "Caring for athletes under anti-doping rules: the prohibited list, sample collection, sanctions and medical exemptions."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0010-healthpro-advantage-anti-doping-education-health-professional", added: "2026-12-27" }
+
+- id: stanford-online-clinicians-firearms
+  university: stanford
+  title: "Clinicians and Firearms 2.0"
+  aliases: ["Stanford Online", "SOM-YCME0051", "CME", "continuing medical education"]
+  description: "Preventing firearm injury in medical practice: the epidemiology, talking with patients and families, safer homes and the law."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0051-clinicians-and-firearms-20-curriculum-firearm-injury-prevention-medical", added: "2026-12-27" }
+
+- id: stanford-online-native-youth-mental-health
+  university: stanford
+  title: "Native American Youth Mental Health ECHO"
+  aliases: ["Stanford Online", "SOM-YCME0053", "CME", "continuing medical education"]
+  description: "Sessions on supporting Indigenous youth: historical trauma, early psychosis, community-led suicide prevention and traditional healing."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0053-native-american-youth-mental-health-echo", added: "2026-12-27" }
+
+- id: stanford-online-medical-errors
+  university: stanford
+  title: "CSI: ME Case Studies in Medical Errors"
+  aliases: ["Stanford Online", "SOM-YCME0029", "CME", "continuing medical education"]
+  description: "Investigate cases of medical error: patient identification, labeling, medication checks, teamwork and root cause analysis."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0029-csi-me-case-studies-medical-errors", added: "2026-12-27" }
+
+- id: stanford-online-safetyquest-1
+  university: stanford
+  title: "SafetyQuest: Level One - QI Basics"
+  aliases: ["Stanford Online", "SOM-YCME0030", "CME", "continuing medical education"]
+  description: "A game-style start in patient safety and quality improvement: handoffs, debriefs, national safety goals and improvement cycles."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0030-safetyquest-level-one-q1-basics", added: "2026-12-27" }
+
+- id: stanford-online-safetyquest-2
+  university: stanford
+  title: "SafetyQuest: Level Two - Moving Beyond QI Basics"
+  aliases: ["Stanford Online", "SOM-YCME0031", "CME", "continuing medical education"]
+  description: "Learning from error: root cause analysis, fishbone and Pareto charts, checklists, process maps and safety culture."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0031-safetyquest-level-two-moving-beyond-qi-basics", added: "2026-12-27" }
+
+- id: stanford-online-safetyquest-3
+  university: stanford
+  title: "SafetyQuest: Level Three - Implementing QI"
+  aliases: ["Stanford Online", "SOM-YCME0032", "CME", "continuing medical education"]
+  description: "Running an improvement project: failure analysis, stakeholders, surgical time-outs, reporting near misses and disclosing errors."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0032-safetyquest-level-three-implementing-qi", added: "2026-12-27" }
+
+- id: stanford-online-safetyquest-4
+  university: stanford
+  title: "SafetyQuest: Level Four - Mastering QI"
+  aliases: ["Stanford Online", "SOM-YCME0033", "CME", "continuing medical education"]
+  description: "Lean methods, cutting waste, statistical process control and high-value care, practised on patient safety cases."
+  topics: [healthcare]
+  level: advanced
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0033-safetyquest-level-four-mastering-qi", added: "2026-12-27" }
+
+- id: stanford-online-communicating-presence
+  university: stanford
+  title: "Communicating with Presence"
+  aliases: ["Stanford Online", "SOM-YCME0045", "CME", "continuing medical education"]
+  description: "Five habits for better clinical conversations: prepare, listen fully, agree on priorities, connect to the story, notice emotion."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0045-communicating-presence", added: "2026-12-27" }
+
+- id: stanford-online-virtual-care-presence
+  university: stanford
+  title: "Virtual Care with Presence"
+  aliases: ["Stanford Online", "SOM-YCME0044", "CME", "continuing medical education"]
+  description: "Keeping the human connection in video visits, with the Presence 5 approach adapted to telemedicine."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0044-virtual-care-presence", added: "2026-12-27" }
+
+- id: stanford-online-unconscious-bias
+  university: stanford
+  title: "Unconscious Bias in Medicine"
+  aliases: ["Stanford Online", "SOM-YCME0027", "CME", "continuing medical education"]
+  description: "How hidden bias about gender, race and culture shapes everyday encounters, and practical ways to counter it."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0027-unconscious-bias-medicine", added: "2026-12-27" }
+
+- id: stanford-online-gender-spectrum
+  university: stanford
+  title: "Health Across the Gender Spectrum"
+  aliases: ["Stanford Online", "SOM-YCME0034", "CME", "continuing medical education"]
+  description: "Gender identity through the stories of six transgender children and their families, and how homes, schools and clinics can help."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0034-health-across-gender-spectrum", added: "2026-12-27" }
+
+- id: stanford-online-population-health
+  university: stanford
+  title: "Introduction to Population Health"
+  aliases: ["Stanford Online", "SOM-Y0029", "CME", "continuing medical education"]
+  description: "What shapes the health of whole communities: social conditions, the built environment, who pays for US care, and disparities."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-y0029-introduction-population-health", added: "2026-12-27" }
+
+- id: stanford-online-co-production
+  university: stanford
+  title: "Partnering with Patients and the Public in Co-Production"
+  aliases: ["Stanford Online", "SOM-Y0026", "CME", "continuing medical education"]
+  description: "Doing health research with patients as partners: research plans, protocols, shared leadership and a capstone project."
+  topics: [healthcare]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-y0026-partnering-patients-and-public-co-production", added: "2026-12-27" }
+
+- id: stanford-online-randomized-trials
+  university: stanford
+  title: "Thinking Critically: Interpreting Randomized Clinical Trials"
+  aliases: ["Stanford Online", "SOM-YCME0019", "CME", "continuing medical education"]
+  description: "How to read a randomized trial critically: randomization, blinding, bias and whether the results hold up."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-ycme0019-thinking-critically-interpreting-randomized-clinical-trials", added: "2026-12-27" }
+
+- id: stanford-online-screening-trials
+  university: stanford
+  title: "Thinking Critically: Interpreting Screening Trials"
+  aliases: ["Stanford Online", "SOM-XCME0041", "CME", "continuing medical education"]
+  description: "How studies of screening tests are designed, and how to judge whether their findings can be trusted."
+  topics: [healthcare]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/som-xcme0041-thinking-critically-interpreting-screening-trials", added: "2026-12-27" }
+
+- id: stanford-online-how-to-learn-math
+  university: stanford
+  title: "How to Learn Math: For Students"
+  aliases: ["Stanford Online", "GSE-YEDUC115-S"]
+  description: "Why anyone can learn mathematics: mindset, the value of mistakes, number sense, patterns, and math in nature, sport and work."
+  topics: [mathematics, education]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-yeduc115-s-how-learn-math-students", added: "2026-12-27" }
+
+- id: stanford-online-como-aprender-matematicas
+  university: stanford
+  title: "Cómo Aprender Matemáticas - Para Estudiantes"
+  aliases: ["Stanford Online", "GSE-YEDUC115-SP"]
+  description: "In Spanish: how the brain learns mathematics, growth mindset, number sense, visual patterns, and math in nature, sport and dance."
+  topics: [mathematics, education]
+  area: explore
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-yeduc115-sp-como-aprender-matematicas-para-estudiantes", added: "2026-12-27" }
+
+- id: stanford-online-ngss-1
+  university: stanford
+  title: "Performance Assessment in the NGSS Classroom: Course 1"
+  aliases: ["Stanford Online", "GSE-XSCALE0001"]
+  description: "For science teaching teams: analyze, revise and test performance tasks for the Next Generation Science Standards."
+  topics: [education]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-xscale0001-performance-assessment-ngss-classroom-course-1", added: "2026-12-27" }
+
+- id: stanford-online-ngss-2
+  university: stanford
+  title: "Developing Performance Assessments for the NGSS Classroom: Course 2"
+  aliases: ["Stanford Online", "GSE-XSCALE0002"]
+  description: "Build a science performance task: set the outcomes, pick a phenomenon and check the task against quality criteria."
+  topics: [education]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-xscale0002-developing-instructionally-embedded-performance-assessments-ngss-classroom", added: "2026-12-27" }
+
+- id: stanford-online-ngss-3
+  university: stanford
+  title: "Using Student Work To Strengthen Performance Assessments for NGSS: Course 3"
+  aliases: ["Stanford Online", "GSE-XSCALE0003"]
+  description: "Try a science assessment in class, study what students produce and revise the task from the evidence."
+  topics: [education]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-xscale0003-using-student-work-strengthen-performance-assessments-ngss-course-3", added: "2026-12-27" }
+
+- id: stanford-online-ngss-4
+  university: stanford
+  title: "Evaluating Student Work from Performance Assessments: Course 4"
+  aliases: ["Stanford Online", "GSE-XSCALE0004"]
+  description: "Write rubrics for science performance tasks, use them for feedback and grading, and plan teaching from the trends."
+  topics: [education]
+  level: intermediate
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-xscale0004-evaluating-student-work-performance-assessments-guide-ngss-teaching-and", added: "2026-12-27" }
+
+- id: stanford-online-how-you-say-it
+  university: stanford
+  title: "How You Say It Matters: Communicating About Academic Standing"
+  aliases: ["Stanford Online", "GSE-Y0035"]
+  description: "For college staff: the psychology of academic probation letters, and how to write, test and introduce more supportive ones."
+  topics: [education]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/gse-y0035-how-you-say-it-matters-toolkit-improving-communications-about-academic-standing", added: "2026-12-27" }
+
+- id: stanford-online-poverty-inequality
+  university: stanford
+  title: "America's Poverty and Inequality Course"
+  aliases: ["Stanford Online", "SOHS-YSOCPOVERTY"]
+  description: "Income, race and gender inequality in the United States: how large they are, why they persist and what might reduce them."
+  topics: [economics]
+  level: intro
+  added: "2026-12-27"
+  editions:
+    - { year: 2026, url: "https://online.stanford.edu/courses/sohs-ysocpoverty-americas-poverty-and-inequality-course", added: "2026-12-27" }
 
 - id: berkeley-cs-194-080
   university: berkeley
